@@ -53,14 +53,15 @@
 
 [[redirects]]
   from = "/app"
-  to = "/app/"
-  status = 301
+  to = "/dist/"
+  status = 302
   force = true
 
 [[redirects]]
   from = "/app/"
-  to = "/dist/index.html"
-  status = 200
+  to = "/dist/"
+  status = 302
+  force = true
 
 [[redirects]]
   from = "/app/sounds/*"

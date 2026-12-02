@@ -17,9 +17,9 @@
 /privacy          /privacy.html                 200
 /refund           /refund.html                  200
 
-# Web app routes (force trailing slash on /app so relative ./assets resolve cleanly)
-/app              /app/                         301!
-/app/             /dist/index.html              200
+# Web app routes (route /app cleanly to /dist/ so relative ./assets resolve with 0 errors)
+/app              /dist/                        302!
+/app/             /dist/                        302!
 /app/*            /dist/:splat                  200
 /dist/sounds/*    /sounds/:splat                200
 /app/sounds/*     /sounds/:splat                200
