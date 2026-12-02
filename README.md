@@ -1,11 +1,12 @@
 # ⚡ ARCRISE — Sovereign Athletic Discipline & Habit OS
 
-[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B-brightgreen.svg?style=flat-square)](apk/Arcrise-v1.3.4-debug.apk)
-[![Status](https://img.shields.io/badge/Status-Public%20Beta%20%E2%80%A2%20Active%20Testing-orange.svg?style=flat-square)](#-public-beta--active-testing-notice)
+[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B-brightgreen.svg?style=flat-square)](apk/Arcrise-v1.4.5-debug.apk)
+[![Version](https://img.shields.io/badge/Release-v1.4.5%20(Build%20145)-gold.svg?style=flat-square)](apk/Arcrise-v1.4.5-debug.apk)
+[![Status](https://img.shields.io/badge/Status-Public%20Beta%20%E2%80%A2%20Zero%20Ads-orange.svg?style=flat-square)](#-public-beta--active-testing-notice)
 [![Feedback](https://img.shields.io/badge/Feedback-Direct%20Channels%20Open-blue.svg?style=flat-square)](#-how-to-share-feedback--report-bugs)
 [![React](https://img.shields.io/badge/React-18-blue.svg?style=flat-square)](https://react.dev)
 [![Vite](https://img.shields.io/badge/Vite-5-purple.svg?style=flat-square)](https://vitejs.dev)
-[![Capacitor](https://img.shields.io/badge/Capacitor-6-cyan.svg?style=flat-square)](https://capacitorjs.com)
+[![Capacitor](https://img.shields.io/badge/Capacitor-8-cyan.svg?style=flat-square)](capacitor.config.json)
 [![Tests](https://img.shields.io/badge/Tests-18%2F18%20Passed-success.svg?style=flat-square)](test/run_all_tests.js)
 [![Official Website](https://img.shields.io/badge/Website-arcrise.netlify.app-gold.svg?style=flat-square)](https://arcrise.netlify.app)
 
@@ -38,11 +39,11 @@ The official compiled Android Application Packages are organized in the [`apk/`]
 
 | Version | Status | Download Link | Key Changes |
 | :--- | :--- | :--- | :--- |
-| **`v1.3.4`** | **🔥 Latest (Recommended)** | [**Download Arcrise-v1.3.4-debug.apk**](apk/Arcrise-v1.3.4-debug.apk) | Sovereign Force Upgrade Protocol (blocks old APKs), full-screen animated Error Page, universal redeem, skeleton dashboard loading, and silky quotes gestures |
+| **`v1.4.5`** | **🔥 Latest (Build 145)** | [**Download Arcrise-v1.4.5-debug.apk**](apk/Arcrise-v1.4.5-debug.apk) | Official ARCRISE emblem & animated splash, real Gmail 6-digit OTP & strict Firebase password enforcement, 100% Zero Ads across all modules, DesignBookmark spring physics, and Command Center UI |
+| **`v1.3.4`** | Stable | [Arcrise-v1.3.4-debug.apk](apk/Arcrise-v1.3.4-debug.apk) | Sovereign Force Upgrade Protocol (blocks old APKs), full-screen animated Error Page, universal redeem, skeleton dashboard loading, and silky quotes gestures |
 | **`v1.3.3`** | Stable | [Arcrise-v1.3.3-debug.apk](apk/Arcrise-v1.3.3-debug.apk) | Sovereign Founder Gifting Suite, VIP Whitelist engine, WhatsApp 1-tap code sharing, and Gift Code redemption |
 | **`v1.3.2`** | Stable | [Arcrise-v1.3.2-debug.apk](apk/Arcrise-v1.3.2-debug.apk) | 3D Card photo customizer with size & alignment sliders, 24K gold strap, automatic Lifetime Pro for Founder |
-| **`v1.3.1`** | Stable | [Arcrise-v1.3.1-debug.apk](apk/Arcrise-v1.3.1-debug.apk) | Netbanking in-app modal dialog, crash resolution, subscription availability timeline |
-| **`v1.3.0`** | Archived | [`apk/README.md`](apk/README.md#version-history--changelog) | Water Reminder protocol with quiet hours, Netbanking fix, clean dashboard |
+| **`v1.3.1`** | Archived | [`apk/README.md`](apk/README.md#version-history--changelog) | Netbanking in-app modal dialog, crash resolution, subscription availability timeline |
 
 *Full version changelog and installation instructions are available in [**`apk/README.md`**](apk/README.md).*
 
@@ -87,7 +88,7 @@ THE ARC (ARCRISE)/
 │   └── build/        # Gradle build scripts and Android configurations
 ├── api/              # Serverless preregistration & email delivery backend
 ├── apk/              # Official APK release binaries, version history & changelog
-│   ├── Arcrise-v1.2.0-debug.apk   # Latest Android build
+│   ├── Arcrise-v1.4.5-debug.apk   # Latest Android build (Build 145)
 │   └── README.md                  # APK release notes & installation guide
 ├── assets/           # App screenshots, brand logos & high-res vector assets
 │   ├── branding/     # SVG logos, lockups, and app icons
@@ -125,7 +126,7 @@ THE ARC (ARCRISE)/
 | Layer | Technologies |
 | :--- | :--- |
 | **Frontend UI** | React 18, Vite 5, Tailwind CSS, Framer Motion, Lucide Icons |
-| **Mobile Runtime** | Capacitor 6, Android Native Java (Custom BridgeWebViewClient) |
+| **Mobile Runtime** | Capacitor 8, Android Native Java (Custom BridgeWebViewClient) |
 | **Cloud & Database** | Firebase Firestore (Security Rules enforced), Netlify Functions |
 | **Payments & Billing** | Razorpay Live Gateway, Native Android UPI Deep Linking |
 | **Email Delivery** | Resend API, Gmail SMTP fallback |
@@ -135,7 +136,7 @@ THE ARC (ARCRISE)/
 
 ## 🧪 Automated Test Verification
 
-ARCRISE includes 16 end-to-end automated test suites covering every critical path:
+ARCRISE includes 18 end-to-end automated test suites covering every critical path:
 
 ```bash
 # Run the master test runner

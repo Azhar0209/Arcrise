@@ -4,23 +4,31 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ---
 
-## 🚀 Current Release: `v1.3.4` (Recommended)
+## 🚀 Current Release: `v1.4.5` (`Build 145` · Recommended)
 
 | Property | Value |
 | :--- | :--- |
-| **Filename** | `Arcrise-v1.3.4-debug.apk` |
-| **Package ID** | `com.thearc.app` |
-| **Target OS** | Android 8.0+ (API 26+) up to Android 14 (API 34) |
-| **Build Type** | Debug / Sideload Verified |
+| **Filename** | `Arcrise-v1.4.5-debug.apk` |
+| **Package ID** | `com.azzyystudio.arcrise` |
+| **Target OS** | Android 8.0+ (API 26+) up to Android 15 (API 35) |
+| **Build Type** | Debug / Sideload Verified (`versionCode 145`) |
 | **Architecture** | Universal (arm64-v8a, armeabi-v7a, x86_64) |
-| **Size** | ~68 MB |
-| **Release Date** | November 2026 |
+| **Size** | ~61 MB |
+| **Release Date** | December 2026 |
 
 ---
 
 ## 📋 Version History & Changelog
 
-### **v1.3.4 (Build 134) — Sovereign Force Upgrade Protocol, Gifting Layout & Quotes Fixes** *(Latest)*
+### **v1.4.5 (Build 145) — Official ARCRISE Branding, Zero Ads & Verified Gmail OTP Auth** *(Latest)*
+- **Official ARCRISE Identity & Animated Intro:** Updated app package (`com.azzyystudio.arcrise`), launcher icons, figure emblem, gold wordmark, and splash animation (`arcrise-intro.mp4`).
+- **Real Gmail 6-Digit OTP & Strict Firebase Auth:** Server-verified OTP delivery via `/.netlify/functions/auth-otp` and Firebase Authentication Email/Password enforcement.
+- **100% Ad-Free Experience:** Removed ad units and ad telemetry across all screens and focus/workout flows.
+- **DesignBookmark Motion UI:** Integrated 4-substep spring animations across Password Strength field, OTP Code merge, Stat Card telemetry, and Swipe Quotes stack.
+
+---
+
+### **v1.3.4 (Build 134) — Sovereign Force Upgrade Protocol, Gifting Layout & Quotes Fixes**
 - **Enforced Protocol Upgrade Gate (Mandatory Version Enforcer)**:
   - Older or deprecated APKs are immediately hard-locked with an uncloseable full-screen upgrade barrier.
   - Prevents athletes from running outdated builds when a new release is deployed, safeguarding data schemas, streak integrity, and security.
