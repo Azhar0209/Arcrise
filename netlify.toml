@@ -52,13 +52,37 @@
   status = 200
 
 [[redirects]]
-  from = "/app/*"
-  to = "/dist/:splat"
+  from = "/app"
+  to = "/app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/app/"
+  to = "/dist/index.html"
   status = 200
 
 [[redirects]]
-  from = "/app"
-  to = "/dist/index.html"
+  from = "/app/sounds/*"
+  to = "/sounds/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/app/branding/*"
+  to = "/assets/branding/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/branding/*"
+  to = "/assets/branding/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/app/*"
+  to = "/dist/:splat"
   status = 200
 
 [[redirects]]

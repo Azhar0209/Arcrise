@@ -17,9 +17,16 @@
 /privacy          /privacy.html                 200
 /refund           /refund.html                  200
 
-# Web app routes
+# Web app routes (force trailing slash on /app so relative ./assets resolve cleanly)
+/app              /app/                         301!
+/app/             /dist/index.html              200
 /app/*            /dist/:splat                  200
-/app              /dist/index.html              200
+/dist/sounds/*    /sounds/:splat                200
+/app/sounds/*     /sounds/:splat                200
+/branding/*       /assets/branding/:splat       200
+/app/branding/*   /assets/branding/:splat       200
+/dist/branding/*  /assets/branding/:splat       200
+/dist/assets/branding/* /assets/branding/:splat 200
 
 # GitHub external shortcuts
 /releases         https://github.com/Azhar0209/Arcrise/releases 302
