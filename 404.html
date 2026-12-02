@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Page Not Found — ARCRISE</title>
+<meta name="theme-color" content="#0B0B0F" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/branding/favicon-32.png" />
+<link rel="apple-touch-icon" href="assets/branding/apple-touch-icon.png" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap');
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    min-height: 100dvh;
+    background: #0B0B0F;
+    color: #F5F5F7;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .wrap {
+    max-width: 480px;
+    padding: 32px 24px;
+  }
+  .logo-box {
+    margin: 0 auto 24px;
+    position: relative;
+    width: 72px;
+    height: 72px;
+  }
+  .glow {
+    position: absolute;
+    inset: -10px;
+    background: radial-gradient(circle, rgba(255, 30, 60, 0.25) 0%, transparent 70%);
+    filter: blur(15px);
+    pointer-events: none;
+  }
+  h1 {
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 32px;
+    letter-spacing: 0.04em;
+    margin: 0 0 10px;
+    color: #FFFFFF;
+  }
+  p {
+    color: #9494A0;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0 0 28px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, #FF3550 0%, #FF1E3C 100%);
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 18px rgba(255, 30, 60, 0.35);
+  }
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px rgba(255, 30, 60, 0.5);
+  }
+  .links {
+    margin-top: 36px;
+    font-size: 13px;
+    color: #646470;
+  }
+  .links a {
+    color: #9494A0;
+    text-decoration: none;
+    margin: 0 8px;
+  }
+  .links a:hover {
+    color: #F2F2F0;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo-box">
+    <div class="glow"></div>
+    <img src="assets/branding/arcrise-figure-transparent.png" width="72" height="72" alt="ARCRISE Logo" style="object-fit: contain;" />
+  </div>
+  <h1>404 — Page Not Found</h1>
+  <p>The coordinate you requested does not exist on ARCRISE. Keep your focus on the path ahead.</p>
+  <a href="./" class="btn">Return to Overview →</a>
+  <div class="links">
+    <a href="terms.html">Terms</a> · 
+    <a href="privacy.html">Privacy</a> · 
+    <a href="refund.html">Refund Policy</a> · 
+    <a href="/app">Launch App</a>
+  </div>
+</div>
+</body>
+</html>

@@ -1,19 +1,19 @@
 {
-  "latestVersion": "1.3.4",
+  "latestVersion": "1.4.5",
   "minSupportedVersion": "1.3.4",
-  "latestBuildNumber": 134,
+  "latestBuildNumber": 145,
   "minSupportedBuildNumber": 134,
   "forceUpdate": true,
   "title": "Protocol Upgrade Required",
-  "message": "A critical system upgrade has been deployed. To protect your streak integrity, sync protocol, and access new sovereign features, you must update to the latest version of Arcrise.",
+  "message": "A critical security and stability upgrade (v1.4.5) has been deployed. Update to protect your account security, Gmail login verification, and streak sync.",
   "releaseNotes": [
-    "Sovereign Founder Gifting Suite & VIP pass engine",
-    "Universal 1-tap Gift Code redemption in Profile, Pro & Arc Menu",
-    "Instant obsidian skeleton dashboard loading on boot",
-    "Enhanced Quotes Deck gesture physics & smooth swiping",
-    "Mandatory version enforcement & update gate"
+    "Updated official ARCRISE emblem, wordmark & cinematic opening animation",
+    "Real server-side 6-digit Gmail OTP verification & strict Firebase password enforcement",
+    "100% ad-free distraction-free athletic experience across all modules",
+    "DesignBookmark spring motion physics across stats, swipe cards, and pricing",
+    "Android Play Console release readiness (v1.4.5 · Build 145)"
   ],
-  "apkDownloadUrl": "https://github.com/Azhar0209/Arcrise/raw/main/apk/Arcrise-v1.3.4-debug.apk",
+  "apkDownloadUrl": "https://github.com/Azhar0209/Arcrise/raw/main/apk/Arcrise-v1.4.5-debug.apk",
   "githubReleaseUrl": "https://github.com/Azhar0209/Arcrise",
-  "publishedAt": "2026-11-14T23:25:00Z"
+  "publishedAt": "2026-12-02T01:10:00Z"
 }

@@ -9,48 +9,52 @@
 <!-- Open Graph / Social Sharing -->
 <meta property="og:title" content="ARCRISE — Daily Discipline &amp; Athletic Performance OS" />
 <meta property="og:description" content="Become who you set out to be. Daily task architecture, structured training, consistency heatmaps, and a real shared leaderboard." />
-<meta property="og:image" content="assets/branding/the-arc-icon-primary.png" />
+<meta property="og:image" content="https://arcrise.netlify.app/assets/branding/arcrise-icon-512.png" />
+<meta property="og:url" content="https://arcrise.netlify.app" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="ARCRISE — Daily Discipline &amp; Athletic Performance OS" />
 <meta name="twitter:description" content="Become who you set out to be. Built for personal progression, discipline, and lifelong development." />
-<meta name="twitter:image" content="assets/branding/the-arc-icon-primary.png" />
+<meta name="twitter:image" content="https://arcrise.netlify.app/assets/branding/arcrise-icon-512.png" />
 
 <link rel="icon" type="image/png" sizes="32x32" href="assets/branding/favicon-32.png" />
 <link rel="apple-touch-icon" href="assets/branding/apple-touch-icon.png" />
 <meta name="theme-color" content="#0B0B0F" />
 
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
 
   :root {
-    --bg: var(--arc-body-bg, #0B0B0F);
-    --bg-card: var(--arc-panel-bg, rgba(255, 255, 255, 0.035));
-    --bg-card-elevated: var(--arc-panel-bg, #15151E);
-    --border: var(--arc-line-border, rgba(255, 255, 255, 0.08));
-    --border-hover: rgba(255, 255, 255, 0.18);
-    --border-violet: rgba(224, 35, 28, 0.28);
-    --border-ember: rgba(255, 30, 60, 0.35);
-    --border-gold: rgba(212, 175, 55, 0.35);
+    --bg: var(--arc-body-bg, #06070B);
+    --bg-card: var(--arc-panel-bg, rgba(16, 19, 29, 0.72));
+    --bg-card-elevated: var(--arc-panel-bg, #111520);
+    --border: var(--arc-line-border, rgba(255, 255, 255, 0.09));
+    --border-hover: rgba(246, 221, 160, 0.30);
+    --border-violet: rgba(255, 46, 67, 0.30);
+    --border-ember: rgba(255, 46, 67, 0.38);
+    --border-gold: rgba(230, 191, 73, 0.38);
 
-    /* Tri-Accent System: Violet (Brand/Nav) + Ember (Fire/Urgency) + Gold (Prestige/XP) */
-    --violet: #E0231C;
-    --violet-glow: rgba(224, 35, 28, 0.2);
-    --violet-gradient: linear-gradient(135deg, #7C5CFF 0%, #5A35E0 100%);
+    /* Cohesive Sovereign Obsidian Palette: Molten Gold + Crimson Velocity + Arctic Cyan + Emerald */
+    --violet: #FF2E43;
+    --violet-glow: rgba(255, 46, 67, 0.24);
+    --violet-gradient: linear-gradient(135deg, #FF4757 0%, #D91E36 100%);
 
-    --ember: #FF1E3C;
-    --ember-glow: rgba(255, 30, 60, 0.28);
-    --ember-gradient: linear-gradient(180deg, #FF3550 0%, #FF1E3C 100%);
+    --ember: #FF2E43;
+    --ember-glow: rgba(255, 46, 67, 0.30);
+    --ember-gradient: linear-gradient(135deg, #FF465A 0%, #D91830 100%);
 
-    --gold: #D4AF37;
-    --gold-glow: rgba(212, 175, 55, 0.22);
-    --gold-gradient: linear-gradient(135deg, #F4E4A6 0%, #D4AF37 45%, #B8860B 100%);
+    --gold: #E6BF49;
+    --gold-glow: rgba(230, 191, 73, 0.24);
+    --gold-gradient: linear-gradient(135deg, #FFF1B8 0%, #E6BF49 48%, #B8860B 100%);
 
-    --silver: var(--arc-text-silver, #C0C6D4);
-    --mint: #4ECCA3;
-    --text-primary: var(--arc-text-color, #F5F5F7);
-    --text-secondary: var(--arc-text-muted, #8E99AA);
-    --text-muted: var(--arc-text-muted, #646E7E);
+    --cyan: #38BDF8;
+    --cyan-glow: rgba(56, 189, 248, 0.24);
+
+    --silver: var(--arc-text-silver, #C6CDD9);
+    --mint: #10B981;
+    --text-primary: var(--arc-text-color, #F6F7FA);
+    --text-secondary: var(--arc-text-muted, #9AA5B8);
+    --text-muted: var(--arc-text-muted, #6B7589);
     --font-display: 'Oswald', Arial, sans-serif;
     --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     --max-w: 1200px;
@@ -59,6 +63,36 @@
     --radius-lg: 22px;
     --radius-full: 9999px;
     --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* Live ARCRISE Atmosphere Themes */
+  body[data-arc-theme="crimson"] {
+    --gold: #F59E0B;
+    --ember: #FF1E3C;
+    --violet: #FF1E3C;
+    --violet-glow: rgba(255, 30, 60, 0.30);
+    --ember-glow: rgba(255, 30, 60, 0.38);
+    --border-hover: rgba(255, 46, 67, 0.38);
+  }
+  body[data-arc-theme="arctic"] {
+    --gold: #7DD3FC;
+    --ember: #38BDF8;
+    --violet: #38BDF8;
+    --ember-gradient: linear-gradient(135deg, #38BDF8 0%, #0284C7 100%);
+    --violet-gradient: linear-gradient(135deg, #38BDF8 0%, #0284C7 100%);
+    --ember-glow: rgba(56, 189, 248, 0.30);
+    --violet-glow: rgba(56, 189, 248, 0.28);
+    --border-hover: rgba(56, 189, 248, 0.38);
+  }
+  body[data-arc-theme="emerald"] {
+    --gold: #34D399;
+    --ember: #10B981;
+    --violet: #10B981;
+    --ember-gradient: linear-gradient(135deg, #34D399 0%, #059669 100%);
+    --violet-gradient: linear-gradient(135deg, #34D399 0%, #059669 100%);
+    --ember-glow: rgba(16, 185, 129, 0.30);
+    --violet-glow: rgba(16, 185, 129, 0.28);
+    --border-hover: rgba(52, 211, 153, 0.38);
   }
 
   * {
@@ -94,11 +128,11 @@
     font-size: 16px;
     line-height: 1.65;
     background-color: var(--bg);
-    background-image: 
-      radial-gradient(ellipse 120% 60% at 50% 0%, #15151E 0%, #0B0B0F 55%),
-      radial-gradient(circle at 85% 20%, rgba(224, 35, 28, 0.04) 0%, transparent 40%),
-      radial-gradient(circle at 15% 60%, rgba(255, 30, 60, 0.05) 0%, transparent 40%),
-      radial-gradient(circle at 80% 85%, rgba(212, 175, 55, 0.04) 0%, transparent 40%);
+    background-image:
+      radial-gradient(ellipse 110% 55% at 50% -5%, rgba(230, 191, 73, 0.11) 0%, rgba(16, 19, 30, 0.65) 38%, #06070B 72%),
+      radial-gradient(circle at 86% 18%, rgba(255, 46, 67, 0.08) 0%, transparent 42%),
+      radial-gradient(circle at 12% 54%, rgba(56, 189, 248, 0.055) 0%, transparent 44%),
+      radial-gradient(circle at 82% 84%, rgba(230, 191, 73, 0.06) 0%, transparent 42%);
     background-attachment: fixed;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden !important;
@@ -123,7 +157,7 @@
     color: inherit;
   }
   input::selection, textarea::selection, [contenteditable="true"]::selection {
-    background: rgba(124, 92, 255, 0.45);
+    background: rgba(230, 191, 73, 0.35);
     color: #FFFFFF;
   }
 
@@ -165,9 +199,9 @@
     color: var(--text-secondary);
   }
   .badge-violet {
-    background: rgba(124, 92, 255, 0.12);
-    border-color: rgba(224, 35, 28, 0.25);
-    color: #B4A0FF;
+    background: rgba(230, 191, 73, 0.11);
+    border-color: rgba(230, 191, 73, 0.34);
+    color: #F6DDA0;
   }
   .badge-ember {
     background: rgba(255, 30, 60, 0.12);
@@ -293,9 +327,9 @@
     transform: translateX(-50%);
     width: 4px;
     height: 4px;
-    background: var(--violet);
+    background: var(--gold);
     border-radius: 50%;
-    box-shadow: 0 0 8px rgba(124, 92, 255, 0.9);
+    box-shadow: 0 0 8px var(--gold);
   }
   .nav-actions {
     display: flex;
@@ -1060,7 +1094,7 @@
     left: 15%;
     right: 15%;
     height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(124, 92, 255, 0.9), transparent);
+    background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.9), transparent);
   }
   .evolution-card-header {
     margin-bottom: 24px;
@@ -1084,8 +1118,8 @@
     animation: pulseDot 2s infinite ease-in-out;
   }
   .status-dot.violet {
-    background: #7C5CFF;
-    box-shadow: 0 0 10px rgba(124, 92, 255, 0.8);
+    background: var(--cyan);
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.85);
     animation: pulseDot 2s infinite ease-in-out;
   }
   @keyframes pulseDot {
@@ -1142,11 +1176,11 @@
     line-height: 1.6;
   }
   .evolution-callout {
-    background: linear-gradient(135deg, rgba(224, 35, 28, 0.04) 0%, rgba(212, 175, 55, 0.05) 100%);
-    border: 1px solid rgba(124, 92, 255, 0.25);
+    background: linear-gradient(135deg, rgba(255, 46, 67, 0.06) 0%, rgba(230, 191, 73, 0.08) 100%);
+    border: 1px solid rgba(230, 191, 73, 0.30);
     border-radius: var(--radius-md);
     padding: 24px 30px;
-    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
   }
   .evolution-callout-inner {
     display: flex;
@@ -1458,10 +1492,10 @@
     left: 0;
     height: 3px;
     width: 0%;
-    background: linear-gradient(90deg, #7C5CFF 0%, #FF3550 50%, #D4AF37 80%, #4ADE80 100%);
+    background: linear-gradient(90deg, var(--gold) 0%, var(--ember) 48%, var(--cyan) 82%, var(--mint) 100%);
     z-index: 10000;
     pointer-events: none;
-    box-shadow: 0 0 12px rgba(124, 92, 255, 0.7);
+    box-shadow: 0 0 12px var(--gold-glow);
     transition: width 0.08s ease-out;
   }
 
@@ -1571,6 +1605,11 @@
   background: rgba(255, 255, 255, 0.1);
   border-color: rgba(255, 255, 255, 0.25);
   color: #FFFFFF;
+}
+@media (max-width: 768px) {
+  .btn-apk-nav {
+    display: none;
+  }
 }
 
 /* 3D Tilt Card Base */
@@ -2607,6 +2646,1143 @@
   transform: translateY(-1px);
 }
 
+/* ========================================================
+   DESIGNBOOKMARK MOTION + PROMPT MOTION SYSTEM (ARCRISE)
+   Flat luminance steps, 4-substep springs, corner telemetry HUD
+   ======================================================== */
+:root {
+  --db-stage: #09090D;
+  --db-card: #13131A;
+  --db-surface: #1C1C26;
+  --db-fill-1: rgba(255, 255, 255, 0.05);
+  --db-fill-2: rgba(255, 255, 255, 0.09);
+  --db-fill-3: rgba(255, 255, 255, 0.14);
+  --db-line: rgba(255, 255, 255, 0.10);
+  --db-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Prompt-Motion Telemetry HUD Strip & Corner Viewfinders */
+.pm-hud-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--db-fill-1);
+  border: 1px solid var(--db-line);
+  font-family: var(--db-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: #CBD5E1;
+  margin-bottom: 20px;
+}
+.pm-accent-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ember);
+  box-shadow: 0 0 10px rgba(255, 30, 60, 0.85);
+  animation: pmDotPulse 2s ease-in-out infinite;
+}
+@keyframes pmDotPulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.4); opacity: 0.55; }
+}
+
+/* Scramble Text Readout (DesignBookmark Scramble Text) */
+.db-scramble-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 26px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  background: rgba(212, 175, 55, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.24);
+  font-family: var(--db-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  color: #F4E4A6;
+  margin-bottom: 18px;
+  cursor: pointer;
+}
+.db-scramble-line .c {
+  display: inline-block;
+  min-width: 0.55ch;
+  text-align: center;
+  color: rgba(212, 175, 55, 0.55);
+}
+.db-scramble-line .c.ok { color: #F4E4A6; }
+.db-scramble-caret {
+  display: inline-block;
+  width: 7px;
+  height: 13px;
+  margin-left: 3px;
+  background: var(--ember);
+  border-radius: 1px;
+}
+
+/* Updated Brand Logo + Kinetic Orbital Emblem + Phone Intro Video */
+.hero-brand-reveal {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin: 0 auto 24px;
+}
+.hero-orbit-emblem {
+  position: relative;
+  width: 118px;
+  height: 118px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-orbit-ring-outer {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(212, 175, 55, 0.35);
+  border-top-color: #D4AF37;
+  box-shadow: 0 0 24px rgba(212, 175, 55, 0.16);
+  animation: heroOrbitSpin 12s linear infinite;
+}
+.hero-orbit-ring-inner {
+  position: absolute;
+  inset: 12px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 30, 60, 0.25);
+  border-left-color: #FF1E3C;
+  border-right-color: transparent;
+  animation: heroOrbitSpinRev 8s linear infinite;
+}
+@keyframes heroOrbitSpin { to { transform: rotate(360deg); } }
+@keyframes heroOrbitSpinRev { to { transform: rotate(-360deg); } }
+.hero-orbit-core {
+  position: relative;
+  width: 82px;
+  height: 82px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 22px rgba(255, 30, 60, 0.35));
+  animation: floatMark 6s ease-in-out infinite;
+  z-index: 2;
+}
+.hero-lockup-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+.hero-phone-intro-vid {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 4;
+  transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+.hero-phone-intro-vid.is-hidden {
+  opacity: 0;
+}
+.hero-replay-btn {
+  background: var(--db-fill-2);
+  border: 1px solid rgba(212, 175, 55, 0.34);
+  color: #F4E4A6;
+  font-family: var(--db-mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  margin-top: 14px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.hero-replay-btn:hover { background: rgba(212, 175, 55, 0.22); color: #FFFFFF; }
+
+/* Word Roll (DesignBookmark Word Roll) */
+.db-word-roll {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: clamp(15px, 2vw, 18px);
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin: 0 auto 24px;
+  cursor: pointer;
+}
+.db-roll-slot {
+  display: inline-block;
+  position: relative;
+  height: 1.45em;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: rgba(255, 30, 60, 0.14);
+  border: 1px solid rgba(255, 30, 60, 0.35);
+  color: #FFFFFF;
+}
+.db-roll-slot .word {
+  position: absolute;
+  left: 12px;
+  top: 0;
+  white-space: nowrap;
+  display: inline-flex;
+  line-height: 1.45em;
+}
+.db-roll-slot .ch { display: inline-block; will-change: transform, opacity; }
+
+/* Morph Island (DesignBookmark Morph Island) */
+.db-morph-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 0 auto 26px;
+}
+.db-morph-island {
+  position: relative;
+  height: 44px;
+  width: 248px;
+  background: #14141C;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+  will-change: width, height, border-radius, transform;
+}
+.db-island-state {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  gap: 10px;
+}
+.db-island-state.on { opacity: 1; pointer-events: auto; }
+.db-island-sub { font-size: 11px; color: var(--text-secondary); font-weight: 500; }
+.db-island-pills { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.db-island-btn {
+  background: var(--db-fill-1);
+  border: 1px solid var(--db-line);
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.db-island-btn[aria-pressed="true"] {
+  background: rgba(212, 175, 55, 0.16);
+  border-color: rgba(212, 175, 55, 0.45);
+  color: #F4E4A6;
+}
+
+/* Magnetic CTA Field (DesignBookmark Magnetic Button) */
+.db-mag-wrap {
+  position: relative;
+  display: inline-flex;
+  padding: 10px;
+  margin: -10px;
+}
+.db-mag-btn {
+  position: relative;
+  will-change: transform;
+}
+.db-mag-btn > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  will-change: transform;
+}
+
+/* Two-Spring Stretchy Tab Pill Rail (DesignBookmark Tab Pill) */
+.db-tab-rail-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 36px;
+  overflow-x: auto;
+  padding: 4px 0;
+}
+.db-tab-rail {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  padding: 6px;
+  border-radius: 18px;
+  background: #13131A;
+  border: 1px solid var(--db-line);
+}
+.db-tab-pill-indicator {
+  position: absolute;
+  top: 6px;
+  left: 0;
+  height: calc(100% - 12px);
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(255, 30, 60, 0.25), rgba(212, 175, 55, 0.2));
+  border: 1px solid rgba(255, 30, 60, 0.48);
+  pointer-events: none;
+  will-change: transform, width, top, height;
+  z-index: 0;
+}
+.db-tab-rail .showcase-tab {
+  position: relative;
+  z-index: 1;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 9px 14px;
+  border-radius: 12px;
+}
+.db-tab-rail .showcase-tab.active {
+  color: #FFFFFF;
+}
+
+/* Read Along Highlighting (DesignBookmark Read Along) */
+.db-read-along {
+  position: relative;
+  display: inline-block;
+  text-align: center;
+}
+.db-read-pill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 1.32em;
+  border-radius: 10px;
+  background: rgba(212, 175, 55, 0.22);
+  border: 1px solid rgba(212, 175, 55, 0.42);
+  pointer-events: none;
+  z-index: 0;
+  will-change: transform, width, opacity;
+}
+.db-read-along .w {
+  position: relative;
+  z-index: 1;
+  color: rgba(255, 255, 255, 0.46);
+  transition: color 0.24s ease;
+  cursor: pointer;
+}
+.db-read-along .w.past { color: rgba(255, 255, 255, 0.86); }
+.db-read-along .w.now { color: #F4E4A6; }
+
+/* Motion Studio Section (4 Interactive DesignBookmark Cards) */
+.motion-studio-section {
+  padding: 100px 0;
+  position: relative;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(255, 30, 60, 0.05), transparent 70%);
+}
+.motion-studio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 44px;
+}
+@media (max-width: 920px) {
+  .motion-studio-grid { grid-template-columns: 1fr; }
+}
+.db-stage-card {
+  position: relative;
+  background: var(--db-card);
+  border: 1px solid var(--db-line);
+  border-radius: 26px;
+  padding: 28px;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+.db-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.db-card-badge {
+  font-family: var(--db-mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--db-fill-2);
+  color: #D4AF37;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.db-card-hint {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Card 1: Stat Card (12-spring telemetry chart) */
+.db-stat-panel {
+  background: var(--db-surface);
+  border-radius: 18px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+.db-stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+.db-stat-label { font-size: 12px; color: var(--text-secondary); margin: 0 0 2px; }
+.db-stat-big { font-family: var(--font-display); font-size: 34px; font-weight: 700; line-height: 1; margin: 0; color: #FFFFFF; font-variant-numeric: tabular-nums; }
+.db-stat-delta {
+  font-family: var(--db-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: #4ECCA3;
+  background: rgba(78, 204, 163, 0.14);
+  padding: 4px 9px;
+  border-radius: 999px;
+}
+.db-stat-chart-wrap {
+  position: relative;
+  height: 118px;
+  width: 100%;
+  margin: 8px 0 14px;
+}
+.db-stat-chart { width: 100%; height: 100%; display: block; overflow: visible; }
+.db-stat-dot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #D4AF37;
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.9);
+  pointer-events: none;
+}
+.db-seg {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: var(--db-fill-1);
+  border-radius: 12px;
+  padding: 4px;
+}
+.db-seg .pill {
+  position: absolute;
+  top: 4px;
+  left: 0;
+  height: calc(100% - 8px);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.14);
+  pointer-events: none;
+}
+.db-seg button {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 7px 0;
+  cursor: pointer;
+}
+.db-seg button.is-on { color: #FFFFFF; }
+
+/* Card 2: Fan Cards */
+.db-fan-stage {
+  position: relative;
+  height: 245px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.db-fan {
+  position: relative;
+  width: 184px;
+  height: 214px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.db-fan-card {
+  position: absolute;
+  width: 170px;
+  height: 204px;
+  border-radius: 18px;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+  transform-origin: 50% 100%;
+  will-change: transform;
+}
+.db-fan-card[data-idx="0"] { background: linear-gradient(155deg, #27151C 0%, #141016 100%); }
+.db-fan-card[data-idx="1"] { background: linear-gradient(155deg, #241F13 0%, #141210 100%); border-color: rgba(212, 175, 55, 0.35); }
+.db-fan-card[data-idx="2"] { background: linear-gradient(155deg, #171D29 0%, #101218 100%); }
+.db-fan-num { font-family: var(--db-mono); font-size: 11px; color: var(--gold); font-weight: 700; }
+.db-fan-title { font-family: var(--font-display); font-size: 20px; color: #FFFFFF; line-height: 1.1; }
+.db-fan-desc { font-size: 11.5px; color: var(--text-secondary); line-height: 1.45; }
+
+/* Card 3: Swipe Deck */
+.db-deck-stage {
+  position: relative;
+  height: 248px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.db-deck {
+  position: relative;
+  width: min(290px, 100%);
+  height: 188px;
+  touch-action: none;
+}
+.db-deck-card {
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  background: var(--db-surface);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: grab;
+  will-change: transform, opacity;
+  user-select: none;
+}
+.db-deck-card:active { cursor: grabbing; }
+.db-deck-stamp {
+  position: absolute;
+  top: 12px;
+  font-family: var(--db-mono);
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 6px;
+  opacity: 0;
+  pointer-events: none;
+}
+.db-deck-stamp.save { right: 14px; color: #D4AF37; border: 1px solid #D4AF37; background: rgba(212, 175, 55, 0.14); }
+.db-deck-stamp.skip { left: 14px; color: #FF4D66; border: 1px solid #FF4D66; background: rgba(255, 30, 60, 0.14); }
+.db-deck-quote { font-size: 14px; font-weight: 600; color: #FFFFFF; line-height: 1.45; margin-top: 16px; }
+.db-deck-author { font-family: var(--db-mono); font-size: 11px; color: var(--gold); }
+.db-deck-controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+.db-deck-btn {
+  background: var(--db-fill-2);
+  border: 1px solid var(--db-line);
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.db-deck-btn:hover { background: var(--db-fill-3); }
+
+/* Card 4: Plan Switch + Hold to Commit Button */
+.db-plan-panel {
+  background: var(--db-surface);
+  border-radius: 18px;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.db-plan-seg {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 12px;
+  padding: 4px;
+}
+.db-plan-seg .hl {
+  position: absolute;
+  top: 4px;
+  left: 0;
+  height: calc(100% - 8px);
+  border-radius: 9px;
+  background: rgba(212, 175, 55, 0.22);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  pointer-events: none;
+}
+.db-plan-seg button {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 7px 0;
+  cursor: pointer;
+}
+.db-plan-seg button[aria-checked="true"] { color: #FFFFFF; }
+.db-plan-price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.db-plan-price {
+  display: inline-flex;
+  align-items: baseline;
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1;
+}
+.db-rc {
+  display: inline-block;
+  height: 40px;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+.db-rs { display: flex; flex-direction: column; }
+.db-rs i { font-style: normal; height: 40px; line-height: 40px; display: block; text-align: center; }
+.db-plan-save {
+  font-family: var(--db-mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(78, 204, 163, 0.16);
+  color: #4ECCA3;
+}
+.db-plan-sub { font-size: 12.5px; color: var(--text-secondary); min-height: 18px; }
+
+/* Hold to Commit Button (DesignBookmark Hold Button) */
+.db-hold-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.db-hold {
+  position: relative;
+  height: 48px;
+  width: 240px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: #101016;
+  color: #FFFFFF;
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  font-weight: 800;
+  cursor: pointer;
+  overflow: hidden;
+  user-select: none;
+  touch-action: none;
+}
+.db-hold .fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(90deg, #FF1E3C, #D4AF37);
+  border-radius: inherit;
+}
+.db-hold .label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.db-hold .label.top { color: #09090D; }
+.db-hold.done { background: #34d17a; border-color: #34d17a; }
+.db-hold.done .label, .db-hold.done .fill { opacity: 0; }
+.db-hold .check {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 24px;
+  height: 24px;
+  margin: -12px 0 0 -12px;
+  color: #04140a;
+  opacity: 0;
+}
+.db-hold .check path { stroke-dasharray: 24; stroke-dashoffset: 24; }
+.db-hold.done .check { opacity: 1; transition: opacity .1s .1s; }
+.db-hold.done .check path { stroke-dashoffset: 0; transition: stroke-dashoffset .42s cubic-bezier(.65,0,.35,1) .14s; }
+.db-hold-sub { font-family: var(--db-mono); font-size: 11px; color: var(--text-muted); }
+
+/* ========================================================
+   SOVEREIGN OS COMMAND CENTER + COMPACT BENTO ARCHITECTURE
+   Replaces repetitive vertical stacks with interactive tools
+   ======================================================== */
+.arc-theme-bar {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(17, 21, 32, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  backdrop-filter: blur(12px);
+  margin: 18px auto 0;
+}
+.arc-theme-label {
+  font-family: var(--db-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 0 8px 0 6px;
+}
+.arc-theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.arc-theme-btn:hover {
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.09);
+}
+.arc-theme-btn.active {
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.12);
+  border-color: var(--border-hover);
+  box-shadow: 0 0 18px var(--gold-glow);
+}
+.arc-theme-swatch {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Interactive 3-Card OS Playground */
+.arc-command-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 42px;
+}
+@media (max-width: 1024px) {
+  .arc-command-grid { grid-template-columns: 1fr; }
+}
+.arc-cmd-card {
+  background: linear-gradient(160deg, rgba(20, 24, 36, 0.92) 0%, rgba(11, 13, 20, 0.96) 100%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.arc-cmd-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-2px);
+}
+.arc-cmd-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.arc-cmd-kicker {
+  font-family: var(--db-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 5px;
+}
+.arc-cmd-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 1.1;
+  color: #FFFFFF;
+}
+.arc-cmd-badge {
+  font-family: var(--db-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+/* Heatmap Matrix Widget */
+.arc-heatmap-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.arc-seg-mini {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  gap: 2px;
+}
+.arc-seg-mini button {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+.arc-seg-mini button.active {
+  background: rgba(230, 191, 73, 0.18);
+  color: #FFFFFF;
+}
+.arc-matrix-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(5, 6, 10, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+.arc-cell {
+  aspect-ratio: 1;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.035);
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.18s ease, box-shadow 0.18s ease;
+}
+.arc-cell:hover { transform: scale(1.16); border-color: rgba(255, 255, 255, 0.35); }
+.arc-cell.lvl-1 { background: rgba(230, 191, 73, 0.34); border-color: rgba(230, 191, 73, 0.55); }
+.arc-cell.lvl-2 { background: rgba(16, 185, 129, 0.72); border-color: rgba(52, 211, 153, 0.85); box-shadow: 0 0 8px rgba(16, 185, 129, 0.25); }
+.arc-cell.lvl-today { background: var(--ember); border-color: #FFFFFF; box-shadow: 0 0 12px var(--ember-glow); }
+
+.arc-matrix-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.arc-mini-stat {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  padding: 8px 10px;
+  text-align: center;
+}
+.arc-mini-stat strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 19px;
+  color: #FFFFFF;
+  line-height: 1.1;
+}
+.arc-mini-stat span {
+  font-size: 10.5px;
+  color: var(--text-muted);
+}
+
+/* Athletic Regimen Switcher Widget */
+.arc-workout-filters {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.arc-workout-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  background: rgba(5, 6, 10, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  padding: 12px;
+}
+.arc-workout-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 12.5px;
+}
+.arc-workout-row .ex-name { color: #FFFFFF; font-weight: 700; }
+.arc-workout-row .ex-sets {
+  font-family: var(--db-mono);
+  font-size: 11px;
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+/* Security & Zero Ads Architecture Inspector */
+.arc-sec-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+}
+.arc-sec-tab {
+  padding: 8px 10px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+.arc-sec-tab.active {
+  background: rgba(56, 189, 248, 0.12);
+  border-color: rgba(56, 189, 248, 0.45);
+  color: #FFFFFF;
+}
+.arc-sec-panel {
+  background: rgba(5, 6, 10, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+.arc-sec-panel strong {
+  display: block;
+  color: #FFFFFF;
+  font-size: 13.5px;
+  margin-bottom: 4px;
+}
+.arc-sec-code {
+  margin-top: 8px;
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  font-family: var(--db-mono);
+  font-size: 10.5px;
+  color: #6EE7B7;
+}
+
+/* Compact 12-Module Filterable Visual Bento Grid */
+.arc-bento-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.arc-bento-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.arc-filter-btn {
+  padding: 8px 15px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.arc-filter-btn:hover { color: #FFFFFF; border-color: var(--border-hover); }
+.arc-filter-btn.active {
+  background: var(--ember-gradient);
+  border-color: transparent;
+  color: #FFFFFF;
+  box-shadow: 0 4px 16px var(--ember-glow);
+}
+.arc-bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+@media (max-width: 980px) {
+  .arc-bento-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 620px) {
+  .arc-bento-grid { grid-template-columns: 1fr; }
+}
+.arc-bento-card {
+  background: linear-gradient(170deg, rgba(20, 24, 35, 0.88) 0%, rgba(11, 13, 20, 0.96) 100%);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.24s var(--ease-out), border-color 0.24s ease, box-shadow 0.24s ease;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+.arc-bento-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-hover);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.62), 0 0 24px var(--gold-glow);
+}
+.arc-bento-thumb {
+  position: relative;
+  height: 175px;
+  overflow: hidden;
+  background: #050609;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+.arc-bento-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 14%;
+  transition: transform 0.4s var(--ease-out), filter 0.3s ease;
+  filter: brightness(0.92) contrast(1.04);
+}
+.arc-bento-card:hover .arc-bento-thumb img {
+  transform: scale(1.05);
+  filter: brightness(1.04) contrast(1.06);
+}
+.arc-bento-thumb::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(6, 7, 11, 0.05) 35%, rgba(11, 13, 20, 0.94) 100%);
+  pointer-events: none;
+}
+.arc-bento-chip {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  font-family: var(--db-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(7, 8, 12, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--gold);
+  backdrop-filter: blur(8px);
+}
+.arc-bento-inspect {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  font-family: var(--db-mono);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.10);
+  color: #FFFFFF;
+  opacity: 0.78;
+  transition: opacity 0.2s ease, background 0.2s ease;
+}
+.arc-bento-card:hover .arc-bento-inspect {
+  opacity: 1;
+  background: var(--ember);
+}
+.arc-bento-body {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+.arc-bento-title {
+  font-family: var(--font-display);
+  font-size: 19px;
+  line-height: 1.15;
+  color: #FFFFFF;
+}
+.arc-bento-desc {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin: 0;
+}
+.arc-bento-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+.arc-bento-specs span {
+  font-family: var(--db-mono);
+  font-size: 10.5px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  color: var(--silver);
+}
+
 </style>
 </head>
 <body>
@@ -2616,21 +3792,22 @@
 <!-- Navigation Bar -->
 <header class="navbar" id="navbar">
   <div class="wrap nav-inner">
-    <a href="#hero" class="nav-brand" aria-label="The Arc Home">
-      <img src="assets/branding/the-arc-symbol-primary.png" alt="The Arc Emblem" width="39" height="32" style="object-fit: contain; vertical-align: middle;" />
-      <span>THE ARC</span>
+    <a href="#hero" class="nav-brand" aria-label="ARCRISE Home">
+      <img src="assets/branding/arcrise-figure-transparent.png" alt="ARCRISE Emblem" width="34" height="34" style="object-fit: contain; vertical-align: middle;" />
+      <span>ARCRISE</span>
     </a>
 
     <nav class="nav-links" aria-label="Primary Navigation">
       <a href="#overview" class="nav-link">Overview</a>
+      <a href="#motion-studio" class="nav-link">Motion UI</a>
       <a href="#system" class="nav-link">The System</a>
       <a href="#workouts" class="nav-link">Workouts</a>
       <a href="#evolution" class="nav-link">Roadmap</a>
-      <a href="#progression" class="nav-link">Progression</a>
       <a href="#philosophy" class="nav-link">Philosophy</a>
     </nav>
 
     <div class="nav-actions">
+      <a href="https://github.com/Azhar0209/Arcrise" target="_blank" rel="noopener noreferrer" class="btn-apk-nav" aria-label="ARCRISE GitHub Repository">GitHub ↗</a>
       <a href="#register" class="btn btn-primary" style="padding: 10px 20px; font-size: 13.5px;">Pre-Register</a>
       <button class="hamburger-btn" id="menuToggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
@@ -2666,8 +3843,8 @@
     <div>
       <div class="mobile-drawer-head">
         <div class="nav-brand">
-          <img src="assets/branding/the-arc-symbol-primary.png" alt="The Arc Logo" width="34" height="28" style="object-fit: contain; vertical-align: middle;" />
-          <span>THE ARC</span>
+          <img src="assets/branding/arcrise-figure-transparent.png" alt="ARCRISE Logo" width="32" height="32" style="object-fit: contain; vertical-align: middle;" />
+          <span>ARCRISE</span>
         </div>
         <button id="menuClose" style="background:transparent;border:none;color:var(--text-primary);cursor:pointer;padding:8px;" aria-label="Close Menu">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
@@ -2675,12 +3852,13 @@
       </div>
       <nav class="mobile-drawer-links">
         <a href="#overview" class="mobile-drawer-link">Overview</a>
+        <a href="#motion-studio" class="mobile-drawer-link">Motion UI</a>
         <a href="#system" class="mobile-drawer-link">The System</a>
         <a href="#workouts" class="mobile-drawer-link">Workouts</a>
         <a href="#evolution" class="mobile-drawer-link">Evolution &amp; Roadmap</a>
-        <a href="#progression" class="mobile-drawer-link">Progression</a>
         <a href="#philosophy" class="mobile-drawer-link">Philosophy</a>
-        <a href="terms.html" class="mobile-drawer-link" style="font-size: 16px; margin-top: 14px; color: var(--text-muted);">Terms &amp; Conditions</a>
+        <a href="https://github.com/Azhar0209/Arcrise" target="_blank" rel="noopener noreferrer" class="mobile-drawer-link" style="font-size: 16px; margin-top: 8px; color: var(--gold);">GitHub Repository ↗</a>
+        <a href="terms.html" class="mobile-drawer-link" style="font-size: 16px; color: var(--text-muted);">Terms &amp; Conditions</a>
         <a href="privacy.html" class="mobile-drawer-link" style="font-size: 16px; color: var(--text-muted);">Privacy Policy</a>
       </nav>
     </div>
@@ -2696,29 +3874,85 @@
   <section class="hero-section" id="hero">
     <div class="hero-ambient" aria-hidden="true"></div>
     <div class="wrap hero-content">
-      <div class="badge badge-ember" style="margin-bottom: 24px;">
-        PRE-REGISTRATION OPEN · EMBARK ON YOUR ARC
+      <!-- Prompt-Motion Telemetry HUD Strip -->
+      <div class="pm-hud-bar">
+        <span class="pm-accent-dot" aria-hidden="true"></span>
+        <span>ARCRISE OS // v1.4.5 · ZERO ADS · GMAIL OTP + CLOUD SYNC</span>
       </div>
 
-      <div class="hero-symbol-wrapper">
-        <div class="hero-symbol-glow"></div>
-        <img src="assets/branding/the-arc-symbol-primary.png" class="hero-symbol-img" alt="The Arc Sculpted Mark" width="111" height="90" style="object-fit: contain;" />
+      <!-- Updated Arcrise Emblem + Kinetic Orbital Ring -->
+      <div class="hero-brand-reveal">
+        <div class="hero-orbit-emblem" aria-hidden="true">
+          <div class="hero-orbit-ring-outer"></div>
+          <div class="hero-orbit-ring-inner"></div>
+          <img src="assets/branding/arcrise-figure-transparent.png" class="hero-orbit-core" width="82" height="82" alt="ARCRISE Emblem" />
+        </div>
+
+        <div class="hero-lockup-bar">
+          <img src="assets/branding/arcrise-wordmark-gold-transparent.png" height="24" alt="ARCRISE" style="height: 24px; width: auto; object-fit: contain;" />
+        </div>
+      </div>
+
+      <!-- DesignBookmark Scramble Text Readout -->
+      <div>
+        <div class="db-scramble-line" id="heroScrambleLine" role="status" aria-live="polite" title="Hover to decode directive"></div>
       </div>
 
       <h1 class="hero-title">
         Become Who You<br>Set Out to Be.
       </h1>
 
+      <!-- DesignBookmark Word Roll -->
+      <div class="db-word-roll" id="heroWordRoll" tabindex="0" role="button" aria-label="Built for athletes">
+        <span>Built for</span>
+        <span class="db-roll-slot" id="heroRollSlot"></span>
+      </div>
+
       <p class="hero-lead">
-        The disciplined operating system for personal progression. Daily task architecture, structured training routines, consistency heatmaps, and a real community leaderboard · unified into one connected system.
+        The ad-free operating system for personal progression. Daily task architecture, structured training routines, 90-day consistency heatmaps, and a verified community leaderboard · unified into one sovereign system.
       </p>
 
       <div class="hero-ctas">
-        <a href="#register" class="btn btn-primary">Pre-Register for Launch →</a>
-        <a href="#system" class="btn btn-secondary">Explore the System ↓</a>
+        <div class="db-mag-wrap" data-mag>
+          <a href="#register" class="btn btn-primary db-mag-btn"><span>Pre-Register for Launch →</span></a>
+        </div>
+        <div class="db-mag-wrap" data-mag>
+          <a href="#motion-studio" class="btn btn-secondary db-mag-btn"><span>Experience Motion UI ↓</span></a>
+        </div>
+        <div class="db-mag-wrap" data-mag>
+          <a href="https://github.com/Azhar0209/Arcrise" target="_blank" rel="noopener noreferrer" class="btn-apk-hero db-mag-btn"><span>View on GitHub ↗</span></a>
+        </div>
       </div>
 
-      <p class="hero-micro">No noise. One direct notification when launch is approaching.</p>
+      <p class="hero-micro">100% ad-free · Real Gmail 6-digit login verification · No spam or noise.</p>
+
+      <!-- DesignBookmark Morph Island Live OS Status -->
+      <div class="db-morph-wrap reveal">
+        <div class="db-morph-island" id="heroMorphIsland" role="button" tabindex="0" aria-label="Cycle live ARCRISE status">
+          <div class="db-island-state on" data-s="idle">
+            <span style="display:inline-flex;align-items:center;gap:8px;"><span class="pm-accent-dot"></span><span>ARCRISE v1.4.5 Ready</span></span>
+            <span class="db-island-sub">Build 145</span>
+          </div>
+          <div class="db-island-state" data-s="focus">
+            <span style="color:#F4E4A6;">⚡ Deep Work Sprint</span>
+            <span class="db-island-sub" id="islandTimerText" style="font-family:var(--db-mono);color:#FFFFFF;">25:00</span>
+          </div>
+          <div class="db-island-state" data-s="streak">
+            <span style="color:#4ECCA3;">🛡️ Comeback Shield</span>
+            <span class="db-island-sub" id="islandStreakPct" style="font-family:var(--db-mono);color:#4ECCA3;">21d Protected</span>
+          </div>
+          <div class="db-island-state" data-s="auth">
+            <span>🔐 Gmail OTP + Firebase</span>
+            <span class="db-island-sub" style="color:#D4AF37;">Verified</span>
+          </div>
+        </div>
+        <div class="db-island-pills">
+          <button type="button" class="db-island-btn" data-go="idle" aria-pressed="true">System</button>
+          <button type="button" class="db-island-btn" data-go="focus" aria-pressed="false">Focus</button>
+          <button type="button" class="db-island-btn" data-go="streak" aria-pressed="false">Streak</button>
+          <button type="button" class="db-island-btn" data-go="auth" aria-pressed="false">Security</button>
+        </div>
+      </div>
 
       <!-- Layered Smartphone Showcase with Real App Screenshot -->
       <div class="hero-showcase reveal">
@@ -2734,11 +3968,21 @@
             </div>
           </div>
 
-          <!-- Phone Device Frame with Phase 5.3 Screenshot -->
+          <!-- Phone Device Frame with Opening Logo Animation -> Dashboard Crossfade -->
           <div class="phone-frame">
             <div class="phone-island"></div>
             <div class="phone-screen">
-              <img src="assets/screenshots/v5/audit_01_today_workday.png" alt="The Arc Today Dashboard Interface" loading="eager" />
+              <img src="assets/screenshots/v5/audit_01_today_workday.png" alt="ARCRISE Today Dashboard Interface" loading="eager" />
+              <video
+                id="heroIntroVideo"
+                class="hero-phone-intro-vid"
+                muted
+                playsinline
+                autoplay
+                preload="auto"
+                poster="assets/branding/arcrise-intro-poster.jpg"
+                src="assets/branding/arcrise-intro.mp4"
+              ></video>
             </div>
           </div>
 
@@ -2755,7 +3999,7 @@
 
           <!-- Bottom Metric Pill -->
           <div class="floating-pill pill-bottom">
-            <div class="pill-icon" style="background: rgba(124, 92, 255, 0.15); color: var(--violet);">
+            <div class="pill-icon" style="background: rgba(56, 189, 248, 0.15); color: var(--cyan);">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
             </div>
             <div>
@@ -2764,6 +4008,7 @@
             </div>
           </div>
         </div>
+        <button type="button" class="hero-replay-btn" id="replayHeroLogoBtn">↻ Replay Logo Animation</button>
       </div>
     </div>
   </section>
@@ -2779,23 +4024,26 @@
         </p>
       </div>
 
-      <!-- Tab Switcher with Complete Phase 5 Feature Suite -->
-      <div class="showcase-tabs reveal" role="tablist">
-        <button class="showcase-tab active" data-target="dashboard" role="tab" aria-selected="true">1. Today Dashboard</button>
-        <button class="showcase-tab" data-target="matrix" role="tab" aria-selected="false">2. 90-Day Matrix</button>
-        <button class="showcase-tab" data-target="quests" role="tab" aria-selected="false">3. Quests &amp; Feats</button>
-        <button class="showcase-tab" data-target="focus" role="tab" aria-selected="false">4. Focus Chamber</button>
-        <button class="showcase-tab" data-target="workouts" role="tab" aria-selected="false">5. Athletic Workouts</button>
-        <button class="showcase-tab" data-target="leaderboard" role="tab" aria-selected="false">6. Global Podium</button>
-        <button class="showcase-tab" data-target="squads" role="tab" aria-selected="false">7. Squads &amp; Duos</button>
-        <button class="showcase-tab" data-target="pro" role="tab" aria-selected="false">8. Arc Pro Matrix</button>
+      <!-- Stretchy Two-Spring Tab Switcher (DesignBookmark Tab Pill) -->
+      <div class="db-tab-rail-wrap reveal">
+        <div class="db-tab-rail" id="showcaseTabRail" role="tablist">
+          <span class="db-tab-pill-indicator" id="showcaseTabPill" aria-hidden="true"></span>
+          <button class="showcase-tab active" data-target="dashboard" role="tab" aria-selected="true">1. Today Dashboard</button>
+          <button class="showcase-tab" data-target="matrix" role="tab" aria-selected="false">2. 90-Day Matrix</button>
+          <button class="showcase-tab" data-target="quests" role="tab" aria-selected="false">3. Quests &amp; Feats</button>
+          <button class="showcase-tab" data-target="focus" role="tab" aria-selected="false">4. Focus Chamber</button>
+          <button class="showcase-tab" data-target="workouts" role="tab" aria-selected="false">5. Athletic Workouts</button>
+          <button class="showcase-tab" data-target="leaderboard" role="tab" aria-selected="false">6. Global Podium</button>
+          <button class="showcase-tab" data-target="squads" role="tab" aria-selected="false">7. Squads &amp; Duos</button>
+          <button class="showcase-tab" data-target="pro" role="tab" aria-selected="false">8. ARCRISE Pro Matrix</button>
+        </div>
       </div>
 
       <!-- Interactive Showcase Viewer -->
       <div class="showcase-viewer reveal">
         <div class="showcase-img-stage">
           <div class="showcase-screen-wrap">
-            <img id="showcaseImg" src="assets/screenshots/v5/audit_01_today_workday.png" alt="The Arc Active Dashboard Screen" />
+            <img id="showcaseImg" src="assets/screenshots/v5/audit_01_today_workday.png" alt="ARCRISE Active Dashboard Screen" />
           </div>
         </div>
         <div class="showcase-info">
@@ -2823,20 +4071,182 @@
     </div>
   </section>
 
+  <!-- NEW: Sovereign Motion Studio (DesignBookmark + Prompt Motion Interactive Section) -->
+  <section class="motion-studio-section" id="motion-studio">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="badge badge-gold" style="margin-bottom: 14px;">
+          DESIGNBOOKMARK MOTION · PROMPT MOTION PHYSICS
+        </div>
+        <h2 class="section-title">Tactile Physics You Can Feel.<br>Zero Cliché Bloat.</h2>
+        <p class="section-desc">
+          Every tap inside ARCRISE runs on real 4-substep spring equations—from live telemetry curves and stacked quote cards to rolling plan digits and hold-to-commit verification. Test the actual components below.
+        </p>
+      </div>
+
+      <div class="motion-studio-grid">
+        <!-- 1. Stat Card (12-spring animated curve) -->
+        <div class="db-stage-card reveal">
+          <div class="db-card-head">
+            <span class="db-card-badge">01 // SPRING TELEMETRY</span>
+            <span class="db-card-hint">Click Week / Month / Season</span>
+          </div>
+          <div class="db-stat-panel" id="dbStatCard">
+            <div class="db-stat-top">
+              <div>
+                <p class="db-stat-label">Cumulative Execution XP</p>
+                <p class="db-stat-big" id="dbStatBig">5,840 XP</p>
+              </div>
+              <span class="db-stat-delta" id="dbStatDelta">+24.8%</span>
+            </div>
+            <div class="db-stat-chart-wrap">
+              <svg class="db-stat-chart" id="dbStatSvg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="dbStatArea" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.34" />
+                    <stop offset="100%" stop-color="#FF1E3C" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path id="dbStatFill" fill="url(#dbStatArea)" />
+                <path id="dbStatLine" fill="none" stroke="#D4AF37" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span class="db-stat-dot" id="dbStatDot"></span>
+            </div>
+            <div class="db-seg" id="dbStatSeg">
+              <span class="pill" id="dbStatPill"></span>
+              <button type="button" data-r="0">Week</button>
+              <button type="button" data-r="1" class="is-on">Month</button>
+              <button type="button" data-r="2">Season</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Fan Cards -->
+        <div class="db-stage-card reveal">
+          <div class="db-card-head">
+            <span class="db-card-badge">02 // FAN PILLARS</span>
+            <span class="db-card-hint">Hover or tap any card</span>
+          </div>
+          <div class="db-fan-stage">
+            <div class="db-fan" id="dbFanStack">
+              <div class="db-fan-card" data-idx="0">
+                <span class="db-fan-num">01 / BODY</span>
+                <div>
+                  <div class="db-fan-title">Iron Training</div>
+                  <p class="db-fan-desc">Warm-up mobility, compound sets, and progressive splits.</p>
+                </div>
+              </div>
+              <div class="db-fan-card" data-idx="1">
+                <span class="db-fan-num">02 / MIND</span>
+                <div>
+                  <div class="db-fan-title">Focus Chamber</div>
+                  <p class="db-fan-desc">25/5 &amp; 50/10 Pomodoro blocks with acoustic chimes.</p>
+                </div>
+              </div>
+              <div class="db-fan-card" data-idx="2">
+                <span class="db-fan-num">03 / STREAK</span>
+                <div>
+                  <div class="db-fan-title">90-Day Matrix</div>
+                  <p class="db-fan-desc">Unbroken daily consistency + Comeback Shield protection.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Swipe Deck -->
+        <div class="db-stage-card reveal">
+          <div class="db-card-head">
+            <span class="db-card-badge">03 // SWIPE DIRECTIVES</span>
+            <span class="db-card-hint">Drag left/right or tap arrows</span>
+          </div>
+          <div class="db-deck-stage">
+            <div class="db-deck" id="dbSwipeDeck">
+              <div class="db-deck-card">
+                <span class="db-deck-stamp save">SAVE</span>
+                <span class="db-deck-stamp skip">SKIP</span>
+                <div class="db-deck-quote">“You don't rise to your goals. You fall to the level of your systems.”</div>
+                <div class="db-deck-author">JAMES CLEAR // SYSTEM ARCHITECTURE</div>
+              </div>
+              <div class="db-deck-card">
+                <span class="db-deck-stamp save">SAVE</span>
+                <span class="db-deck-stamp skip">SKIP</span>
+                <div class="db-deck-quote">“Waste no more time arguing what a good athlete should be. Be one.”</div>
+                <div class="db-deck-author">MARCUS AURELIUS // STOIC ARENA</div>
+              </div>
+              <div class="db-deck-card">
+                <span class="db-deck-stamp save">SAVE</span>
+                <span class="db-deck-stamp skip">SKIP</span>
+                <div class="db-deck-quote">“Motivation fluctuates daily. Your schedule of 12 non-negotiables does not.”</div>
+                <div class="db-deck-author">ARCRISE // PROTOCOL STANDARD</div>
+              </div>
+              <div class="db-deck-card">
+                <span class="db-deck-stamp save">SAVE</span>
+                <span class="db-deck-stamp skip">SKIP</span>
+                <div class="db-deck-quote">“Small compound victories logged over 90 days build an unbreakable identity.”</div>
+                <div class="db-deck-author">SOVEREIGN // CONSISTENCY ENGINE</div>
+              </div>
+            </div>
+            <div class="db-deck-controls">
+              <button type="button" class="db-deck-btn" id="deckSkipBtn">✕ Skip</button>
+              <button type="button" class="db-deck-btn" id="deckSaveBtn" style="color:#D4AF37;border-color:rgba(212,175,55,0.4);">★ Save Directive</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Plan Switch + Hold to Commit -->
+        <div class="db-stage-card reveal">
+          <div class="db-card-head">
+            <span class="db-card-badge">04 // PRO SWITCH &amp; HOLD CTA</span>
+            <span class="db-card-hint">Switch tiers · Hold button 1.2s</span>
+          </div>
+          <div class="db-plan-panel">
+            <div class="db-plan-seg" id="dbPlanSeg" role="radiogroup" aria-label="ARCRISE Pro Pricing">
+              <span class="hl" id="dbPlanHl" aria-hidden="true"></span>
+              <button type="button" role="radio" aria-checked="false" data-plan="monthly">Monthly</button>
+              <button type="button" role="radio" aria-checked="true" data-plan="yearly">Yearly</button>
+              <button type="button" role="radio" aria-checked="false" data-plan="lifetime">Lifetime</button>
+            </div>
+
+            <div class="db-plan-price-row">
+              <div class="db-plan-price">
+                <span style="font-size:24px;color:var(--gold);margin-right:3px;">₹</span>
+                <span id="dbPlanRoller" aria-hidden="true"></span>
+                <span id="dbPlanUnit" style="font-size:14px;color:var(--text-secondary);font-family:var(--font-body);margin-left:6px;">/year</span>
+              </div>
+              <span class="db-plan-save" id="dbPlanSaveBadge">SAVE 37%</span>
+            </div>
+            <div class="db-plan-sub" id="dbPlanSubText">Full 90-day analytics &amp; Zero Ads · Cancel anytime</div>
+
+            <div class="db-hold-wrap">
+              <button type="button" class="db-hold" id="dbHoldBtn" aria-label="Hold to commit to daily protocol">
+                <span class="label base">Hold 1.2s to Lock Protocol</span>
+                <span class="fill" id="dbHoldFill"></span>
+                <span class="label top" id="dbHoldTop" aria-hidden="true">Hold 1.2s to Lock Protocol</span>
+                <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+              </button>
+              <div class="db-hold-sub" id="dbHoldStatus">Release early triggers spring rejection</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Philosophy & The Three Pillars -->
   <section class="section-pad" id="philosophy">
     <div class="wrap">
       <div class="philosophy-card reveal">
         <span class="quote-symbol" aria-hidden="true">“</span>
         <blockquote class="quote-text">
-          “You don’t rise to your goals.<br>You fall to the <em>level of your habits.</em>”
+          <span class="db-read-along" id="philosophyReadAlong"><span class="db-read-pill" id="philosophyReadPill" aria-hidden="true"></span></span>
         </blockquote>
-        <div class="quote-author">James Clear &nbsp;·&nbsp; Featured in The Arc Mindset Archive</div>
+        <div class="quote-author">James Clear &nbsp;·&nbsp; Featured in ARCRISE Mindset Archive</div>
       </div>
 
       <div class="section-head reveal">
         <div class="section-tag">The Operating Philosophy</div>
-        <h2 class="section-title">The Three Pillars of The Arc</h2>
+        <h2 class="section-title">The Three Pillars of ARCRISE</h2>
         <p class="section-desc">
           Discipline is not an emotion you wait to feel. It is a physical contract with yourself renewed through daily action.
         </p>
@@ -2847,7 +4257,7 @@
           <div class="pillar-num">01 / PRINCIPLE</div>
           <h3 class="pillar-title">System Over Emotion</h3>
           <p class="pillar-desc">
-            Motivation is fleeting; architecture is durable. The Arc limits your daily list to a strict cap of 12 weighted actions, stripping away decision fatigue and ensuring you focus only on the non-negotiables.
+            Motivation is fleeting; architecture is durable. ARCRISE limits your daily list to a strict cap of 12 weighted actions, stripping away decision fatigue and ensuring you focus only on the non-negotiables.
           </p>
         </div>
 
@@ -2873,385 +4283,302 @@
   <!-- Deep Feature Showcase (Alternating Layouts) -->
   <section class="section-pad" id="system">
     <div class="wrap">
+      <div class="section-head reveal" style="margin-bottom: 36px;">
+        <div class="section-tag">SOVEREIGN OS · COMMAND CENTER</div>
+        <h2 class="section-title">Every System. Zero Scroll Fatigue.</h2>
+        <p class="section-desc">
+          Skip endless walls of text. Switch color atmospheres live, test real ARCRISE protocols below, filter all 12 core engines, and click any screen card for a full 1:1 preview.
+        </p>
 
-      <!-- Feature 1: Task Architecture -->
-      <div class="feature-row reveal">
-        <div class="feature-visual">
-          <div class="feature-visual-frame">
-            <img src="assets/screenshots/v5/audit_04_habits_explore.png" alt="Task &amp; Habit Architecture Interface" loading="eager" />
+        <!-- Live Website Color Atmosphere Switcher -->
+        <div class="arc-theme-bar" id="arcThemeBar" role="group" aria-label="Theme Atmosphere Switcher">
+          <span class="arc-theme-label">Palette:</span>
+          <button type="button" class="arc-theme-btn active" data-arc-theme="obsidian">
+            <span class="arc-theme-swatch" style="background: linear-gradient(135deg, #E6BF49, #FF2E43);"></span>
+            Obsidian Gold
+          </button>
+          <button type="button" class="arc-theme-btn" data-arc-theme="crimson">
+            <span class="arc-theme-swatch" style="background: linear-gradient(135deg, #FF1E3C, #F59E0B);"></span>
+            Crimson Pulse
+          </button>
+          <button type="button" class="arc-theme-btn" data-arc-theme="arctic">
+            <span class="arc-theme-swatch" style="background: linear-gradient(135deg, #38BDF8, #0284C7);"></span>
+            Arctic Cyan
+          </button>
+          <button type="button" class="arc-theme-btn" data-arc-theme="emerald">
+            <span class="arc-theme-swatch" style="background: linear-gradient(135deg, #10B981, #34D399);"></span>
+            Bio Matrix
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive 3-Card OS Command Deck -->
+      <div class="arc-command-grid reveal">
+        <!-- Card 1: Live 28-Day / 90-Day Discipline Matrix Sandbox -->
+        <div class="arc-cmd-card">
+          <div class="arc-cmd-head">
+            <div>
+              <div class="arc-cmd-kicker">01 // HABIT ENGINE</div>
+              <h3 class="arc-cmd-title">Discipline Matrix</h3>
+            </div>
+            <span class="arc-cmd-badge" id="arcMatrixShieldBadge">🛡 Shield Armed</span>
           </div>
-          <div class="feature-badge-callout">
-            <strong>Custom Day Types</strong>
-            <span>Workday vs. Free Day rhythm mapping</span>
+
+          <div class="arc-heatmap-controls">
+            <div class="arc-seg-mini" id="arcDayTypeSeg" role="group" aria-label="Day Type Mode">
+              <button type="button" class="active" data-daytype="workday">Workday Mode</button>
+              <button type="button" data-daytype="freeday">Free Day</button>
+            </div>
+            <button type="button" class="btn-water-reset" id="arcLogTodayBtn" style="padding: 6px 11px; font-weight: 700; color: #FFFFFF;">+ Log Today</button>
+          </div>
+
+          <div class="arc-matrix-grid" id="arcMatrixGrid" aria-label="Interactive discipline consistency heatmap"></div>
+
+          <div class="arc-matrix-stats">
+            <div class="arc-mini-stat">
+              <strong id="arcMatrixPct">78%</strong>
+              <span>Consistency</span>
+            </div>
+            <div class="arc-mini-stat">
+              <strong id="arcMatrixStreak" style="color: var(--gold);">11d</strong>
+              <span>Live Streak</span>
+            </div>
+            <div class="arc-mini-stat">
+              <strong id="arcMatrixXp" style="color: var(--mint);">+540</strong>
+              <span>Matrix XP</span>
+            </div>
           </div>
         </div>
-        <div class="feature-text-block">
-          <div class="section-tag">HABIT ARCHITECTURE</div>
-          <h2 class="feature-title">Shape Your Day by Schedule, Not Guesswork.</h2>
-          <p class="feature-lead">
-            Real life has different rhythms. The Arc provides dedicated presets for Workdays and Free Days, letting you assign point weights (+5, +10, +15) based on task difficulty.
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            Choose from prompts across workouts, deep study, technical skill practice, high-protein nutrition, sleep schedules, and reading—or create custom actions tailored to your discipline.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">+15 Workout / Exercise</span>
-            <span class="f-pill">+15 Deep Work / Build</span>
-            <span class="f-pill">+10 Nutrition Target</span>
-            <span class="f-pill">+10 Technical Study</span>
-            <span class="f-pill">+5 Sleep on Time</span>
+
+        <!-- Card 2: Athletic Regimen Split Switcher -->
+        <div class="arc-cmd-card" id="workouts">
+          <div class="arc-cmd-head">
+            <div>
+              <div class="arc-cmd-kicker">02 // PHYSICAL PROTOCOL</div>
+              <h3 class="arc-cmd-title">Live Workout Builder</h3>
+            </div>
+            <span class="arc-cmd-badge" id="arcWorkoutXp">+15 XP</span>
+          </div>
+
+          <div class="arc-workout-filters">
+            <div class="arc-seg-mini" id="arcLevelSeg">
+              <button type="button" class="active" data-val="beginner">Beginner</button>
+              <button type="button" data-val="advanced">Advanced</button>
+            </div>
+            <div class="arc-seg-mini" id="arcGearSeg">
+              <button type="button" class="active" data-val="bodyweight">Bodyweight</button>
+              <button type="button" data-val="gym">Gym</button>
+            </div>
+            <div class="arc-seg-mini" id="arcDurSeg">
+              <button type="button" data-val="30m" class="active">30m</button>
+              <button type="button" data-val="10m">10m</button>
+            </div>
+          </div>
+
+          <div class="arc-workout-list" id="arcWorkoutList"></div>
+
+          <div style="display: flex; align-items: center; justify-content: space-between; font-size: 12px; color: var(--text-muted);">
+            <span id="arcWorkoutMeta">Warm-up · Compound Sets · Mobility</span>
+            <button type="button" class="btn-water-reset" style="padding: 5px 10px;" onclick="window.openArcLightbox && window.openArcLightbox('assets/screenshots/v5/audit_14_fitness_workouts.png', 'Structured Athletic Regimens')">View Screen ↗</button>
+          </div>
+        </div>
+
+        <!-- Card 3: Zero-Ads & Verified Auth Architecture Inspector -->
+        <div class="arc-cmd-card">
+          <div class="arc-cmd-head">
+            <div>
+              <div class="arc-cmd-kicker">03 // TRUST &amp; SECURITY</div>
+              <h3 class="arc-cmd-title">Zero-Ads Architecture</h3>
+            </div>
+            <span class="arc-cmd-badge" style="color: var(--mint); border-color: rgba(16, 185, 129, 0.35);">v1.4.5 Verified</span>
+          </div>
+
+          <div class="arc-sec-tabs" id="arcSecTabs">
+            <button type="button" class="arc-sec-tab active" data-sec="otp">Gmail 6-Digit OTP</button>
+            <button type="button" class="arc-sec-tab" data-sec="auth">Firebase Password</button>
+            <button type="button" class="arc-sec-tab" data-sec="noads">Zero Ads Forever</button>
+            <button type="button" class="arc-sec-tab" data-sec="sync">Offline + Cloud Vault</button>
+          </div>
+
+          <div class="arc-sec-panel" id="arcSecPanel">
+            <strong>Real Server-Sent Gmail Verification</strong>
+            Sign-up challenges dispatch genuine 6-digit OTPs from the serverless mailer directly to your inbox—zero fake client-side codes.
+            <div class="arc-sec-code">POST /api/auth-otp · 600s TTL · Single-use SHA hash</div>
           </div>
         </div>
       </div>
 
-      <!-- Feature 2: Structured Physical Training -->
-      <div class="feature-row reversed reveal" id="workouts">
-        <div class="feature-visual">
-          <div class="feature-visual-frame">
-            <img src="assets/screenshots/v5/audit_14_fitness_workouts.png" alt="Structured Athletic Regimens" loading="eager" />
-          </div>
-          <div class="feature-badge-callout">
-            <strong>Athletic Regimens</strong>
-            <span>Compound splits &amp; conditioning</span>
-          </div>
+      <!-- Compact Filterable 12-Module Visual Bento Grid -->
+      <div class="arc-bento-toolbar reveal">
+        <div>
+          <span style="font-family: var(--db-mono); font-size: 11px; letter-spacing: 0.14em; color: var(--gold); text-transform: uppercase;">CORE OS MODULES · TAP ANY CARD TO INSPECT</span>
         </div>
-        <div class="feature-text-block">
-          <div class="section-tag">PHYSICAL TRAINING</div>
-          <h2 class="feature-title">Zero Filler. Real Sets and Reps.</h2>
-          <p class="feature-lead">
-            Move with purpose every single day. Filter workouts instantly by your experience level (Beginner vs. Advanced), equipment availability (Bodyweight vs. Gym), and time constraints.
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            Every routine is structured chronologically from warm-up joint mobility to compound main sets (push-ups, squats, pull-ups, planks) and active cool-down stretching.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">Beginner to Advanced</span>
-            <span class="f-pill">Zero Equipment Options</span>
-            <span class="f-pill">Full Mobility Warm-Up</span>
-            <span class="f-pill">Stretching &amp; Recovery</span>
-          </div>
+        <div class="arc-bento-filters" id="arcBentoFilters" role="tablist" aria-label="Filter OS Modules">
+          <button type="button" class="arc-filter-btn active" data-cat="all">All Modules (12)</button>
+          <button type="button" class="arc-filter-btn" data-cat="execution">Execution &amp; Focus</button>
+          <button type="button" class="arc-filter-btn" data-cat="body">Training &amp; Nutrition</button>
+          <button type="button" class="arc-filter-btn" data-cat="arena">Arena &amp; RPG</button>
+          <button type="button" class="arc-filter-btn" data-cat="analytics">Biometrics &amp; Pro</button>
         </div>
       </div>
 
-      <!-- Feature 3: Consistency Heatmap & Calendar -->
-      <div class="feature-row reveal">
-        <div class="feature-visual">
-          <div class="feature-visual-frame">
-            <img src="assets/screenshots/v5/audit_07_progress_90day_matrix.png" alt="90-Day Habit Matrix and Heatmap" loading="eager" />
+      <div class="arc-bento-grid reveal" id="arcBentoGrid">
+        <article class="arc-bento-card" data-cat="execution" data-img="assets/screenshots/v5/audit_04_habits_explore.png" data-title="Task &amp; Habit Architecture">
+          <div class="arc-bento-thumb">
+            <span class="arc-bento-chip">HABIT ARCHITECTURE</span>
+            <span class="arc-bento-inspect">Inspect ↗</span>
+            <img src="assets/screenshots/v5/audit_04_habits_explore.png" alt="Task and Habit Architecture" loading="lazy" />
           </div>
-          <div class="feature-badge-callout">
-            <strong>90-Day Matrix</strong>
-            <span>Emerald (100%) &amp; Amber (Partial) precision</span>
+          <div class="arc-bento-body">
+            <h3 class="arc-bento-title">Dual Schedule Task Architecture</h3>
+            <p class="arc-bento-desc">Dedicated Workday and Free Day presets with weighted +5/+10/+15 XP difficulty tiers.</p>
+            <div class="arc-bento-specs"><span>Max 12 Actions</span><span>Schedule Lock</span></div>
           </div>
-        </div>
-        <div class="feature-text-block">
-          <div class="section-tag">CONSISTENCY HEATMAP</div>
-          <h2 class="feature-title">Prove Your Discipline Month After Month.</h2>
-          <p class="feature-lead">
-            Visual proof of what you did—not what you intended to do. The integrated 90-Day Matrix displays your long-term execution depth: high-contrast Emerald for 100% completed protocols, Amber for partial efforts, and glowing Ember for today.
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            Never lose heart over an unavoidable off-day. While streaks reward consecutive consistency, lifetime points are permanently retained, letting you get back in the arena without starting from zero.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">90-Day Visual Grid</span>
-            <span class="f-pill">Permanent Lifetime Points</span>
-            <span class="f-pill">Tri-Ring Consistency</span>
-            <span class="f-pill">Comeback Shield Protection</span>
-          </div>
-        </div>
-      </div>
+        </article>
 
-      <!-- Feature 4: Live Verified Leaderboard -->
-      <div class="feature-row reversed reveal">
-        <div class="feature-visual">
-          <div class="feature-visual-frame">
-            <img src="assets/screenshots/v5/audit_15_compete_athletes_podium.png" alt="Global Verified Community Leaderboard" loading="eager" />
+        <article class="arc-bento-card" data-cat="body" data-img="assets/screenshots/v5/audit_14_fitness_workouts.png" data-title="Structured Athletic Regimens">
+          <div class="arc-bento-thumb">
+            <span class="arc-bento-chip">PHYSICAL TRAINING</span>
+            <span class="arc-bento-inspect">Inspect ↗</span>
+            <img src="assets/screenshots/v5/audit_14_fitness_workouts.png" alt="Structured Athletic Regimens" loading="lazy" />
           </div>
-          <div class="feature-badge-callout">
-            <strong>Global Podium</strong>
-            <span>Firestore live score synchronization</span>
+          <div class="arc-bento-body">
+            <h3 class="arc-bento-title">Chronological Workouts &amp; Splits</h3>
+            <p class="arc-bento-desc">8 matrixed regimens across Beginner/Advanced, Bodyweight/Gym, and 10m/30m conditioning.</p>
+            <div class="arc-bento-specs"><span>Warm-up + Main Sets</span><span>Zero Filler</span></div>
           </div>
-        </div>
-        <div class="feature-text-block">
-          <div class="section-tag">AUTHENTIC COMPETITION</div>
-          <h2 class="feature-title">Compete with Athletes on the Same Path.</h2>
-          <p class="feature-lead">
-            No simulated bot numbers. No fictitious competition. The Arc's community leaderboard compiles live daily points across real users executing their regimens worldwide.
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            See your exact position, evaluate percentile rankings, and draw genuine motivation from peers who refuse to settle. Fair play rules strictly prevent automated manipulation.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">Real-Time Cloud Sync</span>
-            <span class="f-pill">Top 3 Podium Display</span>
-            <span class="f-pill">Percentile Rankings</span>
-            <span class="f-pill">Anti-Bot Fair Play</span>
-          </div>
-        </div>
-      </div>
+        </article>
 
-      <!-- Feature 5: Focus Immersion Chamber -->
-      <div class="feature-row reveal">
-        <div class="feature-visual">
-          <div class="feature-visual-frame">
-            <img src="assets/screenshots/v5/audit_13_focus_immersion_chamber.png" alt="Focus Immersion Chamber and Deep Work Presets" loading="eager" />
+        <article class="arc-bento-card" data-cat="analytics" data-img="assets/screenshots/v5/audit_07_progress_90day_matrix.png" data-title="90-Day Habit Matrix">
+          <div class="arc-bento-thumb">
+            <span class="arc-bento-chip">CONSISTENCY GRID</span>
+            <span class="arc-bento-inspect">Inspect ↗</span>
+            <img src="assets/screenshots/v5/audit_07_progress_90day_matrix.png" alt="90-Day Habit Matrix" loading="lazy" />
           </div>
-          <div class="feature-badge-callout">
-            <strong>Immersion Chamber</strong>
-            <span>Generative soundscapes &amp; deep flow</span>
+          <div class="arc-bento-body">
+            <h3 class="arc-bento-title">90-Day Discipline Heatmap</h3>
+            <p class="arc-bento-desc">High-contrast Emerald completion blocks with Comeback Shield and permanent lifetime XP.</p>
+            <div class="arc-bento-specs"><span>90-Day Horizon</span><span>Streak Shield</span></div>
           </div>
-        </div>
-        <div class="feature-text-block">
-          <div class="section-tag">DEEP WORK ENGINE</div>
-          <h2 class="feature-title">Undivided Focus &amp; High-Velocity Flow.</h2>
-          <p class="feature-lead">
-            Discipline requires deep cognitive focus. The Focus Immersion Chamber provides calibrated Pomodoro sprint intervals (25/5 and 50/10) paired directly with ambient generative soundscapes, tactile vibrations, and browser-synthesized interval chimes.
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            Turn focused sessions into verifiable progress: every completed deep work block earns XP toward your athlete tier while shielding you from external distractions.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">25/5 Sprint &amp; 50/10 Dive</span>
-            <span class="f-pill">Synthesized Soundscapes</span>
-            <span class="f-pill">Haptic Feedback Pulses</span>
-            <span class="f-pill">Automated Focus XP</span>
-          </div>
-        </div>
-      </div>
+        </article>
 
-      <!-- Feature 6: Quests Roadmap & Hall of Feats -->
-      <div class="feature-row reversed reveal">
-        <div class="feature-visual">
-          <div class="feature-visual-frame">
-            <img src="assets/screenshots/v5/audit_09_quests_roadmap.png" alt="Quests Roadmap and Milestone Feats" loading="eager" />
+        <article class="arc-bento-card" data-cat="arena" data-img="assets/screenshots/v5/audit_15_compete_athletes_podium.png" data-title="Global Verified Podium">
+          <div class="arc-bento-thumb">
+            <span class="arc-bento-chip">COMPETITION</span>
+            <span class="arc-bento-inspect">Inspect ↗</span>
+            <img src="assets/screenshots/v5/audit_15_compete_athletes_podium.png" alt="Global Verified Athlete Leaderboard" loading="lazy" />
           </div>
-          <div class="feature-badge-callout">
-            <strong>RPG Milestones</strong>
-            <span>Skill trees &amp; permanent badges</span>
+          <div class="arc-bento-body">
+            <h3 class="arc-bento-title">Global Verified Podium</h3>
+            <p class="arc-bento-desc">Live Firestore leaderboard standings against real athletes—zero bots or fake multipliers.</p>
+            <div class="arc-bento-specs"><span>Top 3 Podium</span><span>Anti-Tamper Rules</span></div>
           </div>
-        </div>
-        <div class="feature-text-block">
-          <div class="section-tag">RPG PROGRESSION</div>
-          <h2 class="feature-title">Milestone Quests &amp; Commemorative Feats.</h2>
-          <p class="feature-lead">
-            Turn personal growth into an epic progression system. Unlock athlete rank tiers from Iron to Sovereign through verified milestones. Complete weekly quest paths and level up four core discipline skill trees.
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            Permanently display your crowning achievements in the Hall of Feats—earned badges commemorating unbroken 30-day streaks, heavy training volume, and sovereign focus records.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">Weekly Quests Roadmap</span>
-            <span class="f-pill">Hall of Feats Badges</span>
-            <span class="f-pill">4 Core Skill Trees</span>
-            <span class="f-pill">Iron to Sovereign Tiers</span>
-          </div>
-        </div>
-      </div>
+        </article>
 
-      <!-- Feature 7: Squad Battles & Duo Accountability -->
-      <div class="feature-row reveal">
-        <div class="feature-visual">
-          <div class="feature-visual-frame">
-            <img src="assets/screenshots/v5/audit_16_compete_squads.png" alt="Squad Battles and Duo Accountability" loading="eager" />
+        <article class="arc-bento-card" data-cat="execution" data-img="assets/screenshots/v5/audit_13_focus_immersion_chamber.png" data-title="Focus Immersion Chamber">
+          <div class="arc-bento-thumb">
+            <span class="arc-bento-chip">DEEP WORK ENGINE</span>
+            <span class="arc-bento-inspect">Inspect ↗</span>
+            <img src="assets/screenshots/v5/audit_13_focus_immersion_chamber.png" alt="Focus Immersion Chamber" loading="lazy" />
           </div>
-          <div class="feature-badge-callout">
-            <strong>Collective Discipline</strong>
-            <span>5-Athlete Squads &amp; 1-on-1 Duos</span>
+          <div class="arc-bento-body">
+            <h3 class="arc-bento-title">Focus Immersion Chamber</h3>
+            <p class="arc-bento-desc">25/5 &amp; 50/10 Pomodoro flow blocks paired with synthesized acoustic chimes and automatic XP.</p>
+            <div class="arc-bento-specs"><span>25/5 &amp; 50/10</span><span>Audio Chimes</span></div>
           </div>
-        </div>
-        <div class="feature-text-block">
-          <div class="section-tag">SOCIAL ACCOUNTABILITY</div>
-          <h2 class="feature-title">Squad Battles &amp; Mutual Accountability.</h2>
-          <p class="feature-lead">
-            Solitary discipline is powerful; collective discipline is unstoppable. Link with an accountability partner in Duo Mode with synchronized streak milestones, or rally with up to four teammates in Squad Battles.
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            Pool your weekly execution score, challenge rival squads, and never let a teammate fall off pace. Mutual respect forged in the daily arena.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">1-on-1 Duo Partnerships</span>
-            <span class="f-pill">5-Person Squad Battles</span>
-            <span class="f-pill">Weekly Collective Scoring</span>
-            <span class="f-pill">Shared Streak Defense</span>
-          </div>
-        </div>
-      </div>
+        </article>
 
-      <!-- Feature 8: The Arc Pro Sovereign Matrix -->
-      <div class="feature-row reversed reveal">
-        <div class="feature-visual">
-          <div class="feature-visual-frame">
-            <img src="assets/screenshots/v5/audit_22_the_arc_pro_matrix.png" alt="The Arc Pro Feature Matrix" loading="eager" />
+        <article class="arc-bento-card" data-cat="arena" data-img="assets/screenshots/v5/audit_09_quests_roadmap.png" data-title="Quests Roadmap &amp; Hall of Feats">
+          <div class="arc-bento-thumb">
+            <span class="arc-bento-chip">RPG MILESTONES</span>
+            <span class="arc-bento-inspect">Inspect ↗</span>
+            <img src="assets/screenshots/v5/audit_09_quests_roadmap.png" alt="Quests Roadmap and Milestone Feats" loading="lazy" />
           </div>
-          <div class="feature-badge-callout">
-            <strong>Pro Sovereign</strong>
-            <span>Behavioral intel &amp; unlimited mastery</span>
+          <div class="arc-bento-body">
+            <h3 class="arc-bento-title">Quests &amp; Hall of Feats</h3>
+            <p class="arc-bento-desc">Advance from Iron to Sovereign through weekly quest milestones and permanent trophy badges.</p>
+            <div class="arc-bento-specs"><span>Weekly Quests</span><span>Rank Badges</span></div>
           </div>
-        </div>
-        <div class="feature-text-block">
-          <div class="section-tag">SOVEREIGN ATHLETE TIER</div>
-          <h2 class="feature-title">The Complete High-Performance Operating System.</h2>
-          <p class="feature-lead">
-            The Arc Pro unlocks the outer envelope of human performance engineering: full behavioral intelligence analytics, biometric velocity tracking, cognitive recovery indices, and unlimited custom habit architecture.
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            Early founder pre-registrants receive grandfathered founding member status, ensuring lifetime priority access to seasonal arena tournaments and exclusive feat badges.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">Behavioral Intel &amp; Recovery</span>
-            <span class="f-pill">Unlimited Day Templates</span>
-            <span class="f-pill">Priority Season Entry</span>
-            <span class="f-pill">Founding Member Status</span>
-          </div>
-        </div>
-      </div>
+        </article>
 
-      <!-- Feature 9: 4 Discipline Domain Skill Trees -->
-      <div class="feature-row reveal">
-        <div class="feature-visual">
-          <div class="feature-visual-frame">
-            <img src="assets/screenshots/v5/audit_11_quests_skill_trees.png" alt="4 Discipline Domain Skill Trees" loading="eager" />
+        <article class="arc-bento-card" data-cat="arena" data-img="assets/screenshots/v5/audit_16_compete_squads.png" data-title="Squad Battles &amp; Duo Accountability">
+          <div class="arc-bento-thumb">
+            <span class="arc-bento-chip">SOCIAL ARENA</span>
+            <span class="arc-bento-inspect">Inspect ↗</span>
+            <img src="assets/screenshots/v5/audit_16_compete_squads.png" alt="Squad Battles and Duo Accountability" loading="lazy" />
           </div>
-          <div class="feature-badge-callout">
-            <strong>RPG Mastery Trees</strong>
-            <span>4 specialized discipline domains</span>
+          <div class="arc-bento-body">
+            <h3 class="arc-bento-title">5-Athlete Squads &amp; Duos</h3>
+            <p class="arc-bento-desc">Link 1-on-1 in Duo Mode or pool weekly consistency scores inside 5-person Squad Battles.</p>
+            <div class="arc-bento-specs"><span>5v5 Squads</span><span>Shared Streak Defense</span></div>
           </div>
-        </div>
-        <div class="feature-text-block">
-          <div class="section-tag">RPG CHARACTER MASTERY</div>
-          <h2 class="feature-title">Four Specialization Trees. Infinite Self-Mastery.</h2>
-          <p class="feature-lead">
-            Turn your daily discipline into a tangible character build. Invest earned XP across Iron Body (Physical conditioning), Mental Fortress (Stoic resilience), Sovereign Will (Consistency velocity), and Unyielding Focus (Cognitive immersion).
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            Each branch unlocks passive behavioral buffs like expanded streak grace windows, reduced recovery cooldowns, and prestigious badges in the Pantheon of Feats.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">Iron Body (Physique)</span>
-            <span class="f-pill">Mental Fortress (Mindset)</span>
-            <span class="f-pill">Sovereign Will (Consistency)</span>
-            <span class="f-pill">Unyielding Focus (Output)</span>
-          </div>
-        </div>
-      </div>
+        </article>
 
-      <!-- Feature 11: Sovereign Hydration Protocol -->
-      <div class="feature-row reveal">
-        <div class="feature-visual">
-          <div class="feature-visual-frame tilt-card">
-            <img src="assets/screenshots/v5/audit_26_water_reminder.png" alt="Sovereign Hydration Protocol Interface" loading="eager" />
+        <article class="arc-bento-card" data-cat="arena" data-img="assets/screenshots/v5/audit_11_quests_skill_trees.png" data-title="4 Discipline Domain Skill Trees">
+          <div class="arc-bento-thumb">
+            <span class="arc-bento-chip">CHARACTER BUILD</span>
+            <span class="arc-bento-inspect">Inspect ↗</span>
+            <img src="assets/screenshots/v5/audit_11_quests_skill_trees.png" alt="4 Discipline Domain Skill Trees" loading="lazy" />
           </div>
-          <div class="feature-badge-callout">
-            <strong>Sovereign Hydration</strong>
-            <span>10 Glasses · 2,500ml acoustic protocol</span>
+          <div class="arc-bento-body">
+            <h3 class="arc-bento-title">4 RPG Discipline Trees</h3>
+            <p class="arc-bento-desc">Level Iron Body, Mental Fortress, Sovereign Will, and Unyielding Focus with passive perks.</p>
+            <div class="arc-bento-specs"><span>4 Core Trees</span><span>Grace Buffs</span></div>
           </div>
-        </div>
-        <div class="feature-text-block">
-          <div class="section-tag">CELLULAR PERFORMANCE</div>
-          <h2 class="feature-title">Hydration as a Non-Negotiable Protocol.</h2>
-          <p class="feature-lead">
-            Dehydration degrades cognitive velocity and training output before thirst is even felt. ARCRISE calibrates a 10-glass (2,500ml) daily baseline with single-tap +250ml logging and acoustic chime feedback.
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            Intelligent Quiet Hours (22:00 – 07:00) automatically mute notifications during deep sleep cycles while adaptive daytime pings preserve cellular fluidity without intrusive spam.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">10-Glass Target (2,500ml)</span>
-            <span class="f-pill">+250ml Single-Tap Quick Log</span>
-            <span class="f-pill">Acoustic Water Chime</span>
-            <span class="f-pill">Quiet Hours Sleep Shield</span>
-          </div>
-        </div>
-      </div>
+        </article>
 
-      <!-- Feature 12: Nutrition & Calorie Macro Engine -->
-      <div class="feature-row reversed reveal">
-        <div class="feature-visual">
-          <div class="feature-visual-frame tilt-card">
-            <img src="assets/screenshots/v5/audit_25_calories_macro_engine.png" alt="Nutrition and Calorie Macro Engine" loading="eager" />
+        <article class="arc-bento-card" data-cat="body" data-img="assets/screenshots/v5/audit_26_water_reminder.png" data-title="Sovereign Hydration Protocol">
+          <div class="arc-bento-thumb">
+            <span class="arc-bento-chip">CELLULAR PROTOCOL</span>
+            <span class="arc-bento-inspect">Inspect ↗</span>
+            <img src="assets/screenshots/v5/audit_26_water_reminder.png" alt="Sovereign Hydration Protocol" loading="lazy" />
           </div>
-          <div class="feature-badge-callout">
-            <strong>Metabolic Architecture</strong>
-            <span>Mifflin-St Jeor &amp; 2.2g/kg protein targets</span>
+          <div class="arc-bento-body">
+            <h3 class="arc-bento-title">Cellular Hydration &amp; Quiet Shield</h3>
+            <p class="arc-bento-desc">10-glass (2,500ml) daily baseline with +250ml quick logging and automatic sleep quiet hours.</p>
+            <div class="arc-bento-specs"><span>2,500ml Baseline</span><span>22:00–07:00 Mute</span></div>
           </div>
-        </div>
-        <div class="feature-text-block">
-          <div class="section-tag">NUTRITION &amp; METABOLISM</div>
-          <h2 class="feature-title">Clinical Mifflin-St Jeor Macro Engine.</h2>
-          <p class="feature-lead">
-            Eliminate dietary guesswork. Enter your body weight to instantly calculate Basal Metabolic Rate (BMR) and Total Daily Energy Expenditure (TDEE) with dynamic surplus and deficit partitioning.
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            Pegs protein intake strictly to 2.2g per kg of bodyweight to maximize muscle protein synthesis, with calibrated presets for Lean Bulk (+300 kcal), Athletic Cut (-400 kcal), and Sovereign Maintenance.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">Clinical Mifflin-St Jeor TDEE</span>
-            <span class="f-pill">2.2g/kg Protein Synthesis Lock</span>
-            <span class="f-pill">Lean Bulk (+300 kcal)</span>
-            <span class="f-pill">Athletic Cut (-400 kcal)</span>
-          </div>
-        </div>
-      </div>
+        </article>
 
-      <!-- Feature 13: In-App Netbanking & Razorpay Live Gateway -->
-      <div class="feature-row reveal">
-        <div class="feature-visual">
-          <div class="feature-visual-frame tilt-card">
-            <img src="assets/screenshots/v5/audit_22_the_arc_pro_matrix.png" alt="In-App Netbanking & Razorpay Live Gateway" loading="eager" />
+        <article class="arc-bento-card" data-cat="body" data-img="assets/screenshots/v5/audit_25_calories_macro_engine.png" data-title="Nutrition &amp; Calorie Macro Engine">
+          <div class="arc-bento-thumb">
+            <span class="arc-bento-chip">METABOLIC ENGINE</span>
+            <span class="arc-bento-inspect">Inspect ↗</span>
+            <img src="assets/screenshots/v5/audit_25_calories_macro_engine.png" alt="Nutrition and Calorie Macro Engine" loading="lazy" />
           </div>
-          <div class="feature-badge-callout">
-            <strong>Sovereign Pro</strong>
-            <span>In-Webview Live Payment Gateway</span>
+          <div class="arc-bento-body">
+            <h3 class="arc-bento-title">Mifflin-St Jeor Macro Engine</h3>
+            <p class="arc-bento-desc">Computes exact BMR/TDEE calories with 2.2g/kg protein targets across Bulk, Cut, and Maintain.</p>
+            <div class="arc-bento-specs"><span>2.2g/kg Protein</span><span>Zero Guesswork</span></div>
           </div>
-        </div>
-        <div class="feature-text-block">
-          <div class="section-tag">INSTANT UPGRADE</div>
-          <h2 class="feature-title">Seamless In-App Netbanking &amp; Gateway.</h2>
-          <p class="feature-lead">
-            Zero external redirect chooser crashes. Fully integrated Razorpay WebViewClient with high-grade TLS encryption, supporting UPI, Cards, and Netbanking with immediate cloud credential activation.
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            Transparent pricing: Monthly Pro (₹79/mo), Annual Sovereign (₹599/yr), and Founding Lifetime Sovereign (₹1,499 one-time). Zero dark patterns, zero renewal traps.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">In-Webview Native Checkout</span>
-            <span class="f-pill">Monthly ₹79 / Annual ₹599</span>
-            <span class="f-pill">Lifetime Sovereign ₹1,499</span>
-            <span class="f-pill">Instant Entitlement Sync</span>
-          </div>
-        </div>
-      </div>
+        </article>
 
-      <!-- Feature 10: Concentric Tri-Rings & 7-Day Rhythm -->
-      <div class="feature-row reversed reveal">
-        <div class="feature-visual">
-          <div class="feature-visual-frame">
-            <img src="assets/screenshots/v5/audit_06_progress_overview_rings.png" alt="Tri-Ring Progress Overview &amp; 7-Day Rhythm" loading="eager" />
+        <article class="arc-bento-card" data-cat="analytics" data-img="assets/screenshots/v5/audit_06_progress_overview_rings.png" data-title="Tri-Ring Progress Overview">
+          <div class="arc-bento-thumb">
+            <span class="arc-bento-chip">BIOMETRIC CADENCE</span>
+            <span class="arc-bento-inspect">Inspect ↗</span>
+            <img src="assets/screenshots/v5/audit_06_progress_overview_rings.png" alt="Tri-Ring Progress Overview" loading="lazy" />
           </div>
-          <div class="feature-badge-callout">
-            <strong>Biometric Cadence</strong>
-            <span>Discipline, Focus &amp; Vitality</span>
+          <div class="arc-bento-body">
+            <h3 class="arc-bento-title">Concentric Tri-Rings &amp; Rhythm</h3>
+            <p class="arc-bento-desc">Track Discipline, Focus, and Vitality rings daily alongside your 7-day execution cadence curve.</p>
+            <div class="arc-bento-specs"><span>3 Live Rings</span><span>7-Day Curve</span></div>
           </div>
-        </div>
-        <div class="feature-text-block">
-          <div class="section-tag">BIOMETRIC HARMONY</div>
-          <h2 class="feature-title">Concentric Rings Calibrated to Your Natural Rhythm.</h2>
-          <p class="feature-lead">
-            Close 3 concentric activity rings every day: Outer Discipline ring for non-negotiables, Middle Focus ring for deep immersion sprints, and Inner Vitality ring for physical movement and sleep hygiene.
-          </p>
-          <p class="feature-lead" style="font-size: 14.5px; color: var(--text-muted);">
-            Calibrated with an adaptive 7-Day Cyclical Rhythm that balances intense push periods with restorative active recovery, preventing burnout before it begins.
-          </p>
-          <div class="feature-pills-list">
-            <span class="f-pill">Apple-Style Tri-Rings</span>
-            <span class="f-pill">7-Day Dynamic Rhythm</span>
-            <span class="f-pill">Burnout Prediction</span>
-            <span class="f-pill">Daily Closing Chimes</span>
-          </div>
-        </div>
-      </div>
+        </article>
 
+        <article class="arc-bento-card" data-cat="analytics" data-img="assets/screenshots/v5/audit_22_the_arc_pro_matrix.png" data-title="ARCRISE Pro Sovereign Matrix">
+          <div class="arc-bento-thumb">
+            <span class="arc-bento-chip">SOVEREIGN PRO</span>
+            <span class="arc-bento-inspect">Inspect ↗</span>
+            <img src="assets/screenshots/v5/audit_22_the_arc_pro_matrix.png" alt="ARCRISE Pro Feature Matrix" loading="lazy" />
+          </div>
+          <div class="arc-bento-body">
+            <h3 class="arc-bento-title">Pro Analytics &amp; Zero-Ads Core</h3>
+            <p class="arc-bento-desc">Full 14-day behavioral intelligence, CSV/JSON exports, cross-platform cloud sync, and zero ads forever.</p>
+            <div class="arc-bento-specs"><span>Zero Ads Always</span><span>Cloud Sync</span></div>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -3373,7 +4700,7 @@
       </div>
       <h2 class="section-title">The Complete Operating System.<br>In Continuous 3D Motion.</h2>
       <p class="section-desc" style="max-width: 720px; margin: 0 auto;">
-        All 26 native screens captured directly from production Android APK v1.3.4. Gliding in a single continuous 3D line with center elevation and upward tilt — hover to pause, click any screen to inspect in full 1:1 retina resolution.
+        All 26 native screens captured directly from ARCRISE production builds. Gliding in a single continuous 3D line with center elevation and upward tilt — hover to pause, click any screen to inspect in full 1:1 retina resolution.
       </p>
     </div>
 
@@ -3636,15 +4963,15 @@
       </div>
     </div>
 
-    <div class="marquee-phone-card" data-img="assets/screenshots/v5/audit_22_the_arc_pro_matrix.png" data-title="The Arc Pro Membership Matrix" tabindex="0" role="button" aria-label="Inspect The Arc Pro Membership Matrix">
+    <div class="marquee-phone-card" data-img="assets/screenshots/v5/audit_22_the_arc_pro_matrix.png" data-title="ARCRISE Pro Membership Matrix" tabindex="0" role="button" aria-label="Inspect ARCRISE Pro Membership Matrix">
       <div class="marquee-phone-chassis">
         <div class="marquee-phone-screen">
-          <img src="assets/screenshots/v5/audit_22_the_arc_pro_matrix.png" alt="The Arc Pro Membership Matrix" loading="eager" />
+          <img src="assets/screenshots/v5/audit_22_the_arc_pro_matrix.png" alt="ARCRISE Pro Membership Matrix" loading="eager" />
         </div>
       </div>
       <div class="marquee-card-meta">
         <span class="marquee-card-tag">[22 // PRO]</span>
-        <h4 class="marquee-card-title">The Arc Pro Membership Matrix</h4>
+        <h4 class="marquee-card-title">ARCRISE Pro Membership Matrix</h4>
       </div>
     </div>
 
@@ -3948,15 +5275,15 @@
       </div>
     </div>
 
-    <div class="marquee-phone-card" data-img="assets/screenshots/v5/audit_22_the_arc_pro_matrix.png" data-title="The Arc Pro Membership Matrix" tabindex="0" role="button" aria-label="Inspect The Arc Pro Membership Matrix">
+    <div class="marquee-phone-card" data-img="assets/screenshots/v5/audit_22_the_arc_pro_matrix.png" data-title="ARCRISE Pro Membership Matrix" tabindex="0" role="button" aria-label="Inspect ARCRISE Pro Membership Matrix">
       <div class="marquee-phone-chassis">
         <div class="marquee-phone-screen">
-          <img src="assets/screenshots/v5/audit_22_the_arc_pro_matrix.png" alt="The Arc Pro Membership Matrix" loading="eager" />
+          <img src="assets/screenshots/v5/audit_22_the_arc_pro_matrix.png" alt="ARCRISE Pro Membership Matrix" loading="eager" />
         </div>
       </div>
       <div class="marquee-card-meta">
         <span class="marquee-card-tag">[22 // PRO]</span>
-        <h4 class="marquee-card-title">The Arc Pro Membership Matrix</h4>
+        <h4 class="marquee-card-title">ARCRISE Pro Membership Matrix</h4>
       </div>
     </div>
 
@@ -4021,7 +5348,7 @@
         </div>
         <h2 class="section-title">Built in the Open.<br>Evolving with Every Build.</h2>
         <p class="section-desc">
-          We aren't releasing a static checklist or another abandoned template. The Arc is an active, evolving operating system being forged and tested daily by real athletes. Here is what is operational inside the app today, and what is rolling out next.
+          We aren't releasing a static checklist or another abandoned template. ARCRISE is an active, evolving operating system being forged and tested daily by real athletes. Here is what is operational inside the app today, and what is rolling out next.
         </p>
       </div>
 
@@ -4039,7 +5366,7 @@
 
           <div class="evolution-list">
             <div class="evolution-item">
-              <div class="evolution-item-icon" style="background: rgba(124, 92, 255, 0.12); color: var(--violet);">
+              <div class="evolution-item-icon" style="background: rgba(56, 189, 248, 0.12); color: var(--cyan);">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
               </div>
               <div>
@@ -4049,7 +5376,7 @@
             </div>
 
             <div class="evolution-item">
-              <div class="evolution-item-icon" style="background: rgba(255, 30, 60, 0.12); color: var(--ember);">
+              <div class="evolution-item-icon" style="background: rgba(255, 46, 67, 0.12); color: var(--ember);">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.45 1-1 1H7c-.55 0-1-.45-1-1v-2.34"></path><path d="M14 14.66V17c0 .55.45 1 1 1h2c.55 0 1-.45 1-1v-2.34"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg>
               </div>
               <div>
@@ -4059,7 +5386,7 @@
             </div>
 
             <div class="evolution-item">
-              <div class="evolution-item-icon" style="background: rgba(124, 92, 255, 0.12); color: var(--violet);">
+              <div class="evolution-item-icon" style="background: rgba(56, 189, 248, 0.12); color: var(--cyan);">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
               </div>
               <div>
@@ -4103,7 +5430,7 @@
 
           <div class="evolution-list">
             <div class="evolution-item">
-              <div class="evolution-item-icon" style="background: rgba(124, 92, 255, 0.12); color: var(--violet);">
+              <div class="evolution-item-icon" style="background: rgba(230, 191, 73, 0.12); color: var(--gold);">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
               </div>
               <div>
@@ -4113,7 +5440,7 @@
             </div>
 
             <div class="evolution-item">
-              <div class="evolution-item-icon" style="background: rgba(255, 30, 60, 0.12); color: var(--ember);">
+              <div class="evolution-item-icon" style="background: rgba(255, 46, 67, 0.12); color: var(--ember);">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
               </div>
               <div>
@@ -4123,7 +5450,7 @@
             </div>
 
             <div class="evolution-item">
-              <div class="evolution-item-icon" style="background: rgba(212, 175, 55, 0.12); color: var(--gold);">
+              <div class="evolution-item-icon" style="background: rgba(230, 191, 73, 0.12); color: var(--gold);">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
               </div>
               <div>
@@ -4133,7 +5460,7 @@
             </div>
 
             <div class="evolution-item">
-              <div class="evolution-item-icon" style="background: rgba(124, 92, 255, 0.12); color: var(--violet);">
+              <div class="evolution-item-icon" style="background: rgba(56, 189, 248, 0.12); color: var(--cyan);">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
               </div>
               <div>
@@ -4222,7 +5549,7 @@
   <!-- Cinematic Transition Section -->
   <section class="cinematic-banner reveal">
     <div class="wrap">
-      <img src="assets/branding/the-arc-symbol-primary.png" class="cinematic-mark" alt="The Arc" width="123" height="100" style="object-fit: contain;" />
+      <img src="assets/branding/arcrise-figure-transparent.png" class="cinematic-mark" alt="ARCRISE" width="110" height="110" style="object-fit: contain; width: 110px; height: 110px;" />
       <h2 class="cinematic-title">
         Your Arc Is Not a Temporary Phase.<br>
         It Is Your Daily Standard.
@@ -4246,9 +5573,9 @@
           <div class="android-badge-row">
             <span class="android-status-badge">
               <span class="android-pulse-dot"></span>
-              PUBLIC TEST BUILD LIVE · ANDROID ONLY
+              BETA v1.4.5 · ZERO ADS · ANDROID &amp; WEB
             </span>
-            <span class="android-version-pill" id="apkVersionPill">APK v1.3.4 · 54 MB</span>
+            <span class="android-version-pill" id="apkVersionPill">v1.4.5 · Build 145</span>
             <span class="android-github-status-pill" id="apkGithubStatus">
               <span class="github-sync-icon">●</span> Live GitHub Protocol
             </span>
@@ -4256,26 +5583,26 @@
 
           <h2 class="android-spotlight-title">
             TEST THE SOVEREIGN OS NOW.<br>
-            <span class="gradient-text-emerald">ANDROID TEST BUILD IS OUT.</span>
+            <span class="gradient-text-emerald">BUILT FOR REAL EXECUTION.</span>
           </h2>
 
           <p class="android-spotlight-lead">
-            Want to test ARCRISE on your phone right now? You don't have to wait for the public store launch. The native Android test build is compiled, verified, and available for immediate public testing.
+            ARCRISE v1.4.5 is compiled, signed, and 100% ad-free—combining offline-first local storage, verified Gmail 6-digit login security, and live cloud leaderboard sync. Launch the Web App directly or download the Android test build via GitHub.
           </p>
 
           <div class="android-specs-grid">
             <div class="android-spec-item">
               <div class="android-spec-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993s-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993s-.4483.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1523-.5676.416.416 0 00-.5676.1523l-2.0223 3.503C15.5902 8.4126 13.8533 8.13 12 8.13c-1.8533 0-3.5902.2826-5.1366.8202L4.8411 5.4472a.416.416 0 00-.5676-.1523.416.416 0 00-.1523.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"></path></svg></div>
               <div>
-                <strong>Android Only</strong>
-                <span>Compatible with Android 8.0 through Android 15+</span>
+                <strong>Android 8 – 15+ &amp; Web</strong>
+                <span>Play Console v1.4.5 Release + Web App</span>
               </div>
             </div>
             <div class="android-spec-item">
               <div class="android-spec-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></div>
               <div>
-                <strong>100% Offline Storage</strong>
-                <span>Local SQLite engine with zero tracking or telemetry</span>
+                <strong>Verified Security &amp; Zero Ads</strong>
+                <span>Gmail OTP, Firebase Auth &amp; zero ad SDKs</span>
               </div>
             </div>
             <div class="android-spec-item">
@@ -4288,8 +5615,8 @@
             <div class="android-spec-item">
               <div class="android-spec-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
               <div>
-                <strong>SHA-256 Verified</strong>
-                <span>Direct debug APK build ready for safe instant sideloading</span>
+                <strong>Signed Production Build</strong>
+                <span>Release key verified · instant cloud &amp; offline sync</span>
               </div>
             </div>
           </div>
@@ -4298,44 +5625,43 @@
           <div class="android-action-group">
             <a href="/download" class="btn-android-download" id="apkDownloadBtn" download>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993s-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993s-.4483.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1523-.5676.416.416 0 00-.5676.1523l-2.0223 3.503C15.5902 8.4126 13.8533 8.13 12 8.13c-1.8533 0-3.5902.2826-5.1366.8202L4.8411 5.4472a.416.416 0 00-.5676-.1523.416.416 0 00-.1523.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"></path></svg>
-              <span id="apkDownloadBtnText">Download Android APK v1.3.4</span>
-              <span class="btn-sub-badge" id="apkDownloadBtnSub">Build 134 · 54 MB</span>
+              <span id="apkDownloadBtnText">Download Latest Android APK</span>
+              <span class="btn-sub-badge" id="apkDownloadBtnSub">Build 145 · v1.4.5</span>
             </a>
 
-            <button type="button" class="btn-github-check" id="btnCheckGithubRelease" title="Check GitHub for newer releases">
+            <button type="button" class="btn-github-check" id="btnCheckGithubRelease" title="Inspect Release Changelog &amp; Archive">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="check-spin-icon"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.19"/></svg>
-              <span>Check for Updates on GitHub</span>
+              <span>Release Notes &amp; Status</span>
             </button>
 
             <a href="https://github.com/Azhar0209/Arcrise" target="_blank" rel="noopener noreferrer" class="btn-github-repo">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-              <span>View Source &amp; Releases on GitHub ↗</span>
+              <span>View GitHub Repo (Azhar0209/Arcrise) ↗</span>
             </a>
           </div>
 
           <!-- Dynamic Live Release Status Panel -->
           <div class="github-release-card" id="githubReleaseCard" style="display: none;">
             <div class="release-card-header">
-              <span class="release-tag-badge" id="releaseTagBadge">v1.3.4 (Build 134)</span>
-              <span class="release-date-badge" id="releaseDateBadge">Live on GitHub</span>
+              <span class="release-tag-badge" id="releaseTagBadge">v1.4.5 (Build 145)</span>
+              <span class="release-date-badge" id="releaseDateBadge">Dec 2, 2026</span>
             </div>
             <div class="release-notes-wrap" id="releaseNotesWrap">
               <ul class="release-notes-list">
-                <li>Sovereign Founder Gifting Suite &amp; VIP pass engine</li>
-                <li>Universal 1-tap Gift Code redemption in Profile, Pro &amp; Arc Menu</li>
-                <li>Instant obsidian skeleton dashboard loading on boot</li>
-                <li>Enhanced Quotes Deck gesture physics &amp; smooth swiping</li>
-                <li>Mandatory version enforcement &amp; update gate</li>
+                <li>Updated official ARCRISE emblem, wordmark &amp; cinematic opening animation</li>
+                <li>Real server-side 6-digit Gmail OTP verification &amp; strict Firebase password enforcement</li>
+                <li>100% ad-free distraction-free athletic experience across all modules</li>
+                <li>DesignBookmark spring motion physics across stats, swipe cards, and pricing</li>
               </ul>
             </div>
             <div class="release-links-row">
-              <a href="https://github.com/Azhar0209/Arcrise/raw/main/apk/Arcrise-v1.3.4-debug.apk" class="release-direct-download" id="releaseDirectDownloadLink" download>Download Latest APK from GitHub ↗</a>
-              <a href="https://github.com/Azhar0209/Arcrise/releases" target="_blank" rel="noopener noreferrer" class="release-github-link">View GitHub Release Archive ↗</a>
+              <a href="/download" class="release-direct-download" id="releaseDirectDownloadLink" download>Download Latest APK Build ↗</a>
+              <a href="https://github.com/Azhar0209/Arcrise/tree/main/apk" target="_blank" rel="noopener noreferrer" class="release-github-link">Browse GitHub APK Archive ↗</a>
             </div>
           </div>
 
           <div class="android-disclaimer" style="display:flex; flex-direction:column; gap:8px; margin-top:16px;">
-            <span style="color:#FFAA00; font-weight:600;">⚡ PUBLIC BETA &amp; ACTIVE TESTING: ARCRISE is real &amp; operating live, but undergoing rapid daily updates. Expect occasional glitches!</span>
+            <span style="color:#FFAA00; font-weight:600;">⚡ PUBLIC BETA &amp; ACTIVE TESTING: ARCRISE is real &amp; operating live, undergoing rapid updates.</span>
             <span>We actively welcome your feedback to refine the system. Share bug reports or ideas directly via the app or email us at <a href="mailto:arcrise.hq@gmail.com" style="color:var(--text-primary); text-decoration:underline;">arcrise.hq@gmail.com</a>.</span>
           </div>
         </div>
@@ -4349,9 +5675,9 @@
         <div class="badge badge-ember" style="margin-bottom: 20px;">
           LIMITED LAUNCH ROSTER
         </div>
-        <h2 class="register-title">Claim Your Spot on The Arc</h2>
+        <h2 class="register-title">Claim Your Spot on ARCRISE</h2>
         <p class="register-lead">
-          Pre-register now to receive launch notification, deployment updates, and direct access when The Arc opens for public enrollment.
+          Pre-register now to receive launch notification, Google Play beta invites, and direct access when ARCRISE opens publicly.
         </p>
 
         <div class="reg-form-wrap">
@@ -4395,8 +5721,8 @@
     <div class="footer-grid">
       <div class="footer-brand-col">
         <a href="#hero" class="footer-brand">
-          <img src="assets/branding/the-arc-symbol-primary.png" alt="The Arc Emblem" width="37" height="30" style="object-fit: contain; vertical-align: middle;" />
-          <span>THE ARC</span>
+          <img src="assets/branding/arcrise-figure-transparent.png" alt="ARCRISE Emblem" width="34" height="34" style="object-fit: contain; vertical-align: middle;" />
+          <span>ARCRISE</span>
         </a>
         <p class="footer-tagline">
           The personal progression platform for discipline, athletic training, habit consistency, and measurable personal growth.
@@ -4410,19 +5736,20 @@
         <div class="footer-col-title">Navigation</div>
         <ul class="footer-links">
           <li><a href="#overview" class="footer-link">Overview</a></li>
+          <li><a href="#motion-studio" class="footer-link">Motion UI</a></li>
           <li><a href="#system" class="footer-link">The System</a></li>
           <li><a href="#workouts" class="footer-link">Workouts</a></li>
-          <li><a href="#progression" class="footer-link">Progression</a></li>
           <li><a href="#philosophy" class="footer-link">Philosophy</a></li>
         </ul>
       </div>
 
       <div>
-        <div class="footer-col-title">Legal &amp; Policy</div>
+        <div class="footer-col-title">Legal &amp; Links</div>
         <ul class="footer-links">
           <li><a href="terms.html" class="footer-link">Terms &amp; Conditions</a></li>
           <li><a href="privacy.html" class="footer-link">Privacy Policy</a></li>
           <li><a href="refund.html" class="footer-link">Cancellation &amp; Refund Policy</a></li>
+          <li><a href="https://github.com/Azhar0209/Arcrise" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a></li>
           <li><a href="/app" class="footer-link" target="_blank">Launch Web App ↗</a></li>
         </ul>
       </div>
@@ -4433,21 +5760,21 @@
           <li><a href="mailto:arcrise.hq@gmail.com" class="footer-link" style="color: var(--accent);">arcrise.hq@gmail.com</a></li>
           <li><a href="#register" class="footer-link">Join Launch Roster</a></li>
           <li><a href="#evolution" class="footer-link">Active Roadmap</a></li>
-          <li><a href="#philosophy" class="footer-link">Operating Principles</a></li>
+          <li><a href="#android-test" class="footer-link">Download &amp; Builds</a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <div>© 2026 The Arc. All rights reserved. Personal Progression &amp; Athletic Discipline.</div>
-      <div>Designed for quiet luxury, discipline, and uncompromising consistency.</div>
+      <div>© 2026 ARCRISE. All rights reserved. Personal Progression &amp; Athletic Discipline.</div>
+      <div>Built by Azzyy Studio · Zero Ads · Fair Play Discipline OS.</div>
     </div>
   </div>
 </footer>
 
 <script>
   // ============================================================
-  // THE ARC — INTERACTIVE CLIENT SCRIPT
+  // ARCRISE — INTERACTIVE CLIENT & SPRING MOTION ENGINE
   // ============================================================
 
   // 1. Sticky Navbar & Scroll Styling
@@ -4585,7 +5912,7 @@
     leaderboard: {
       kicker: "VERIFIED COMMUNITY COMPETITION",
       heading: "Real Rankings Among Real Athletes",
-      text: "Compete against verified athletes using The Arc worldwide. No fictitious bots or simulated numbers—every score represents real physical and cognitive actions committed to the database.",
+      text: "Compete against verified athletes using ARCRISE worldwide. No fictitious bots or simulated numbers—every score represents real physical and cognitive actions committed to the database.",
       img: "assets/screenshots/v5/audit_15_compete_athletes_podium.png",
       alt: "Global Verified Athlete Leaderboard with Top 3 Podium",
       points: [
@@ -4608,10 +5935,10 @@
     },
     pro: {
       kicker: "SOVEREIGN PERFORMANCE",
-      heading: "The Arc Pro Tier Matrix",
+      heading: "ARCRISE Pro Tier Matrix",
       text: "Unlock unrestricted access to advanced behavioral intelligence, custom soundscapes, unlimited task templates, biometric integration, and priority season tier rankings.",
       img: "assets/screenshots/v5/audit_22_the_arc_pro_matrix.png",
-      alt: "The Arc Pro Feature Tier Matrix Screen",
+      alt: "ARCRISE Pro Feature Tier Matrix Screen",
       points: [
         "Advanced cognitive velocity and recovery score tracking.",
         "Unlimited custom task architecture and day-type templates.",
@@ -4620,14 +5947,16 @@
     }
   };
 
-  const showcaseTabs = document.querySelectorAll('.showcase-tab');
+  const showcaseTabs = [...document.querySelectorAll('.showcase-tab')];
+  const showcaseTabPill = document.getElementById('showcaseTabPill');
   const showcaseImg = document.getElementById('showcaseImg');
   const showcaseKicker = document.getElementById('showcaseKicker');
   const showcaseHeading = document.getElementById('showcaseHeading');
   const showcaseText = document.getElementById('showcaseText');
   const showcasePoints = document.getElementById('showcasePoints');
+  let syncShowcaseTabPill = () => {};
 
-  showcaseTabs.forEach(tab => {
+  showcaseTabs.forEach((tab, idx) => {
     tab.addEventListener('click', () => {
       const target = tab.getAttribute('data-target');
       const data = showcaseData[target];
@@ -4640,6 +5969,7 @@
       });
       tab.classList.add('active');
       tab.setAttribute('aria-selected', 'true');
+      syncShowcaseTabPill(idx, false);
 
       // Cross-fade image
       showcaseImg.style.opacity = '0';
@@ -5122,10 +6452,10 @@
     requestAnimationFrame(updateCenterElevation);
   })();
 
-  // 7. Live GitHub Release & Version Checker
+  // 7. Live Release & GitHub Protocol Checker (local v1.4.5 first, GitHub fallback)
   (function initReleaseChecker() {
-    const GITHUB_RAW_VERSION = 'https://raw.githubusercontent.com/Azhar0209/Arcrise/main/version.json';
     const LOCAL_VERSION_URL = 'version.json';
+    const GITHUB_RAW_VERSION = 'https://raw.githubusercontent.com/Azhar0209/Arcrise/main/version.json';
 
     const pill = document.getElementById('apkVersionPill');
     const statusPill = document.getElementById('apkGithubStatus');
@@ -5143,51 +6473,45 @@
       if (checkBtn) {
         checkBtn.classList.add('checking');
         const span = checkBtn.querySelector('span');
-        if (span) span.textContent = 'Checking GitHub…';
+        if (span) span.textContent = 'Checking Protocol…';
       }
 
       try {
         let data = null;
-        // Priority 1: GitHub Raw version.json (instant, unauthenticated, zero rate-limit)
         try {
-          const res = await fetch(GITHUB_RAW_VERSION + '?t=' + Date.now(), { cache: 'no-cache' });
-          if (res.ok) {
-            data = await res.json();
-          }
+          const resLocal = await fetch(LOCAL_VERSION_URL + '?t=' + Date.now(), { cache: 'no-cache' });
+          if (resLocal.ok) data = await resLocal.json();
         } catch (e) {}
 
-        // Priority 2: Local version.json on deployed host
         if (!data) {
           try {
-            const resLocal = await fetch(LOCAL_VERSION_URL + '?t=' + Date.now(), { cache: 'no-cache' });
-            if (resLocal.ok) {
-              data = await resLocal.json();
-            }
+            const res = await fetch(GITHUB_RAW_VERSION + '?t=' + Date.now(), { cache: 'no-cache' });
+            if (res.ok) data = await res.json();
           } catch (e) {}
         }
 
         if (data && data.latestVersion) {
           const v = data.latestVersion;
-          const build = data.latestBuildNumber || 134;
-          const apkUrl = data.apkDownloadUrl || `apk/Arcrise-v${v}-debug.apk`;
+          const build = data.latestBuildNumber || 145;
+          const apkUrl = data.apkDownloadUrl || '/download';
 
-          if (pill) pill.textContent = `APK v${v} · 54 MB`;
+          if (pill) pill.textContent = `v${v} · Build ${build}`;
           if (downloadBtn) downloadBtn.setAttribute('href', apkUrl);
-          if (downloadBtnText) downloadBtnText.textContent = `Download Android APK v${v}`;
-          if (downloadBtnSub) downloadBtnSub.textContent = `Build ${build} · 54 MB`;
+          if (downloadBtnText) downloadBtnText.textContent = `Download Latest Android APK`;
+          if (downloadBtnSub) downloadBtnSub.textContent = `Build ${build} · v${v}`;
 
           if (statusPill) {
-            statusPill.innerHTML = `<span class="github-sync-icon live">●</span> Live GitHub Protocol v${v}`;
+            statusPill.innerHTML = `<span class="github-sync-icon live">●</span> Live Protocol v${v}`;
           }
 
           if (releaseTagBadge) releaseTagBadge.textContent = `v${v} (Build ${build})`;
           if (releaseDateBadge && data.publishedAt) {
             const d = new Date(data.publishedAt);
-            releaseDateBadge.textContent = isNaN(d.getTime()) ? 'Nov 2026' : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+            releaseDateBadge.textContent = isNaN(d.getTime()) ? 'Dec 2026' : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
           }
           if (releaseNotesWrap && Array.isArray(data.releaseNotes)) {
-            releaseNotesWrap.innerHTML = '<ul class="release-notes-list">' + 
-              data.releaseNotes.map(n => `<li>${n}</li>`).join('') + 
+            releaseNotesWrap.innerHTML = '<ul class="release-notes-list">' +
+              data.releaseNotes.map(n => `<li>${n}</li>`).join('') +
               '</ul>';
           }
           if (releaseDirectLink) {
@@ -5204,19 +6528,867 @@
         if (checkBtn) {
           checkBtn.classList.remove('checking');
           const span = checkBtn.querySelector('span');
-          if (span) span.textContent = isUserClick ? 'Checked (Up to Date ✓)' : 'Check for Updates on GitHub';
+          if (span) span.textContent = isUserClick ? 'Up to Date (v1.4.5 ✓)' : 'Release Notes & Status';
         }
       }
     }
 
-    // Auto-run background sync on load
     checkRelease(false);
 
-    // Toggle release card on click
     if (checkBtn) {
       checkBtn.addEventListener('click', () => {
         checkRelease(true);
       });
+    }
+  })();
+
+  // 8. Unified DesignBookmark 4-Substep Spring Engine + Prompt Motion Components
+  (function initSovereignMotion() {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const S = (x, k = 400, c = 30) => ({ x, v: 0, t: x, k, c: reduce ? 2 * Math.sqrt(k) : c });
+    const tune = (s, k, c) => { s.k = k; s.c = reduce ? 2 * Math.sqrt(k) : c; };
+    const step = (s, dt) => {
+      const a = -s.k * (s.x - s.t) - s.c * s.v;
+      s.v += a * dt;
+      s.x += s.v * dt;
+    };
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+    const timers = [];
+    const after = (sec, fn) => { const t = { t: sec, fn }; timers.push(t); return t; };
+    const cancel = (t) => { const i = timers.indexOf(t); if (i > -1) timers.splice(i, 1); };
+    const comps = [];
+    let last = performance.now();
+    function loop(now) {
+      const dt = Math.min((now - last) / 1000, 1 / 30);
+      last = now;
+      for (let i = timers.length - 1; i >= 0; i--) {
+        if ((timers[i].t -= dt) <= 0) timers.splice(i, 1)[0].fn();
+      }
+      const sub = 4;
+      for (let k = 0; k < sub; k++) comps.forEach(c => c.frame(dt / sub));
+      comps.forEach(c => c.render());
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+
+    // 8A. Hero Official Logo Animation inside Hero Phone Screen -> Crossfade to Dashboard
+    const heroIntroVideo = document.getElementById('heroIntroVideo');
+    const replayHeroLogoBtn = document.getElementById('replayHeroLogoBtn');
+    if (heroIntroVideo) {
+      let introFallbackTimer = null;
+      const hideIntro = () => {
+        heroIntroVideo.classList.add('is-hidden');
+        if (introFallbackTimer) { clearTimeout(introFallbackTimer); introFallbackTimer = null; }
+      };
+      const playIntro = () => {
+        try {
+          heroIntroVideo.classList.remove('is-hidden');
+          heroIntroVideo.currentTime = 0;
+          const p = heroIntroVideo.play();
+          if (p && typeof p.catch === 'function') {
+            p.catch(() => setTimeout(hideIntro, 900));
+          }
+          if (introFallbackTimer) clearTimeout(introFallbackTimer);
+          introFallbackTimer = setTimeout(hideIntro, 4800);
+        } catch (e) {
+          hideIntro();
+        }
+      };
+      heroIntroVideo.addEventListener('ended', () => setTimeout(hideIntro, 260));
+      heroIntroVideo.addEventListener('error', hideIntro);
+      if (reduce) hideIntro();
+      else playIntro();
+      if (replayHeroLogoBtn) replayHeroLogoBtn.addEventListener('click', playIntro);
+    }
+
+    // 8B. Scramble Text Readout
+    const scrambleEl = document.getElementById('heroScrambleLine');
+    if (scrambleEl) {
+      const PHRASES = [
+        'ENGINEER DAILY DISCIPLINE',
+        'TRACK 90-DAY CONSISTENCY',
+        'REAL GMAIL OTP · ZERO ADS',
+        'RISE ABOVE THE NOISE'
+      ];
+      const GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#%*+/<>';
+      const glyph = () => GLYPHS[(Math.random() * GLYPHS.length) | 0];
+      const caret = document.createElement('span');
+      caret.className = 'db-scramble-caret';
+      caret.setAttribute('aria-hidden', 'true');
+      scrambleEl.appendChild(caret);
+
+      let cells = [], clock = 0, idx = 0, running = false, hold = 2.6;
+      function decode(text) {
+        const n = Math.max(text.length, cells.length);
+        while (cells.length < n) {
+          const el = document.createElement('span');
+          el.className = 'c';
+          el.setAttribute('aria-hidden', 'true');
+          scrambleEl.insertBefore(el, caret);
+          cells.push({ el });
+        }
+        cells.forEach((c, i) => {
+          c.to = text[i] ?? '';
+          c.at = clock + 0.14 + i * 0.03 + Math.random() * 0.22;
+          c.tick = 0;
+          c.done = false;
+          c.el.classList.remove('ok');
+        });
+        running = true;
+        scrambleEl.setAttribute('aria-label', text);
+      }
+      scrambleEl.addEventListener('pointerenter', () => { if (!running) decode(PHRASES[idx]); });
+      decode(PHRASES[0]);
+
+      comps.push({
+        frame(dt) {
+          clock += dt;
+          if (!running && (hold -= dt) <= 0) {
+            idx = (idx + 1) % PHRASES.length;
+            decode(PHRASES[idx]);
+          }
+        },
+        render() {
+          if (running) {
+            let left = 0;
+            cells.forEach(c => {
+              if (c.done) return;
+              if (clock >= c.at) {
+                c.done = true;
+                if (c.to === '') c.el.remove();
+                else { c.el.textContent = c.to; c.el.classList.add('ok'); }
+              } else {
+                left++;
+                if (c.to === ' ') { c.el.textContent = ' '; c.el.classList.add('ok'); }
+                else if (clock >= c.tick) { c.el.textContent = glyph(); c.tick = clock + 0.05; }
+              }
+            });
+            if (!left) { cells = cells.filter(c => c.to !== ''); running = false; hold = 2.8; }
+          }
+          caret.style.opacity = running || (clock * 1.8) % 2 < 1 ? 1 : 0.2;
+        }
+      });
+    }
+
+    // 8C. Word Roll (Built for athletes / founders / builders / warriors)
+    const rollWrap = document.getElementById('heroWordRoll');
+    const rollSlot = document.getElementById('heroRollSlot');
+    if (rollWrap && rollSlot) {
+      const WORDS = ['athletes', 'builders', 'founders', 'warriors'];
+      const width = S(96, 320, 30);
+      let live = [], wi = 0, rTimer = null;
+      function makeWord(word) {
+        const el = document.createElement('span');
+        el.className = 'word';
+        const letters = [...word].map(ch => {
+          const l = document.createElement('span');
+          l.className = 'ch';
+          l.textContent = ch;
+          el.appendChild(l);
+          return { el: l, s: S(1, 420, 26) };
+        });
+        rollSlot.appendChild(el);
+        return { el, letters, out: false };
+      }
+      function showWord(word, first) {
+        live.forEach(w => {
+          if (w.out) return;
+          w.out = true;
+          w.letters.forEach((l, k) => after(k * 0.022, () => { l.s.t = -1; }));
+          after(0.9, () => { w.el.remove(); live = live.filter(x => x !== w); });
+        });
+        const w = makeWord(word);
+        w.letters.forEach((l, k) => {
+          if (first) l.s.x = l.s.t = 0;
+          else after(0.05 + k * 0.026, () => { l.s.t = 0; });
+        });
+        live.push(w);
+        width.t = w.el.offsetWidth + 24;
+        if (first) width.x = width.t;
+        rollWrap.setAttribute('aria-label', `Built for ${word}`);
+      }
+      function nextWord() { wi = (wi + 1) % WORDS.length; showWord(WORDS[wi]); if (rTimer) cancel(rTimer); rTimer = after(2.5, nextWord); }
+      rollWrap.addEventListener('click', nextWord);
+      rollWrap.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); nextWord(); } });
+      showWord(WORDS[0], true);
+      rTimer = after(2.5, nextWord);
+      if (document.fonts) document.fonts.ready.then(() => { const w = live[live.length - 1]; if (w) width.t = w.el.offsetWidth + 24; });
+
+      comps.push({
+        frame(dt) { step(width, dt); live.forEach(w => w.letters.forEach(l => step(l.s, dt))); },
+        render() {
+          rollSlot.style.width = width.x.toFixed(2) + 'px';
+          live.forEach(w => w.letters.forEach(l => {
+            const y = l.s.x;
+            l.el.style.transform = `translateY(${(y * 105).toFixed(2)}%)`;
+            l.el.style.opacity = clamp(1 - Math.abs(y) * 0.9, 0, 1).toFixed(3);
+          }));
+        }
+      });
+    }
+
+    // 8D. Magnetic Hero Buttons
+    document.querySelectorAll('[data-mag]').forEach(wrap => {
+      const btn = wrap.querySelector('.db-mag-btn');
+      const lbl = btn ? btn.querySelector('span') : null;
+      if (!btn || !lbl) return;
+      const bx = S(0, 180, 14), by = S(0, 180, 14), lx = S(0, 230, 16), ly = S(0, 230, 16), sc = S(1, 400, 18);
+      let active = false;
+      wrap.addEventListener('pointermove', (e) => {
+        if (reduce) return;
+        const r = wrap.getBoundingClientRect();
+        const dx = e.clientX - (r.left + r.width / 2);
+        const dy = e.clientY - (r.top + r.height / 2);
+        bx.t = clamp(dx * 0.22, -16, 16);
+        by.t = clamp(dy * 0.26, -12, 12);
+        lx.t = clamp(dx * 0.09, -7, 7);
+        ly.t = clamp(dy * 0.10, -5, 5);
+        sc.t = 1.03;
+        active = true;
+      });
+      wrap.addEventListener('pointerleave', () => {
+        bx.t = 0; by.t = 0; lx.t = 0; ly.t = 0; sc.t = 1;
+        active = false;
+      });
+      comps.push({
+        frame(dt) { if (active || Math.abs(bx.x) > 0.05 || Math.abs(sc.x - 1) > 0.002) { [bx, by, lx, ly, sc].forEach(s => step(s, dt)); } },
+        render() {
+          btn.style.transform = `translate(${bx.x.toFixed(2)}px, ${by.x.toFixed(2)}px) scale(${sc.x.toFixed(4)})`;
+          lbl.style.transform = `translate(${lx.x.toFixed(2)}px, ${ly.x.toFixed(2)}px)`;
+        }
+      });
+    });
+
+    // 8E. Morph Island Hero Pill
+    const island = document.getElementById('heroMorphIsland');
+    if (island) {
+      const states = [...island.querySelectorAll('.db-island-state')];
+      const pills = [...document.querySelectorAll('.db-island-btn')];
+      const timerEl = document.getElementById('islandTimerText');
+      const ISPECS = {
+        idle: { w: 248, h: 44, r: 22 },
+        focus: { w: 280, h: 52, r: 26 },
+        streak: { w: 286, h: 52, r: 26 },
+        auth: { w: 274, h: 48, r: 24 }
+      };
+      const ORDER = ['idle', 'focus', 'streak', 'auth'];
+      const W = S(248, 380, 24), H = S(44, 300, 22), press = S(1, 500, 24);
+      let state = 'idle', timerLeft = 1500, clock = 0, userUntil = 0, seq = 0;
+
+      function goIsland(next) {
+        state = next;
+        const spec = ISPECS[next] || ISPECS.idle;
+        W.t = spec.w; H.t = spec.h;
+        states.forEach(s => s.classList.toggle('on', s.dataset.s === next));
+        pills.forEach(b => b.setAttribute('aria-pressed', b.dataset.go === next));
+      }
+      pills.forEach(b => b.addEventListener('click', () => { userUntil = clock + 10; goIsland(b.dataset.go); }));
+      island.addEventListener('click', () => {
+        userUntil = clock + 10;
+        goIsland(ORDER[(ORDER.indexOf(state) + 1) % ORDER.length]);
+      });
+      island.addEventListener('pointerdown', () => { press.t = 0.96; });
+      island.addEventListener('pointerup', () => { press.t = 1; });
+
+      (function autoIsland() {
+        if (clock >= userUntil) goIsland(ORDER[++seq % ORDER.length]);
+        after(3.0, autoIsland);
+      })();
+
+      comps.push({
+        frame(dt) {
+          clock += dt;
+          step(W, dt); step(H, dt); step(press, dt);
+          if (state === 'focus') timerLeft = Math.max(0, timerLeft - dt);
+        },
+        render() {
+          const h = Math.max(24, H.x);
+          const give = clamp(-H.v / 7000, -0.04, 0.04);
+          island.style.width = (W.x * (1 + give)).toFixed(2) + 'px';
+          island.style.height = h.toFixed(2) + 'px';
+          island.style.borderRadius = Math.min(h / 2, 26).toFixed(2) + 'px';
+          island.style.transform = `scale(${press.x.toFixed(4)})`;
+          if (timerEl) {
+            const m = Math.floor(timerLeft / 60), s = Math.floor(timerLeft % 60);
+            timerEl.textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+          }
+        }
+      });
+    }
+
+    // 8F. Stretchy Two-Spring Tab Pill on Inside The Product (#showcaseTabRail)
+    if (showcaseTabPill && showcaseTabs.length) {
+      const L = S(0, 620, 40), R = S(0, 170, 19), T = S(6, 360, 28), HT = S(36, 360, 28);
+      let prevIdx = 0;
+      syncShowcaseTabPill = (i, snap) => {
+        const el = showcaseTabs[i];
+        if (!el) return;
+        const dir = i >= prevIdx ? 1 : -1;
+        prevIdx = i;
+        if (dir > 0) { tune(R, 620, 40); tune(L, 170, 19); }
+        else { tune(L, 620, 40); tune(R, 170, 19); }
+        L.t = el.offsetLeft;
+        R.t = el.offsetLeft + el.offsetWidth;
+        T.t = el.offsetTop;
+        HT.t = el.offsetHeight;
+        if (snap) { L.x = L.t; R.x = R.t; T.x = T.t; HT.x = HT.t; }
+      };
+      requestAnimationFrame(() => syncShowcaseTabPill(0, true));
+      window.addEventListener('resize', () => syncShowcaseTabPill(prevIdx, true));
+      comps.push({
+        frame(dt) { step(L, dt); step(R, dt); step(T, dt); step(HT, dt); },
+        render() {
+          showcaseTabPill.style.transform = `translate(${L.x.toFixed(2)}px, ${(T.x - 6).toFixed(2)}px)`;
+          showcaseTabPill.style.width = Math.max(0, R.x - L.x).toFixed(2) + 'px';
+          showcaseTabPill.style.height = Math.max(0, HT.x).toFixed(2) + 'px';
+        }
+      });
+    }
+
+    // 8G. Read Along Highlighter (#philosophyReadAlong)
+    const readWrap = document.getElementById('philosophyReadAlong');
+    const readPill = document.getElementById('philosophyReadPill');
+    if (readWrap && readPill) {
+      const TEXT = '“You don’t rise to your goals. You fall to the level of your habits.”';
+      const words = TEXT.split(' ').map((w, i, all) => {
+        const el = document.createElement('span');
+        el.className = 'w';
+        el.textContent = w;
+        readWrap.appendChild(el);
+        if (i < all.length - 1) readWrap.append(' ');
+        el.addEventListener('click', () => { at = i; wait = dwell(i); showWordHi(); });
+        return el;
+      });
+      const RL = S(0, 520, 40), RR = S(0, 520, 40), RY = S(0, 600, 48), RO = S(0, 300, 30);
+      let at = 0, wait = 1.2, lineTop = null;
+      const dwell = i => 0.22 + words[i].textContent.length * 0.04;
+      function showWordHi() {
+        words.forEach((w, k) => { w.classList.toggle('past', k < at); w.classList.toggle('now', k === at); });
+        if (at < 0) { RO.t = 0; return; }
+        const el = words[at];
+        const em = parseFloat(getComputedStyle(readWrap).fontSize);
+        const pad = em * 0.14;
+        const b = { l: el.offsetLeft - pad, r: el.offsetLeft + el.offsetWidth + pad, top: el.offsetTop + (el.offsetHeight - em * 1.25) / 2 };
+        RO.t = 1;
+        const forward = b.l >= RL.t;
+        if (lineTop === null || Math.abs(b.top - lineTop) > 4 || RO.x < 0.05) {
+          RL.x = RL.t = b.l; RR.x = b.l; RY.x = RY.t = b.top;
+        }
+        lineTop = b.top;
+        tune(forward ? RR : RL, 520, 40);
+        tune(forward ? RL : RR, 210, 26);
+        RL.t = b.l; RR.t = b.r; RY.t = b.top;
+      }
+      requestAnimationFrame(() => showWordHi());
+      comps.push({
+        frame(dt) {
+          if ((wait -= dt) <= 0) {
+            if (at === words.length - 1) { at = -1; lineTop = null; wait = 1.2; }
+            else { at++; wait = at === words.length - 1 ? 2.0 : dwell(at); }
+            showWordHi();
+          }
+          [RL, RR, RY, RO].forEach(s => step(s, dt));
+        },
+        render() {
+          readPill.style.transform = `translate(${RL.x.toFixed(2)}px, ${RY.x.toFixed(2)}px)`;
+          readPill.style.width = Math.max(0, RR.x - RL.x).toFixed(2) + 'px';
+          readPill.style.opacity = clamp(RO.x, 0, 1).toFixed(3);
+        }
+      });
+    }
+
+    // 8H. Stat Card (12-Spring Telemetry Curve)
+    const statSvg = document.getElementById('dbStatSvg');
+    const statLine = document.getElementById('dbStatLine');
+    const statFill = document.getElementById('dbStatFill');
+    const statDot = document.getElementById('dbStatDot');
+    const statBig = document.getElementById('dbStatBig');
+    const statDelta = document.getElementById('dbStatDelta');
+    const statPill = document.getElementById('dbStatPill');
+    const statBtns = [...document.querySelectorAll('#dbStatSeg button')];
+    if (statSvg && statBtns.length) {
+      const RANGES = [
+        { v: 1420, suffix: ' XP', d: 12.4, pts: [.32, .45, .38, .54, .48, .62, .56, .68, .64, .74, .70, .82] },
+        { v: 5840, suffix: ' XP', d: 24.8, pts: [.20, .30, .42, .36, .50, .46, .64, .60, .70, .78, .74, .88] },
+        { v: 48600, suffix: ' XP', d: 94.2, pts: [.12, .18, .22, .30, .36, .44, .52, .60, .68, .78, .86, .95] }
+      ];
+      const pts = RANGES[1].pts.map(v => S(v, 200, 17));
+      const val = S(5840, 160, 22), dv = S(24.8, 160, 22), px = S(0, 380, 30), pw = S(80, 380, 30);
+      let curR = -1, sClock = 0, sUserUntil = 0, autoK = 1;
+      function pickRange(r, snap) {
+        curR = r;
+        const spec = RANGES[r];
+        statBtns.forEach((b, i) => b.classList.toggle('is-on', i === r));
+        const btn = statBtns[r];
+        px.t = btn.offsetLeft; pw.t = btn.offsetWidth;
+        val.t = spec.v; dv.t = spec.d;
+        spec.pts.forEach((p, i) => {
+          if (snap) { pts[i].x = pts[i].t = p; }
+          else after(i * 0.025, () => { pts[i].t = p; });
+        });
+        if (snap) { px.x = px.t; pw.x = pw.t; val.x = val.t; dv.x = dv.t; }
+      }
+      statBtns.forEach((b, i) => b.addEventListener('click', () => { sUserUntil = sClock + 9; pickRange(i, false); }));
+      requestAnimationFrame(() => pickRange(1, true));
+      (function autoStat() {
+        if (sClock >= sUserUntil) { autoK = (autoK + 1) % 3; pickRange(autoK, false); }
+        after(3.2, autoStat);
+      })();
+
+      comps.push({
+        frame(dt) { sClock += dt; pts.forEach(p => step(p, dt)); [val, dv, px, pw].forEach(s => step(s, dt)); },
+        render() {
+          const W = statSvg.clientWidth || 300, H = statSvg.clientHeight || 118;
+          const n = pts.length;
+          const xy = pts.map((p, i) => [(i / (n - 1)) * (W - 12) + 6, H - clamp(p.x, 0.04, 0.98) * (H - 18) - 8]);
+          let d = `M${xy[0][0].toFixed(2)} ${xy[0][1].toFixed(2)}`;
+          for (let i = 0; i < n - 1; i++) {
+            const [x0, y0] = xy[i], [x1, y1] = xy[i + 1], mx = (x0 + x1) / 2;
+            d += ` C${mx.toFixed(2)} ${y0.toFixed(2)} ${mx.toFixed(2)} ${y1.toFixed(2)} ${x1.toFixed(2)} ${y1.toFixed(2)}`;
+          }
+          statLine.setAttribute('d', d);
+          statFill.setAttribute('d', `${d} L${xy[n - 1][0].toFixed(2)} ${H} L${xy[0][0].toFixed(2)} ${H} Z`);
+          const [lx, ly] = xy[n - 1];
+          statDot.style.transform = `translate(${(lx - 4.5).toFixed(2)}px, ${(ly - 4.5).toFixed(2)}px)`;
+          statBig.textContent = Math.max(0, Math.round(val.x)).toLocaleString() + ' XP';
+          statDelta.textContent = '+' + Math.max(0, dv.x).toFixed(1) + '%';
+          statPill.style.transform = `translateX(${(px.x - 4).toFixed(2)}px)`;
+          statPill.style.width = Math.max(0, pw.x).toFixed(2) + 'px';
+        }
+      });
+    }
+
+    // 8I. Fan Cards
+    const fanEl = document.getElementById('dbFanStack');
+    if (fanEl) {
+      const fCards = [...fanEl.querySelectorAll('.db-fan-card')].map((el, i) => ({
+        el, i, lift: S(0, 420, 20), sc: S(1, 420, 22)
+      }));
+      const spreadF = S(0, 220, 18);
+      let hot = -1, fClock = 0, fUserUntil = 0, inside = false;
+      function setHot(i) {
+        hot = i;
+        fCards.forEach(c => {
+          c.lift.t = c.i === hot ? -22 : 0;
+          c.sc.t = c.i === hot ? 1.06 : 1;
+          c.el.style.zIndex = c.i === hot ? 5 : c.i === 1 ? 3 : 2;
+        });
+      }
+      setHot(-1);
+      fanEl.addEventListener('pointerenter', () => { inside = true; fUserUntil = Infinity; spreadF.t = 1; });
+      fanEl.addEventListener('pointerleave', () => { inside = false; fUserUntil = fClock + 2; spreadF.t = 0; setHot(-1); });
+      fCards.forEach(c => {
+        c.el.addEventListener('pointerenter', () => { if (inside) setHot(c.i); });
+        c.el.addEventListener('click', () => { c.lift.v = -240; spreadF.t = spreadF.t > 0.5 ? 0 : 1; setHot(c.i); fUserUntil = fClock + 5; });
+      });
+      const SEQ = [() => { spreadF.t = 1; }, () => setHot(0), () => setHot(1), () => setHot(2), () => setHot(-1), () => { spreadF.t = 0; }];
+      let fn = 0;
+      (function autoFan() { if (fClock >= fUserUntil) SEQ[fn++ % SEQ.length](); after(fn % SEQ.length === 0 ? 1.5 : 0.8, autoFan); })();
+      comps.push({
+        frame(dt) { fClock += dt; step(spreadF, dt); fCards.forEach(c => { step(c.lift, dt); step(c.sc, dt); }); },
+        render() {
+          fCards.forEach(c => {
+            const d = c.i - 1, x = d * (14 + spreadF.x * 70), r = d * (4 + spreadF.x * 9);
+            const y = Math.abs(d) * spreadF.x * 12 + c.lift.x;
+            c.el.style.transform = `translate(${x.toFixed(2)}px, ${y.toFixed(2)}px) rotate(${r.toFixed(3)}deg) scale(${c.sc.x.toFixed(4)})`;
+          });
+        }
+      });
+    }
+
+    // 8J. Swipe Deck
+    const deckEl = document.getElementById('dbSwipeDeck');
+    if (deckEl) {
+      const cardEls = [...deckEl.querySelectorAll('.db-deck-card')];
+      const deckCards = cardEls.map(el => ({
+        el,
+        save: el.querySelector('.save'),
+        skip: el.querySelector('.skip'),
+        x: S(0, 280, 18), y: S(0, 280, 18), d: S(0, 280, 22),
+        flying: false, grabSign: 1
+      }));
+      let order = [...deckCards];
+      let drag = null;
+
+      function flingDeck(dir) {
+        const top = order[0];
+        if (!top || top.flying) return;
+        top.flying = true;
+        top.x.t = dir * 360;
+        top.y.t = 40;
+        order.push(order.shift());
+        after(0.32, () => {
+          top.flying = false;
+          top.x.x = top.x.t = top.x.v = 0;
+          top.y.x = top.y.t = top.y.v = 0;
+          top.d.x = order.length + 0.5;
+        });
+      }
+
+      deckCards.forEach(c => {
+        c.el.addEventListener('pointerdown', (e) => {
+          if (c !== order[0] || c.flying) return;
+          drag = { c, sx: e.clientX, sy: e.clientY };
+          tune(c.x, 900, 50); tune(c.y, 900, 50);
+          try { c.el.setPointerCapture(e.pointerId); } catch {}
+        });
+        c.el.addEventListener('pointermove', (e) => {
+          if (!drag || drag.c !== c) return;
+          c.x.t = c.x.x = e.clientX - drag.sx;
+          c.y.t = c.y.x = (e.clientY - drag.sy) * 0.45;
+        });
+        const release = () => {
+          if (!drag || drag.c !== c) return;
+          const dx = c.x.x;
+          drag = null;
+          tune(c.x, 280, 16); tune(c.y, 280, 16);
+          if (Math.abs(dx) > 95) flingDeck(dx > 0 ? 1 : -1);
+          else { c.x.t = 0; c.y.t = 0; }
+        };
+        c.el.addEventListener('pointerup', release);
+        c.el.addEventListener('pointercancel', release);
+      });
+
+      const skipBtn = document.getElementById('deckSkipBtn');
+      const saveBtn = document.getElementById('deckSaveBtn');
+      if (skipBtn) skipBtn.addEventListener('click', () => flingDeck(-1));
+      if (saveBtn) saveBtn.addEventListener('click', () => flingDeck(1));
+
+      comps.push({
+        frame(dt) {
+          order.forEach((c, i) => { c.d.t = i; });
+          deckCards.forEach(c => { step(c.x, dt); step(c.y, dt); step(c.d, dt); });
+        },
+        render() {
+          const top = order[0];
+          const p = top && !top.flying ? clamp(Math.abs(top.x.x) / 140, 0, 1) : 0;
+          deckCards.forEach(c => {
+            const isTop = c === top;
+            const depth = Math.max(0, c.d.x - (isTop || c.flying ? 0 : p));
+            const s = 1 - Math.min(depth, 3) * 0.055;
+            const y = Math.min(depth, 3) * 12;
+            const rot = c.x.x * 0.065;
+            c.el.style.transform = `translate(${c.x.x.toFixed(2)}px, ${(c.y.x + y).toFixed(2)}px) rotate(${rot.toFixed(2)}deg) scale(${s.toFixed(4)})`;
+            c.el.style.opacity = clamp(3.6 - depth, 0, 1).toFixed(3);
+            c.el.style.filter = depth > 0.05 ? `brightness(${(1 - Math.min(depth, 3) * 0.22).toFixed(2)})` : '';
+            c.el.style.zIndex = c.flying ? 50 : 40 - Math.round(c.d.t);
+            c.save.style.opacity = isTop || c.flying ? clamp(c.x.x / 75, 0, 1).toFixed(2) : 0;
+            c.skip.style.opacity = isTop || c.flying ? clamp(-c.x.x / 75, 0, 1).toFixed(2) : 0;
+          });
+        }
+      });
+    }
+
+    // 8K. Plan Switch (Rolling Digits) + Hold to Commit CTA
+    const planSeg = document.getElementById('dbPlanSeg');
+    const planHl = document.getElementById('dbPlanHl');
+    const planRoller = document.getElementById('dbPlanRoller');
+    const planUnit = document.getElementById('dbPlanUnit');
+    const planBadge = document.getElementById('dbPlanSaveBadge');
+    const planSub = document.getElementById('dbPlanSubText');
+    if (planSeg && planHl && planRoller) {
+      const planBtns = [...planSeg.querySelectorAll('button')];
+      const PLANS = {
+        monthly: { digits: '0079', unit: '/month', badge: 'FLEXIBLE', sub: 'Zero Ads · Full habit, focus & workout engine' },
+        yearly: { digits: '0599', unit: '/year', badge: 'SAVE 37%', sub: 'Full 90-day analytics & Zero Ads · Cancel anytime' },
+        lifetime: { digits: '1499', unit: 'one-time', badge: 'SOVEREIGN', sub: 'Permanent Pro unlock · Zero recurring charges ever' }
+      };
+      const cols = [];
+      for (let i = 0; i < 4; i++) {
+        const c = document.createElement('span');
+        c.className = 'db-rc';
+        const s = document.createElement('span');
+        s.className = 'db-rs';
+        s.innerHTML = [...'0123456789'].map(d => `<i>${d}</i>`).join('');
+        c.appendChild(s);
+        planRoller.appendChild(c);
+        cols.push({ c, s, y: S(0, 260, 22 + i * 2) });
+      }
+      const PL = S(0, 620, 36), PR = S(80, 190, 19);
+      let pCurIdx = 1;
+      function setPlan(key, idx, snap) {
+        const spec = PLANS[key];
+        const dir = idx >= pCurIdx ? 1 : -1;
+        pCurIdx = idx;
+        planBtns.forEach((b, k) => b.setAttribute('aria-checked', String(k === idx)));
+        const btn = planBtns[idx];
+        if (dir > 0) { tune(PR, 620, 36); tune(PL, 190, 19); } else { tune(PL, 620, 36); tune(PR, 190, 19); }
+        PL.t = btn.offsetLeft; PR.t = btn.offsetLeft + btn.offsetWidth;
+        if (snap) { PL.x = PL.t; PR.x = PR.t; }
+        [...spec.digits].forEach((ch, ci) => {
+          const go = () => { cols[ci].y.t = Number(ch); };
+          cols[ci].c.style.display = (ci === 0 && ch === '0') || (ci === 1 && spec.digits.startsWith('00')) ? 'none' : 'inline-block';
+          if (snap) { go(); cols[ci].y.x = cols[ci].y.t; }
+          else after(ci * 0.045, go);
+        });
+        planUnit.textContent = spec.unit;
+        planBadge.textContent = spec.badge;
+        planSub.textContent = spec.sub;
+      }
+      planBtns.forEach((b, i) => b.addEventListener('click', () => setPlan(b.dataset.plan, i, false)));
+      requestAnimationFrame(() => setPlan('yearly', 1, true));
+      window.addEventListener('resize', () => setPlan(planBtns[pCurIdx].dataset.plan, pCurIdx, true));
+      comps.push({
+        frame(dt) { step(PL, dt); step(PR, dt); cols.forEach(c => step(c.y, dt)); },
+        render() {
+          planHl.style.transform = `translateX(${(PL.x - 4).toFixed(2)}px)`;
+          planHl.style.width = Math.max(0, PR.x - PL.x).toFixed(2) + 'px';
+          cols.forEach(c => { c.s.style.transform = `translateY(${(-c.y.x * 40).toFixed(2)}px)`; });
+        }
+      });
+    }
+
+    // 8L. Hold to Commit Button (1200ms wall-clock fill + shake on early release + morph)
+    const holdBtn = document.getElementById('dbHoldBtn');
+    const holdFill = document.getElementById('dbHoldFill');
+    const holdTop = document.getElementById('dbHoldTop');
+    const holdStatus = document.getElementById('dbHoldStatus');
+    if (holdBtn && holdFill && holdTop) {
+      const hp = S(0, 260, 14), hw = S(240, 320, 20), hsc = S(1, 520, 20), hshake = S(0, 700, 9);
+      let hMode = 'idle', holding = false, holdStartedAt = 0;
+      function hStart() { if (hMode !== 'idle') return; holding = true; holdStartedAt = performance.now(); hMode = 'holding'; hsc.t = 0.96; }
+      function hStop() {
+        if (hMode !== 'holding') return;
+        holding = false; hMode = 'idle'; hsc.t = 1;
+        if (hp.x < 1) {
+          tune(hp, 260, 14); hp.t = 0;
+          hshake.v += 260 * Math.min(1, hp.x * 2 + 0.3);
+          if (holdStatus) holdStatus.textContent = 'Released early — hold full 1.2s!';
+        }
+      }
+      function hDone() {
+        holding = false; hMode = 'done';
+        holdBtn.classList.add('done');
+        tune(hw, 320, 20); hw.t = 48;
+        hsc.t = 1; hsc.v += 2.2;
+        if (holdStatus) holdStatus.textContent = '✓ Protocol locked in!';
+        after(1.8, () => {
+          holdBtn.classList.remove('done');
+          tune(hw, 260, 20); hw.t = 240;
+          hp.x = hp.v = hp.t = 0;
+          hMode = 'idle';
+          if (holdStatus) holdStatus.textContent = 'Release early triggers spring rejection';
+        });
+      }
+      holdBtn.addEventListener('pointerdown', (e) => { hStart(); try { holdBtn.setPointerCapture(e.pointerId); } catch {} });
+      holdBtn.addEventListener('pointerup', hStop);
+      holdBtn.addEventListener('pointercancel', hStop);
+      holdBtn.addEventListener('lostpointercapture', hStop);
+      holdBtn.addEventListener('keydown', (e) => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); hStart(); } });
+      holdBtn.addEventListener('keyup', (e) => { if (e.key === ' ' || e.key === 'Enter') hStop(); });
+      comps.push({
+        frame(dt) {
+          if (holding) {
+            hp.x = Math.min(1, (performance.now() - holdStartedAt) / 1200);
+            hp.v = 0; hp.t = hp.x;
+            if (hp.x >= 1) hDone();
+          } else step(hp, dt);
+          step(hw, dt); step(hsc, dt); step(hshake, dt);
+        },
+        render() {
+          const w = hw.x, fw = Math.max(0, hp.x) * w;
+          holdBtn.style.width = w.toFixed(2) + 'px';
+          holdBtn.style.transform = `translateX(${hshake.x.toFixed(2)}px) scale(${hsc.x.toFixed(4)})`;
+          holdFill.style.width = fw.toFixed(2) + 'px';
+          holdTop.style.clipPath = `inset(0 ${Math.max(0, w - fw).toFixed(2)}px 0 0)`;
+        }
+      });
+    }
+  })();
+
+  // 9. Sovereign OS Command Center (Themes, Interactive Matrix, Workouts, Security, Bento)
+  (function initSystemCommandCenter() {
+    window.openArcLightbox = function(src, title) {
+      const modal = document.getElementById('lightboxModal');
+      const modalImg = document.getElementById('lightboxImg');
+      const modalCaption = document.getElementById('lightboxCaption');
+      if (modal && modalImg) {
+        modalImg.src = src;
+        if (modalCaption) modalCaption.textContent = title || '';
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+      }
+    };
+
+    // 9A. Live Theme Atmosphere Switcher
+    const themeBar = document.getElementById('arcThemeBar');
+    if (themeBar) {
+      const themeBtns = [...themeBar.querySelectorAll('.arc-theme-btn')];
+      themeBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const theme = btn.dataset.arcTheme;
+          themeBtns.forEach(b => b.classList.toggle('active', b === btn));
+          if (theme === 'obsidian') document.body.removeAttribute('data-arc-theme');
+          else document.body.setAttribute('data-arc-theme', theme);
+        });
+      });
+    }
+
+    // 9B. Live Discipline Matrix Sandbox
+    const matrixGrid = document.getElementById('arcMatrixGrid');
+    const dayTypeSeg = document.getElementById('arcDayTypeSeg');
+    const logTodayBtn = document.getElementById('arcLogTodayBtn');
+    const pctEl = document.getElementById('arcMatrixPct');
+    const streakEl = document.getElementById('arcMatrixStreak');
+    const xpEl = document.getElementById('arcMatrixXp');
+    if (matrixGrid) {
+      let currentMode = 'workday';
+      const workdaySeed = [2,2,1,2,2,2,0, 2,2,2,1,2,2,2, 2,1,2,2,2,0,2, 2,2,2,2,1,2,3];
+      const freedaySeed = [1,2,2,0,2,2,2, 2,1,2,2,2,1,2, 0,2,2,1,2,2,2, 2,2,1,2,2,2,3];
+      let cells = [...workdaySeed];
+
+      function renderMatrix() {
+        matrixGrid.innerHTML = '';
+        let activeCount = 0;
+        let xp = 0;
+        cells.forEach((lvl, idx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'arc-cell' + (lvl === 1 ? ' lvl-1' : lvl === 2 ? ' lvl-2' : lvl === 3 ? ' lvl-today' : '');
+          btn.title = `Day ${idx + 1}: Click to toggle completion`;
+          btn.setAttribute('aria-label', `Day ${idx + 1} status`);
+          btn.addEventListener('click', () => {
+            cells[idx] = idx === cells.length - 1 ? (cells[idx] === 2 ? 3 : 2) : (cells[idx] + 1) % 3;
+            renderMatrix();
+          });
+          matrixGrid.appendChild(btn);
+          if (lvl > 0 && lvl !== 3) activeCount++;
+          xp += lvl === 1 ? 15 : lvl === 2 ? 25 : lvl === 3 ? 10 : 0;
+        });
+        let streak = 0;
+        for (let i = cells.length - 1; i >= 0; i--) {
+          if (cells[i] > 0) streak++;
+          else break;
+        }
+        const pct = Math.round((activeCount / cells.length) * 100);
+        if (pctEl) pctEl.textContent = pct + '%';
+        if (streakEl) streakEl.textContent = streak + 'd';
+        if (xpEl) xpEl.textContent = '+' + xp;
+      }
+
+      if (dayTypeSeg) {
+        dayTypeSeg.querySelectorAll('button').forEach(btn => {
+          btn.addEventListener('click', () => {
+            dayTypeSeg.querySelectorAll('button').forEach(b => b.classList.toggle('active', b === btn));
+            currentMode = btn.dataset.daytype;
+            cells = [...(currentMode === 'workday' ? workdaySeed : freedaySeed)];
+            renderMatrix();
+          });
+        });
+      }
+      if (logTodayBtn) {
+        logTodayBtn.addEventListener('click', () => {
+          cells[cells.length - 1] = 2;
+          renderMatrix();
+          logTodayBtn.textContent = '✓ +15 XP Logged';
+          setTimeout(() => { if (logTodayBtn) logTodayBtn.textContent = '+ Log Today'; }, 1400);
+        });
+      }
+      renderMatrix();
+    }
+
+    // 9C. Live Athletic Regimen Split Switcher
+    const workoutList = document.getElementById('arcWorkoutList');
+    const levelSeg = document.getElementById('arcLevelSeg');
+    const gearSeg = document.getElementById('arcGearSeg');
+    const durSeg = document.getElementById('arcDurSeg');
+    const workoutXp = document.getElementById('arcWorkoutXp');
+    const workoutMeta = document.getElementById('arcWorkoutMeta');
+    if (workoutList) {
+      const wState = { level: 'beginner', gear: 'bodyweight', dur: '30m' };
+      const PROTOCOLS = {
+        'beginner-bodyweight-30m': { xp: '+15 XP', meta: '30m Joint Warm-up · 4 Compound Bodyweight Sets', rows: [['Scapular Push-Ups + Mobility', '3 × 10'], ['Tempo Incline Push-Ups', '4 × 12'], ['Pause Bodyweight Squats', '4 × 15'], ['Hollow Body Hold', '3 × 35s']] },
+        'beginner-bodyweight-10m': { xp: '+10 XP', meta: '10m High-Density Express Circuit', rows: [['Jumping Jacks Warm-Up', '2 × 45s'], ['Clean Push-Ups EMOM', '5 × 8'], ['Reverse Lunges', '3 × 16']] },
+        'beginner-gym-30m': { xp: '+15 XP', meta: '30m Foundational Barbell & Dumbbell Split', rows: [['Band Pull-Aparts Warm-Up', '3 × 15'], ['Dumbbell Goblet Squat', '4 × 10'], ['Incline DB Bench Press', '4 × 10'], ['Lat Pulldown', '3 × 12']] },
+        'beginner-gym-10m': { xp: '+10 XP', meta: '10m Express Gym Superset', rows: [['Cable Row Warm-Up', '2 × 15'], ['Dumbbell RDL + Press', '3 × 10'], ['Hanging Knee Raise', '3 × 12']] },
+        'advanced-bodyweight-30m': { xp: '+15 XP', meta: '30m Heavy Calisthenics Strength Protocol', rows: [['Wrist + Shoulder Dislocates', '3 × 12'], ['Archer / Deficit Push-Ups', '4 × 10'], ['Weighted / Slow Chin-Ups', '4 × 8'], ['Bulgarian Split Squats', '4 × 12/leg']] },
+        'advanced-bodyweight-10m': { xp: '+15 XP', meta: '10m Max Velocity Calisthenics Finisher', rows: [['Explosive Clap Push-Ups', '4 × 10'], ['Strict Pull-Ups', '4 × 8'], ['L-Sit Isometric Hold', '4 × 25s']] },
+        'advanced-gym-30m': { xp: '+15 XP', meta: '30m Progressive Overload Heavy Split', rows: [['Barbell Back Squat', '4 × 6 @ RPE 8'], ['Weighted Dip / Bench', '4 × 8'], ['Barbell Pendlay Row', '4 × 8'], ['Hanging Toes-to-Bar', '3 × 12']] },
+        'advanced-gym-10m': { xp: '+15 XP', meta: '10m Heavy Density Dropset Block', rows: [['Weighted Pull-Up Ladder', '1-2-3-4-5'], ['Dumbbell Shoulder Press', '3 × 8'], ['Farmer Carry Sprint', '3 × 40m']] }
+      };
+      function renderWorkout() {
+        const key = `${wState.level}-${wState.gear}-${wState.dur}`;
+        const spec = PROTOCOLS[key] || PROTOCOLS['beginner-bodyweight-30m'];
+        workoutList.innerHTML = spec.rows.map(([name, sets]) =>
+          `<div class="arc-workout-row"><span class="ex-name">${name}</span><span class="ex-sets">${sets}</span></div>`
+        ).join('');
+        if (workoutXp) workoutXp.textContent = spec.xp;
+        if (workoutMeta) workoutMeta.textContent = spec.meta;
+      }
+      function bindSeg(segEl, field) {
+        if (!segEl) return;
+        segEl.querySelectorAll('button').forEach(b => {
+          b.addEventListener('click', () => {
+            segEl.querySelectorAll('button').forEach(x => x.classList.toggle('active', x === b));
+            wState[field] = b.dataset.val;
+            renderWorkout();
+          });
+        });
+      }
+      bindSeg(levelSeg, 'level');
+      bindSeg(gearSeg, 'gear');
+      bindSeg(durSeg, 'dur');
+      renderWorkout();
+    }
+
+    // 9D. Trust / Security / Zero-Ads Inspector
+    const secTabs = document.getElementById('arcSecTabs');
+    const secPanel = document.getElementById('arcSecPanel');
+    if (secTabs && secPanel) {
+      const SEC_DOCS = {
+        otp: {
+          title: 'Real Server-Sent Gmail Verification',
+          body: 'Sign-up challenges dispatch genuine 6-digit OTPs from the serverless mailer directly to your inbox—zero fake client-side codes.',
+          code: 'POST /api/auth-otp · 600s TTL · Single-use SHA hash'
+        },
+        auth: {
+          title: 'Strict Firebase Password Enforcement',
+          body: 'Passwords are verified against Firebase Authentication Identity Toolkit. Invalid or mismatched passwords never bypass login.',
+          code: 'Firebase Auth · Email/Password · Federated Providers'
+        },
+        noads: {
+          title: '100% Distraction-Free Zero Ads Forever',
+          body: 'No interstitial popups, zero ad trackers, zero rewarded video walls blocking your workouts, timer sprints, or habit check-ins.',
+          code: 'AdMob SDK Removed · Zero Ad Telemetry Requests'
+        },
+        sync: {
+          title: 'Offline-First Speed + Cloud Vault Sync',
+          body: 'Every task check and hydration glass writes instantaneously to localStorage and syncs via Firestore batched rules when back online.',
+          code: 'db.batch() atomic commits · UID ownership rules'
+        }
+      };
+      secTabs.querySelectorAll('.arc-sec-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          secTabs.querySelectorAll('.arc-sec-tab').forEach(b => b.classList.toggle('active', b === btn));
+          const info = SEC_DOCS[btn.dataset.sec] || SEC_DOCS.otp;
+          secPanel.innerHTML = `<strong>${info.title}</strong>${info.body}<div class="arc-sec-code">${info.code}</div>`;
+        });
+      });
+    }
+
+    // 9E. Bento Filter + Card Lightbox Inspect
+    const bentoFilters = document.getElementById('arcBentoFilters');
+    const bentoGrid = document.getElementById('arcBentoGrid');
+    if (bentoGrid) {
+      const cards = [...bentoGrid.querySelectorAll('.arc-bento-card')];
+      cards.forEach(card => {
+        card.addEventListener('click', () => {
+          window.openArcLightbox(card.dataset.img, card.dataset.title);
+        });
+      });
+      if (bentoFilters) {
+        const fBtns = [...bentoFilters.querySelectorAll('.arc-filter-btn')];
+        fBtns.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const cat = btn.dataset.cat;
+            fBtns.forEach(b => b.classList.toggle('active', b === btn));
+            cards.forEach(card => {
+              card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+            });
+          });
+        });
+      }
     }
   })();
 
