@@ -4,23 +4,29 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ---
 
-## 🚀 Current Release: `v1.4.6` (`Build 146` · Recommended)
+## 🚀 Current Release: `v1.4.7` (`Build 147` · Recommended)
 
 | Property | Value |
 | :--- | :--- |
-| **Filename** | `Arcrise-v1.4.6-debug.apk` |
+| **Filename** | `Arcrise-v1.4.7-debug.apk` |
 | **Package ID** | `com.azzyystudio.arcrise` |
 | **Target OS** | Android 8.0+ (API 26+) up to Android 15 (API 35) |
-| **Build Type** | Debug / Sideload Verified (`versionCode 146`) |
+| **Build Type** | Debug / Sideload Verified (`versionCode 147`) |
 | **Architecture** | Universal (arm64-v8a, armeabi-v7a, x86_64) |
-| **Size** | ~62 MB |
+| **Size** | ~55+ MB (with 24 interactive offline 3D workout `.glb` models) |
 | **Release Date** | December 2026 |
 
 ---
 
 ## 📋 Version History & Changelog
 
-### **v1.4.6 (Build 146) — Upgraded Pro Experience & Google Play Store Readiness** *(Latest)*
+### **v1.4.7 (Build 147) — Interactive 3D Anatomical Workout Demos & Lean Asset Pipeline** *(Latest)*
+- **Interactive 360° 3D Workout Form Demos:** Powered by `OpenGym3D` (MIT), tap **3D Form** on any workout exercise or browse the 24-model **3D Proper Form Library** with OrbitControls rotation, Play/Pause, rep scrubber, `0.5× / 1× / 1.5×` speed, Front/Back muscle heatmaps, and step-by-step form cues.
+- **Asset Cleanup:** Removed unused legacy `.wav` duplicates, third-party template demos, and redundant bundle copies so every megabyte powers real offline 3D training.
+
+---
+
+### **v1.4.6 (Build 146) — Upgraded Pro Experience & Google Play Store Readiness**
 - **High-Conversion ARCRISE Pro Screen:** Added 90-day milestone target date, daily cost comparison table (`~₹1.64/day`), verified early-tester reviews, inline FAQ accordion with 7-day refund guarantee, and sticky bottom CTA.
 - **Play Console Compliance:** Removed `USE_EXACT_ALARM` in favor of safe `canScheduleExactAlarms()` fallback guards and updated release bundle signing.
 - **Website & Store Polish:** Updated release links, tester reviews section, FAQ, and distraction-free execution messaging.

@@ -1,7 +1,7 @@
 # ⚡ ARCRISE — Sovereign Athletic Discipline & Habit OS
 
-[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B-brightgreen.svg?style=flat-square)](apk/Arcrise-v1.4.6-debug.apk)
-[![Version](https://img.shields.io/badge/Release-v1.4.6%20(Build%20146)-gold.svg?style=flat-square)](apk/Arcrise-v1.4.6-debug.apk)
+[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B-brightgreen.svg?style=flat-square)](apk/Arcrise-v1.4.7-debug.apk)
+[![Version](https://img.shields.io/badge/Release-v1.4.7%20(Build%20147)-gold.svg?style=flat-square)](apk/Arcrise-v1.4.7-debug.apk)
 [![Status](https://img.shields.io/badge/Status-Public%20Beta%20%E2%80%A2%20Offline%20First-orange.svg?style=flat-square)](#-public-beta--active-testing-notice)
 [![Feedback](https://img.shields.io/badge/Feedback-Direct%20Channels%20Open-blue.svg?style=flat-square)](#-how-to-share-feedback--report-bugs)
 [![React](https://img.shields.io/badge/React-18-blue.svg?style=flat-square)](https://react.dev)
@@ -39,7 +39,8 @@ The official compiled Android Application Packages are organized in the [`apk/`]
 
 | Version | Status | Download Link | Key Changes |
 | :--- | :--- | :--- | :--- |
-| **`v1.4.6`** | **🔥 Latest (Build 146)** | [**Download Arcrise-v1.4.6-debug.apk**](apk/Arcrise-v1.4.6-debug.apk) | Upgraded ARCRISE Pro conversion paywall, Play Console exact-alarm safety & store listing updates, athlete testimonials, and distraction-free execution |
+| **`v1.4.7`** | **🔥 Latest (Build 147)** | [**Download Arcrise-v1.4.7-debug.apk**](apk/Arcrise-v1.4.7-debug.apk) | Interactive 360° 3D anatomical Workout Form Demos (24 exercises + muscle heatmaps), upgraded ARCRISE Pro conversion paywall, Play Console readiness, and bloat cleanup |
+| **`v1.4.6`** | Stable (Build 146) | [Arcrise-v1.4.6-debug.apk](apk/Arcrise-v1.4.6-debug.apk) | Upgraded ARCRISE Pro conversion paywall, Play Console exact-alarm safety & store listing updates, athlete testimonials, and distraction-free execution |
 | **`v1.4.5`** | Stable (Build 145) | [Arcrise-v1.4.5-debug.apk](apk/Arcrise-v1.4.5-debug.apk) | Official ARCRISE emblem & animated splash, real Gmail 6-digit OTP & strict Firebase password enforcement, DesignBookmark spring physics, and Command Center UI |
 | **`v1.3.4`** | Stable | [Arcrise-v1.3.4-debug.apk](apk/Arcrise-v1.3.4-debug.apk) | Sovereign Force Upgrade Protocol (blocks old APKs), full-screen animated Error Page, universal redeem, skeleton dashboard loading, and silky quotes gestures |
 | **`v1.3.3`** | Stable | [Arcrise-v1.3.3-debug.apk](apk/Arcrise-v1.3.3-debug.apk) | Sovereign Founder Gifting Suite, VIP Whitelist engine, WhatsApp 1-tap code sharing, and Gift Code redemption |
@@ -89,7 +90,7 @@ THE ARC (ARCRISE)/
 │   └── build/        # Gradle build scripts and Android configurations
 ├── api/              # Serverless preregistration & email delivery backend
 ├── apk/              # Official APK release binaries, version history & changelog
-│   ├── Arcrise-v1.4.6-debug.apk   # Latest Android build (Build 146)
+│   ├── Arcrise-v1.4.7-debug.apk   # Latest Android build (Build 147)
 │   └── README.md                  # APK release notes & installation guide
 ├── assets/           # App screenshots, brand logos & high-res vector assets
 │   ├── branding/     # SVG logos, lockups, and app icons
