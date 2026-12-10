@@ -4,23 +4,30 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ---
 
-## 🚀 Current Release: `v1.4.5` (`Build 145` · Recommended)
+## 🚀 Current Release: `v1.4.6` (`Build 146` · Recommended)
 
 | Property | Value |
 | :--- | :--- |
-| **Filename** | `Arcrise-v1.4.5-debug.apk` |
+| **Filename** | `Arcrise-v1.4.6-debug.apk` |
 | **Package ID** | `com.azzyystudio.arcrise` |
 | **Target OS** | Android 8.0+ (API 26+) up to Android 15 (API 35) |
-| **Build Type** | Debug / Sideload Verified (`versionCode 145`) |
+| **Build Type** | Debug / Sideload Verified (`versionCode 146`) |
 | **Architecture** | Universal (arm64-v8a, armeabi-v7a, x86_64) |
-| **Size** | ~61 MB |
+| **Size** | ~62 MB |
 | **Release Date** | December 2026 |
 
 ---
 
 ## 📋 Version History & Changelog
 
-### **v1.4.5 (Build 145) — Official ARCRISE Branding, Zero Ads & Verified Gmail OTP Auth** *(Latest)*
+### **v1.4.6 (Build 146) — Upgraded Pro Experience & Google Play Store Readiness** *(Latest)*
+- **High-Conversion ARCRISE Pro Screen:** Added 90-day milestone target date, daily cost comparison table (`~₹1.64/day`), verified early-tester reviews, inline FAQ accordion with 7-day refund guarantee, and sticky bottom CTA.
+- **Play Console Compliance:** Removed `USE_EXACT_ALARM` in favor of safe `canScheduleExactAlarms()` fallback guards and updated release bundle signing.
+- **Website & Store Polish:** Updated release links, tester reviews section, FAQ, and distraction-free execution messaging.
+
+---
+
+### **v1.4.5 (Build 145) — Official ARCRISE Branding & Verified Gmail OTP Auth**
 - **Official ARCRISE Identity & Animated Intro:** Updated app package (`com.azzyystudio.arcrise`), launcher icons, figure emblem, gold wordmark, and splash animation (`arcrise-intro.mp4`).
 - **Real Gmail 6-Digit OTP & Strict Firebase Auth:** Server-verified OTP delivery via `/.netlify/functions/auth-otp` and Firebase Authentication Email/Password enforcement.
 - **100% Ad-Free Experience:** Removed ad units and ad telemetry across all screens and focus/workout flows.
