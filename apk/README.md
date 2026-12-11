@@ -4,14 +4,14 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ---
 
-## 🚀 Current Release: `v1.4.9` (`Build 149` · Recommended)
+## 🚀 Current Release: `v1.4.10` (`Build 150` · Recommended)
 
 | Property | Value |
 | :--- | :--- |
-| **Filename** | `Arcrise-v1.4.9-debug.apk` |
+| **Filename** | `Arcrise-v1.4.10-debug.apk` |
 | **Package ID** | `com.azzyystudio.arcrise` |
 | **Target OS** | Android 8.0+ (API 26+) up to Android 15 (API 35) |
-| **Build Type** | Debug / Sideload Verified (`versionCode 149`) |
+| **Build Type** | Debug / Sideload Verified (`versionCode 150`) |
 | **Architecture** | Universal (arm64-v8a, armeabi-v7a, x86_64) |
 | **Size** | ~55+ MB (with 24 interactive offline 3D workout `.glb` models) |
 | **Release Date** | December 2026 |
@@ -20,7 +20,13 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ## 📋 Version History & Changelog
 
-### **v1.4.9 (Build 149) — Muscular 3D Form Models, Curled Hand Grips & Equipment** *(Latest)*
+### **v1.4.10 (Build 150) — Reliable In-App Password Reset & Recovery** *(Latest)*
+- **Fixed Mobile Password Reset Flow:** Tapping **Forgot password?** now opens the dedicated dark/gold **ARCRISE Password Reset** screen directly with a 60s anti-double-send cooldown so older links aren't accidentally invalidated.
+- **Android `continueUrl` & Paste-Link Recovery:** Fixed `https://localhost/dist/` redirect bug on Capacitor Android (`https://arcrise.netlify.app/dist/` fallback) and added direct in-app Paste Reset Link / Code recovery (`verifyResetOobCodeInApp`).
+
+---
+
+### **v1.4.9 (Build 149) — Muscular 3D Form Models, Curled Hand Grips & Equipment**
 - **Muscular 3D Athlete & Contrasting Hands:** Sculpted upper/lower body musculature while keeping fingers and joints crisp (`0mm` bloat) with high-contrast slate hands for clear grip reading.
 - **3D Equipment, Form-Path & Slow-Mo:** Added attached barbells, hex dumbbells, floor mats, Wall Sit wall, curled-fist finger wraps around weights, **`Grip`** zoom preset, **`0.25×`** slow-mo, golden Form-Path curves, and live rep-phase cues.
 

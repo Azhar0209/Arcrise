@@ -1,7 +1,7 @@
 # ⚡ ARCRISE — Sovereign Athletic Discipline & Habit OS
 
-[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B-brightgreen.svg?style=flat-square)](apk/Arcrise-v1.4.9-debug.apk)
-[![Version](https://img.shields.io/badge/Release-v1.4.9%20(Build%20149)-gold.svg?style=flat-square)](apk/Arcrise-v1.4.9-debug.apk)
+[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B-brightgreen.svg?style=flat-square)](apk/Arcrise-v1.4.10-debug.apk)
+[![Version](https://img.shields.io/badge/Release-v1.4.10%20(Build%20150)-gold.svg?style=flat-square)](apk/Arcrise-v1.4.10-debug.apk)
 [![Status](https://img.shields.io/badge/Status-Public%20Beta%20%E2%80%A2%20Offline%20First-orange.svg?style=flat-square)](#-public-beta--active-testing-notice)
 [![Feedback](https://img.shields.io/badge/Feedback-Direct%20Channels%20Open-blue.svg?style=flat-square)](#-how-to-share-feedback--report-bugs)
 [![React](https://img.shields.io/badge/React-18-blue.svg?style=flat-square)](https://react.dev)
@@ -39,7 +39,8 @@ The official compiled Android Application Packages are organized in the [`apk/`]
 
 | Version | Status | Download Link | Key Changes |
 | :--- | :--- | :--- | :--- |
-| **`v1.4.9`** | **🔥 Latest (Build 149)** | [**Download Arcrise-v1.4.9-debug.apk**](apk/Arcrise-v1.4.9-debug.apk) | Detailed muscular 3D models, curled-fist barbell/dumbbell grips, Grip zoom, 0.25× slow-mo & form-path curves across 24 workout demos |
+| **`v1.4.10`** | **🔥 Latest (Build 150)** | [**Download Arcrise-v1.4.10-debug.apk**](apk/Arcrise-v1.4.10-debug.apk) | Fixed mobile password reset screen, Android `continueUrl` routing, 60s anti-double-send cooldown & direct paste-link recovery |
+| **`v1.4.9`** | Stable (Build 149) | [Arcrise-v1.4.9-debug.apk](apk/Arcrise-v1.4.9-debug.apk) | Detailed muscular 3D models, curled-fist barbell/dumbbell grips, Grip zoom, 0.25× slow-mo & form-path curves across 24 workout demos |
 | **`v1.4.8`** | Stable (Build 148) | [Arcrise-v1.4.8-debug.apk](apk/Arcrise-v1.4.8-debug.apk) | Fixed 3D Proper Form modal launch & smooth 360° touch/scrubber controls across 24 interactive anatomical workout demos |
 | **`v1.4.7`** | Stable (Build 147) | [Arcrise-v1.4.7-debug.apk](apk/Arcrise-v1.4.7-debug.apk) | Interactive 360° 3D anatomical Workout Form Demos (24 exercises + muscle heatmaps), upgraded ARCRISE Pro conversion paywall, Play Console readiness, and bloat cleanup |
 | **`v1.4.6`** | Stable (Build 146) | [Arcrise-v1.4.6-debug.apk](apk/Arcrise-v1.4.6-debug.apk) | Upgraded ARCRISE Pro conversion paywall, Play Console exact-alarm safety & store listing updates, athlete testimonials, and distraction-free execution |
@@ -92,7 +93,7 @@ THE ARC (ARCRISE)/
 │   └── build/        # Gradle build scripts and Android configurations
 ├── api/              # Serverless preregistration & email delivery backend
 ├── apk/              # Official APK release binaries, version history & changelog
-│   ├── Arcrise-v1.4.9-debug.apk   # Latest Android build (Build 149)
+│   ├── Arcrise-v1.4.10-debug.apk   # Latest Android build (Build 150)
 │   └── README.md                  # APK release notes & installation guide
 ├── assets/           # App screenshots, brand logos & high-res vector assets
 │   ├── branding/     # SVG logos, lockups, and app icons
