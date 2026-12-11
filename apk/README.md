@@ -4,14 +4,14 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ---
 
-## 🚀 Current Release: `v1.4.8` (`Build 148` · Recommended)
+## 🚀 Current Release: `v1.4.9` (`Build 149` · Recommended)
 
 | Property | Value |
 | :--- | :--- |
-| **Filename** | `Arcrise-v1.4.8-debug.apk` |
+| **Filename** | `Arcrise-v1.4.9-debug.apk` |
 | **Package ID** | `com.azzyystudio.arcrise` |
 | **Target OS** | Android 8.0+ (API 26+) up to Android 15 (API 35) |
-| **Build Type** | Debug / Sideload Verified (`versionCode 148`) |
+| **Build Type** | Debug / Sideload Verified (`versionCode 149`) |
 | **Architecture** | Universal (arm64-v8a, armeabi-v7a, x86_64) |
 | **Size** | ~55+ MB (with 24 interactive offline 3D workout `.glb` models) |
 | **Release Date** | December 2026 |
@@ -20,7 +20,13 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ## 📋 Version History & Changelog
 
-### **v1.4.8 (Build 148) — 3D Proper Form Modal & Touch Interaction Fix** *(Latest)*
+### **v1.4.9 (Build 149) — Muscular 3D Form Models, Curled Hand Grips & Equipment** *(Latest)*
+- **Muscular 3D Athlete & Contrasting Hands:** Sculpted upper/lower body musculature while keeping fingers and joints crisp (`0mm` bloat) with high-contrast slate hands for clear grip reading.
+- **3D Equipment, Form-Path & Slow-Mo:** Added attached barbells, hex dumbbells, floor mats, Wall Sit wall, curled-fist finger wraps around weights, **`Grip`** zoom preset, **`0.25×`** slow-mo, golden Form-Path curves, and live rep-phase cues.
+
+---
+
+### **v1.4.8 (Build 148) — 3D Proper Form Modal & Touch Interaction Fix**
 - **3D Form Modal Fix:** Moved `<Workout3DDemoModal>` and `<ForceUpdateScreen>` into root `App` rendering so every **3D Form** button and library card opens immediately.
 - **Smooth 360° Controls:** Eliminated 60fps React re-renders during playback, added `touchAction: 'none'` directly on the WebGL canvas, added `ResizeObserver` sizing, proportional floor/standing camera presets, and WebGL context cleanup when switching among all 24 `.glb` models.
 
