@@ -4,14 +4,14 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ---
 
-## 🚀 Current Release: `v1.4.10` (`Build 150` · Recommended)
+## 🚀 Current Release: `v1.5.0` (`Build 151` · Recommended)
 
 | Property | Value |
 | :--- | :--- |
-| **Filename** | `Arcrise-v1.4.10-debug.apk` |
+| **Filename** | `Arcrise-v1.5.0-debug.apk` |
 | **Package ID** | `com.azzyystudio.arcrise` |
 | **Target OS** | Android 8.0+ (API 26+) up to Android 15 (API 35) |
-| **Build Type** | Debug / Sideload Verified (`versionCode 150`) |
+| **Build Type** | Debug / Sideload Verified (`versionCode 151`) |
 | **Architecture** | Universal (arm64-v8a, armeabi-v7a, x86_64) |
 | **Size** | ~55+ MB (with 24 interactive offline 3D workout `.glb` models) |
 | **Release Date** | December 2026 |
@@ -20,7 +20,14 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ## 📋 Version History & Changelog
 
-### **v1.4.10 (Build 150) — Reliable In-App Password Reset & Recovery** *(Latest)*
+### **v1.5.0 (Build 151) — Auth Sign-In Hang Fix, Google Cancel Recovery & Web Reset** *(Latest)*
+- **Fixed Auth Listener Lock (`Processing...` Hang):** Fixed `cancelledRef` reference bug in `onAuthStateChanged` and added bounded timeouts around Firestore hydration so Email/Password, Google, and Sign-Up sign-ins never freeze.
+- **Google Cancel Recovery:** Added focus/visibility recovery, 25s OAuth timeout, and instant **Cancel & retry** escape hatch when backing out of Google Sign-In mid-flow.
+- **Website Password Reset Routing:** Added root query forwarding on `index.html` (`?mode=resetPassword&oobCode=...` -> `/dist/`) alongside the dedicated in-app Reset screen.
+
+---
+
+### **v1.4.10 (Build 150) — Reliable In-App Password Reset & Recovery**
 - **Fixed Mobile Password Reset Flow:** Tapping **Forgot password?** now opens the dedicated dark/gold **ARCRISE Password Reset** screen directly with a 60s anti-double-send cooldown so older links aren't accidentally invalidated.
 - **Android `continueUrl` & Paste-Link Recovery:** Fixed `https://localhost/dist/` redirect bug on Capacitor Android (`https://arcrise.netlify.app/dist/` fallback) and added direct in-app Paste Reset Link / Code recovery (`verifyResetOobCodeInApp`).
 
