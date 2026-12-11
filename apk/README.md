@@ -4,14 +4,14 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ---
 
-## 🚀 Current Release: `v1.4.7` (`Build 147` · Recommended)
+## 🚀 Current Release: `v1.4.8` (`Build 148` · Recommended)
 
 | Property | Value |
 | :--- | :--- |
-| **Filename** | `Arcrise-v1.4.7-debug.apk` |
+| **Filename** | `Arcrise-v1.4.8-debug.apk` |
 | **Package ID** | `com.azzyystudio.arcrise` |
 | **Target OS** | Android 8.0+ (API 26+) up to Android 15 (API 35) |
-| **Build Type** | Debug / Sideload Verified (`versionCode 147`) |
+| **Build Type** | Debug / Sideload Verified (`versionCode 148`) |
 | **Architecture** | Universal (arm64-v8a, armeabi-v7a, x86_64) |
 | **Size** | ~55+ MB (with 24 interactive offline 3D workout `.glb` models) |
 | **Release Date** | December 2026 |
@@ -20,7 +20,13 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ## 📋 Version History & Changelog
 
-### **v1.4.7 (Build 147) — Interactive 3D Anatomical Workout Demos & Lean Asset Pipeline** *(Latest)*
+### **v1.4.8 (Build 148) — 3D Proper Form Modal & Touch Interaction Fix** *(Latest)*
+- **3D Form Modal Fix:** Moved `<Workout3DDemoModal>` and `<ForceUpdateScreen>` into root `App` rendering so every **3D Form** button and library card opens immediately.
+- **Smooth 360° Controls:** Eliminated 60fps React re-renders during playback, added `touchAction: 'none'` directly on the WebGL canvas, added `ResizeObserver` sizing, proportional floor/standing camera presets, and WebGL context cleanup when switching among all 24 `.glb` models.
+
+---
+
+### **v1.4.7 (Build 147) — Interactive 3D Anatomical Workout Demos & Lean Asset Pipeline**
 - **Interactive 360° 3D Workout Form Demos:** Powered by `OpenGym3D` (MIT), tap **3D Form** on any workout exercise or browse the 24-model **3D Proper Form Library** with OrbitControls rotation, Play/Pause, rep scrubber, `0.5× / 1× / 1.5×` speed, Front/Back muscle heatmaps, and step-by-step form cues.
 - **Asset Cleanup:** Removed unused legacy `.wav` duplicates, third-party template demos, and redundant bundle copies so every megabyte powers real offline 3D training.
 
