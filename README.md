@@ -1,7 +1,7 @@
 # ⚡ ARCRISE — Sovereign Athletic Discipline & Habit OS
 
-[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B-brightgreen.svg?style=flat-square)](apk/Arcrise-v1.5.0-debug.apk)
-[![Version](https://img.shields.io/badge/Release-v1.5.0%20(Build%20151)-gold.svg?style=flat-square)](apk/Arcrise-v1.5.0-debug.apk)
+[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B-brightgreen.svg?style=flat-square)](apk/Arcrise-v1.5.2-debug.apk)
+[![Version](https://img.shields.io/badge/Release-v1.5.2%20(Build%20152)-gold.svg?style=flat-square)](apk/Arcrise-v1.5.2-debug.apk)
 [![Status](https://img.shields.io/badge/Status-Public%20Beta%20%E2%80%A2%20Offline%20First-orange.svg?style=flat-square)](#-public-beta--active-testing-notice)
 [![Feedback](https://img.shields.io/badge/Feedback-Direct%20Channels%20Open-blue.svg?style=flat-square)](#-how-to-share-feedback--report-bugs)
 [![React](https://img.shields.io/badge/React-18-blue.svg?style=flat-square)](https://react.dev)
@@ -39,7 +39,8 @@ The official compiled Android Application Packages are organized in the [`apk/`]
 
 | Version | Status | Download Link | Key Changes |
 | :--- | :--- | :--- | :--- |
-| **`v1.5.0`** | **🔥 Latest (Build 151)** | [**Download Arcrise-v1.5.0-debug.apk**](apk/Arcrise-v1.5.0-debug.apk) | Fixed `Processing...` login hang, Google Sign-In cancel recovery, and website + in-app password reset routing |
+| **`v1.5.2`** | **🔥 Latest (Build 152)** | [**Download Arcrise-v1.5.2-debug.apk**](apk/Arcrise-v1.5.2-debug.apk) | Rebuilt chiseled 3D athlete quality, floor-planted foot grounding & stage shadows, login hang fixes, `13+` age gate & self-hosted fonts |
+| **`v1.5.0`** | Stable (Build 151) | [Arcrise-v1.5.0-debug.apk](apk/Arcrise-v1.5.0-debug.apk) | Fixed `Processing...` login hang, Google Sign-In cancel recovery, and website + in-app password reset routing |
 | **`v1.4.10`** | Stable (Build 150) | [Arcrise-v1.4.10-debug.apk](apk/Arcrise-v1.4.10-debug.apk) | Fixed mobile password reset screen, Android `continueUrl` routing, 60s anti-double-send cooldown & direct paste-link recovery |
 | **`v1.4.9`** | Stable (Build 149) | [Arcrise-v1.4.9-debug.apk](apk/Arcrise-v1.4.9-debug.apk) | Detailed muscular 3D models, curled-fist barbell/dumbbell grips, Grip zoom, 0.25× slow-mo & form-path curves across 24 workout demos |
 | **`v1.4.8`** | Stable (Build 148) | [Arcrise-v1.4.8-debug.apk](apk/Arcrise-v1.4.8-debug.apk) | Fixed 3D Proper Form modal launch & smooth 360° touch/scrubber controls across 24 interactive anatomical workout demos |
@@ -94,7 +95,7 @@ THE ARC (ARCRISE)/
 │   └── build/        # Gradle build scripts and Android configurations
 ├── api/              # Serverless preregistration & email delivery backend
 ├── apk/              # Official APK release binaries, version history & changelog
-│   ├── Arcrise-v1.5.0-debug.apk   # Latest Android build (Build 151)
+│   ├── Arcrise-v1.5.2-debug.apk   # Latest Android build (Build 152)
 │   └── README.md                  # APK release notes & installation guide
 ├── assets/           # App screenshots, brand logos & high-res vector assets
 │   ├── branding/     # SVG logos, lockups, and app icons

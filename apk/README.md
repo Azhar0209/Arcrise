@@ -4,14 +4,14 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ---
 
-## 🚀 Current Release: `v1.5.0` (`Build 151` · Recommended)
+## 🚀 Current Release: `v1.5.2` (`Build 152` · Recommended)
 
 | Property | Value |
 | :--- | :--- |
-| **Filename** | `Arcrise-v1.5.0-debug.apk` |
+| **Filename** | `Arcrise-v1.5.2-debug.apk` |
 | **Package ID** | `com.azzyystudio.arcrise` |
 | **Target OS** | Android 8.0+ (API 26+) up to Android 15 (API 35) |
-| **Build Type** | Debug / Sideload Verified (`versionCode 151`) |
+| **Build Type** | Debug / Sideload Verified (`versionCode 152`) |
 | **Architecture** | Universal (arm64-v8a, armeabi-v7a, x86_64) |
 | **Size** | ~55+ MB (with 24 interactive offline 3D workout `.glb` models) |
 | **Release Date** | December 2026 |
@@ -20,7 +20,13 @@ Official distribution channel for ARCRISE Android Application Packages (`.apk`).
 
 ## 📋 Version History & Changelog
 
-### **v1.5.0 (Build 151) — Auth Sign-In Hang Fix, Google Cancel Recovery & Web Reset** *(Latest)*
+### **v1.5.2 (Build 152) — Chiseled 3D Athlete Quality, Grounded Floor Stage & Compliance** *(Latest)*
+- **3D Athlete Definition & Floor Contact:** Rebuilt the 3D form guide with sculpted V-taper shoulders/pecs/6-pack anatomy, smooth anti-jagged muscle highlights, ACESFilmic lighting, `2048px` shadows on a grounded gym floor pedestal, and live SkinnedMesh sole grounding so feet never float in air.
+- **Auth & Compliance Fixes:** Fixed login `Processing...` lockups, Google Sign-In cancel recovery, Password Reset links, `13+` age confirmation, DMCA/unsubscribe notices, and offline self-hosted fonts.
+
+---
+
+### **v1.5.0 (Build 151) — Auth Sign-In Hang Fix, Google Cancel Recovery & Web Reset**
 - **Fixed Auth Listener Lock (`Processing...` Hang):** Fixed `cancelledRef` reference bug in `onAuthStateChanged` and added bounded timeouts around Firestore hydration so Email/Password, Google, and Sign-Up sign-ins never freeze.
 - **Google Cancel Recovery:** Added focus/visibility recovery, 25s OAuth timeout, and instant **Cancel & retry** escape hatch when backing out of Google Sign-In mid-flow.
 - **Website Password Reset Routing:** Added root query forwarding on `index.html` (`?mode=resetPassword&oobCode=...` -> `/dist/`) alongside the dedicated in-app Reset screen.
