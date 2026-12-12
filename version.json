@@ -4,8 +4,9 @@
   "latestBuildNumber": 152,
   "minSupportedBuildNumber": 134,
   "forceUpdate": true,
-  "title": "Protocol Upgrade Required",
-  "message": "ARCRISE v1.5.2 upgrades 3D athlete definition, floor-planted foot grounding & stage shadows, plus Sign-In Processing fixes, 13+ age gate & self-hosted fonts.",
+  "requireLatestUpdate": true,
+  "title": "Update Available on Google Play",
+  "message": "A new update of ARCRISE is live on Google Play. Update now to keep using the app.",
   "releaseNotes": [
     "Rebuilt 3D athlete with chiseled V-taper musculature, sternum/6-pack sculpting, smooth non-jagged heatmaps & 2048px shadows on a grounded training pedestal",
     "Fixed 3D floating feet using live SkinnedMesh sole grounding so planted exercises lock flush to the floor",
@@ -13,6 +14,7 @@
     "Added 13+ age gate, DMCA/unsubscribe compliance & offline self-hosted fonts",
     "Android Play Console Closed Testing & GitHub release (v1.5.2 · Build 152)"
   ],
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.azzyystudio.arcrise",
   "apkDownloadUrl": "https://github.com/Azhar0209/Arcrise/raw/main/apk/Arcrise-v1.5.2-debug.apk",
   "githubReleaseUrl": "https://github.com/Azhar0209/Arcrise",
   "publishedAt": "2026-12-12T07:38:00Z"
